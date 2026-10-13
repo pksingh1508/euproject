@@ -155,7 +155,7 @@ export function TopBanner() {
         className="absolute -bottom-24 left-1/2 -z-10 h-72 w-[min(640px,80%)] -translate-x-1/2 rounded-full bg-gold/15 blur-[110px]"
       />
 
-      {/* Photo cards on the curve; they fade out towards the navbar (and the sides on phones). */}
+      {/* Five photo cards on the original curve, with empty space above its ends. */}
       <HeroArc
         slides={HERO_SLIDES}
         carousel={carousel}

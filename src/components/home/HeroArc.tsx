@@ -48,6 +48,9 @@ const MAX_SCROLL_SPIN = 6;
 /** How many slides the cards sweep round on first load. */
 const INTRO_SWEEP = 2.5;
 const INTRO_MS = 1700;
+/** Keep the centre card and two neighbours on each side in their original slots. */
+const VISIBLE_SIDE_CARDS = 2;
+const EDGE_FADE_DISTANCE = 0.5;
 
 export type PauseReason = "user" | "hover" | "card" | "focus";
 
@@ -284,6 +287,8 @@ interface CardPose {
   zIndex: number;
   /** 1 while the card sits at the bottom of the curve, 0 a slide away. */
   focus: number;
+  /** Signed strength of the extra shadow at the entry and exit positions. */
+  edge: number;
 }
 
 const HIDDEN_POSE: CardPose = {
@@ -293,10 +298,11 @@ const HIDDEN_POSE: CardPose = {
   scale: 0.92,
   opacity: 0,
   zIndex: 0,
-  focus: 0
+  focus: 0,
+  edge: 0
 };
 
-function cardPose(layout: ArcLayout | null, offset: number, count: number): CardPose {
+function cardPose(layout: ArcLayout | null, offset: number): CardPose {
   if (!layout) return HIDDEN_POSE;
   const { spacing, visibleHalf, cardW, cardH } = layout;
   const distance = offset * spacing;
@@ -311,10 +317,15 @@ function cardPose(layout: ArcLayout | null, offset: number, count: number): Card
     rotate,
     // Cards shrink slightly as they climb the arms; the focused one grows.
     scale: (1 - 0.14 * depth) * (1 + 0.08 * focus),
-    // Fade out at the very ends of the track, where cards wrap round.
-    opacity: clamp(((count / 2) * spacing - Math.abs(distance)) / (spacing * 0.5), 0, 1),
+    // Fade at the five-card window, leaving the upper arms of the curve empty.
+    opacity: clamp(
+      (VISIBLE_SIDE_CARDS + EDGE_FADE_DISTANCE - Math.abs(offset)) / EDGE_FADE_DISTANCE,
+      0,
+      1
+    ),
     zIndex: Math.round(100 - Math.abs(offset) * 10),
-    focus
+    focus,
+    edge: Math.sign(offset) * clamp(Math.abs(offset) - (VISIBLE_SIDE_CARDS - 1), 0, 1)
   };
 }
 
@@ -340,7 +351,7 @@ function ArcCard({
   onHoverChange
 }: ArcCardProps) {
   const pose = useTransform(() =>
-    cardPose(layout.get(), wrapCentered(index - phase.get(), count), count)
+    cardPose(layout.get(), wrapCentered(index - phase.get(), count))
   );
   const x = useTransform(pose, (c) => c.x);
   const y = useTransform(pose, (c) => c.y);
@@ -350,6 +361,19 @@ function ArcCard({
   const zIndex = useTransform(pose, (c) => c.zIndex);
   const ring = useTransform(pose, (c) => c.focus);
   const veil = useTransform(pose, (c) => (1 - c.focus) * 0.1);
+  const boxShadow = useTransform(pose, (c) => {
+    const strength = Math.abs(c.edge);
+    return `var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--elev-3), ${c.edge * 16}px ${strength * 20}px ${strength * 44}px ${strength * -12}px var(--arc-edge-shadow)`;
+  });
+  const pointerEvents = useTransform(pose, (c) => (c.opacity > 0 ? "auto" : "none"));
+  const hovered = React.useRef(false);
+
+  React.useEffect(
+    () => () => {
+      if (hovered.current) onHoverChange(false);
+    },
+    [onHoverChange]
+  );
 
   return (
     <motion.button
@@ -357,10 +381,18 @@ function ArcCard({
       tabIndex={-1}
       data-arc-card=""
       onClick={() => onSelect(index)}
-      onPointerEnter={(e) => e.pointerType === "mouse" && onHoverChange(true)}
-      onPointerLeave={(e) => e.pointerType === "mouse" && onHoverChange(false)}
-      style={{ x, y, rotate, scale, opacity, zIndex }}
-      className="group/card absolute left-0 top-0 h-[var(--card-h)] w-[var(--card-w)] overflow-hidden rounded-2xl bg-muted shadow-floating ring-1 ring-black/5 will-change-transform dark:ring-white/10 sm:rounded-[1.35rem]"
+      onPointerEnter={(e) => {
+        if (e.pointerType !== "mouse") return;
+        hovered.current = true;
+        onHoverChange(true);
+      }}
+      onPointerLeave={(e) => {
+        if (e.pointerType !== "mouse") return;
+        hovered.current = false;
+        onHoverChange(false);
+      }}
+      style={{ x, y, rotate, scale, opacity, zIndex, boxShadow, pointerEvents }}
+      className="group/card absolute left-0 top-0 h-[var(--card-h)] w-[var(--card-w)] overflow-hidden rounded-2xl bg-muted ring-1 ring-black/5 will-change-transform dark:ring-white/10 sm:rounded-[1.35rem]"
     >
       <Image
         src={slide.image}
@@ -409,6 +441,17 @@ export function HeroArc({ slides, carousel, onSelect, className }: HeroArcProps)
     [setPaused]
   );
   const count = slides.length;
+  const [visibleCenter, setVisibleCenter] = React.useState(0);
+  const windowCenter = useTransform(phase, (p) => mod(Math.round(p), count));
+  useMotionValueEvent(windowCenter, "change", setVisibleCenter);
+
+  // Follow the animated phase, including the intro sweep, while retaining the
+  // full slide collection and its spacing for navigation and wraparound.
+  const visibleSlides = slides
+    .map((slide, index) => ({ slide, index }))
+    .filter(
+      ({ index }) => Math.abs(wrapCentered(index - visibleCenter, count)) <= VISIBLE_SIDE_CARDS
+    );
 
   useIsomorphicLayoutEffect(() => {
     const track = trackRef.current;
@@ -446,15 +489,15 @@ export function HeroArc({ slides, carousel, onSelect, className }: HeroArcProps)
       transition={{ duration: 1, ease: EASE_OUT }}
       className={cn("absolute inset-0", className)}
     >
-      {slides.map((slide, i) => (
+      {visibleSlides.map(({ slide, index }) => (
         <ArcCard
           key={slide.image}
           slide={slide}
-          index={i}
+          index={index}
           count={count}
           phase={phase}
           layout={layout}
-          preload={i === 0}
+          preload={index === 0}
           onSelect={onSelect}
           onHoverChange={onHoverChange}
         />

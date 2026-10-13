@@ -54,6 +54,7 @@
   --elev-3:
     0 4px 8px oklch(0.25 0.03 262 / 0.04),
     0 36px 72px -28px oklch(0.25 0.03 262 / 0.26);
+  --arc-edge-shadow: oklch(0.25 0.03 262 / 0.2);
 }
 
 .dark {
@@ -95,6 +96,7 @@
   --elev-3:
     0 4px 8px oklch(0 0 0 / 0.2),
     0 36px 72px -28px oklch(0 0 0 / 0.6);
+  --arc-edge-shadow: oklch(0 0 0 / 0.6);
 }
 
 @theme inline {
