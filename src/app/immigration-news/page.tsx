@@ -1,22 +1,20 @@
-import React from "react";
-import { Metadata } from "next";
-import { ImmigrationNewsSection } from "@/components/ImmigrationNews/ImmigrationNewsSection";
-import { getNewsSummaries } from "@/lib/articles";
-
-export const metadata: Metadata = {
-  title: "Immigration News | EU Prime Serwis",
+import { Collection } from "@/components/journal/Stories";
+import { news } from "@/lib/publishing";
+export const metadata = {
+  title: "Immigration news | EU Prime Serwis",
   description:
-    "Stay updated with the latest immigration news, policy changes, and important updates from around the world. Get expert insights on visa requirements, work permits, and migration opportunities.",
-  keywords: [
-    "immigration news",
-    "visa updates",
-    "policy changes",
-    "work permits",
-    "migration news",
-    "EU Prime Serwis"
-  ]
+    "Policy changes and travel updates for workers, families and employers in Europe.",
+  alternates: { canonical: "/immigration-news" },
 };
-
-export default function page() {
-  return <ImmigrationNewsSection news={getNewsSummaries()} />;
+export default function News() {
+  return (
+    <>
+      <div className="intro">
+        <small>Newsroom</small>
+        <h1>Immigration news</h1>
+        <p>{metadata.description}</p>
+      </div>
+      <Collection stories={news} />
+    </>
+  );
 }

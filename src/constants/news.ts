@@ -17,8 +17,7 @@ export const NEWS: NewsArticle[] = [
     category: "Schengen & Travel",
     tags: ["ETIAS", "Schengen", "Travel"],
     publishedAt: "2026-07-14",
-    image:
-      "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1600&q=80",
+    image: "/assets/hero/relocation.webp",
     views: 742,
     content: `With the [Entry/Exit System](/immigration-news/eu-entry-exit-system-launch) fully operational since April 2026, the next step in the EU's new border management is **ETIAS — the European Travel Information and Authorisation System**. According to the EU, ETIAS is scheduled to start operating in the **last quarter of 2026**.
 
@@ -60,8 +59,7 @@ ETIAS, EES and the [Schengen 90/180-day rule](/immigration-news/romania-bulgaria
     category: "European Union",
     tags: ["European Union", "Single Permit", "Workers' Rights"],
     publishedAt: "2026-05-21",
-    image:
-      "https://images.unsplash.com/photo-1559113202-c916b8e44373?auto=format&fit=crop&w=1600&q=80",
+    image: "/assets/hero/eu-flag.webp",
     views: 968,
     content: `**21 May 2026** marked the deadline for EU member states to bring the recast **Single Permit Directive (Directive (EU) 2024/1233)** into national law. The directive updates the 2011 rules on combined work and residence permits for non-EU nationals — the "single permit" — with the aim of making procedures faster and giving workers more protection.
 
@@ -91,8 +89,7 @@ If you hold a temporary residence and work permit in Poland and are thinking abo
     category: "Germany",
     tags: ["Germany", "Opportunity Card", "Job Search"],
     publishedAt: "2026-03-10",
-    image:
-      "https://images.unsplash.com/photo-1560969184-10fe8719e047?auto=format&fit=crop&w=1600&q=80",
+    image: "/assets/hero/skilled-worker.webp",
     views: 1786,
     content: `Germany continues to look abroad for skilled workers, and one of its most flexible routes is the **Opportunity Card (Chancenkarte)**. Introduced on **1 June 2024** as part of the reform of Germany's skilled immigration rules, it allows qualified non-EU nationals to come to Germany **without a job offer** and look for work locally for up to a year.
 
@@ -138,8 +135,7 @@ Want to know whether you would score enough points? [Contact our team](/contact)
     category: "Poland",
     tags: ["Poland", "KSeF", "E-Invoicing", "Tax"],
     publishedAt: "2026-02-02",
-    image:
-      "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1600&q=80",
+    image: "/assets/hero/company-registration.webp",
     views: 1127,
     content: `Poland has started the mandatory rollout of **KSeF (Krajowy System e-Faktur)** — the National e-Invoicing System. Instead of sending PDF or paper invoices directly to customers, businesses now issue **structured electronic invoices** through a central government platform, where buyers also receive them.
 
@@ -174,8 +170,7 @@ Our tax advisory team can help your company prepare for KSeF. If you are still p
     category: "Schengen & Travel",
     tags: ["EES", "Schengen", "Border Control"],
     publishedAt: "2025-10-13",
-    image:
-      "https://images.unsplash.com/photo-1530521954074-e64f6810b32d?auto=format&fit=crop&w=1600&q=80",
+    image: "/assets/hero/passport.webp",
     views: 1954,
     content: `The European Union's **Entry/Exit System (EES)** began operating on **12 October 2025** at the external borders of the Schengen countries. The system is being introduced gradually over six months and is scheduled to be **fully operational by 10 April 2026**, when manual passport stamping will end.
 
@@ -222,8 +217,7 @@ Planning visits for family members? [Our team can help](/contact) you understand
     category: "Poland",
     tags: ["Poland", "Minimum Wage", "Salaries"],
     publishedAt: "2025-09-16",
-    image:
-      "https://images.unsplash.com/photo-1618044733300-9472054094ee?auto=format&fit=crop&w=1600&q=80",
+    image: "/assets/hero/warsaw.webp",
     views: 2689,
     content: `The Polish government has set the **minimum wage for 2026 at PLN 4,806 gross per month**, up from PLN 4,666 in 2025 — an increase of PLN 140, or about 3%. The **minimum hourly rate** for certain civil-law contracts rises from PLN 30.50 to **PLN 31.40**. Both amounts apply from **1 January 2026**.
 
@@ -252,8 +246,7 @@ Want to check whether a job offer meets the requirements? [Contact our team](/co
     category: "United Kingdom",
     tags: ["United Kingdom", "Skilled Worker Visa", "Policy Update"],
     publishedAt: "2025-07-23",
-    image:
-      "https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=1600&q=80",
+    image: "/assets/banner/home-bg.jpg",
     views: 1362,
     content: `The United Kingdom tightened its main work visa route on **22 July 2025**, following the government's Immigration White Paper published in May 2025. The changes affect anyone planning to move to the UK on a Skilled Worker visa.
 
@@ -282,8 +275,7 @@ Not sure which country fits your profile? [Contact our team](/contact).`
     category: "Poland",
     tags: ["Poland", "Work Permit", "Employment Law"],
     publishedAt: "2025-06-02",
-    image:
-      "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=80",
+    image: "/assets/hero/warehouse.webp",
     views: 4078,
     content: `A new law governing the employment of foreigners in Poland **entered into force on 1 June 2025**. The Act of 20 March 2025 on the conditions for entrusting work to foreigners replaces the rules previously set out in the Act on employment promotion, and changes how work permits and declarations are handled.
 
@@ -321,8 +313,7 @@ Our guides explain [how to get a work permit in Poland](/blog/how-to-get-a-work-
     category: "Poland",
     tags: ["Poland", "Residence Permit", "MOS"],
     publishedAt: "2025-04-28",
-    image:
-      "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1600&q=80",
+    image: "/assets/hero/consultation.webp",
     views: 3215,
     content: `Poland has switched residence procedures to digital-only filing. **Since 27 April 2025**, applications for a **temporary residence permit**, a **permanent residence permit** and an **EU long-term resident permit** must be submitted electronically through **MOS (Moduł Obsługi Spraw)** — the online case-handling system of the Office for Foreigners. Paper application forms are no longer accepted at voivodeship offices for these procedures.
 
@@ -358,8 +349,7 @@ EU Prime Serwis guides clients and employers through MOS applications — from s
     category: "Schengen & Travel",
     tags: ["Schengen", "Romania", "Bulgaria", "Travel"],
     publishedAt: "2025-01-03",
-    image:
-      "https://images.unsplash.com/photo-1584646098378-0874589d76b1?auto=format&fit=crop&w=1600&q=80",
+    image: "/assets/banner/lithuaniapage-banner.jpg",
     views: 2140,
     content: `Romania and Bulgaria became **full members of the Schengen area on 1 January 2025**, when checks on persons at their internal land borders were lifted. The decision was taken by the Council of the EU in December 2024 and completes a process that began on 31 March 2024, when checks at internal air and sea borders with both countries were removed.
 

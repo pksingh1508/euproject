@@ -1,3 +1,5 @@
+import { registration } from "@/lib/publishing";
+import { CONTACT_EMAIL } from "@/constants/site";
 import { LegalList, LegalPage, LegalSection } from "./LegalLayout";
 import React from "react";
 
@@ -28,8 +30,7 @@ const antiFraudData: AntiFraudData = {
       title: "Making Payments to EU Prime Serwis",
       paragraph1:
         "All payments must be made directly to EU Prime Serwis. Upon payment, clients may request an official receipt. The company always issues receipts for every payment received.",
-      paragraph2:
-        "All payments are also acknowledged in our central software system. For any queries related to your fees or payment details, you may contact us at info@eucareerserwis.pl"
+      paragraph2: `All payments are also acknowledged in our central software system. For any queries related to your fees or payment details, you may contact us at ${CONTACT_EMAIL}`,
     },
     heading2: {
       title: "Payments to Employees",
@@ -42,8 +43,8 @@ const antiFraudData: AntiFraudData = {
         subPara1:
           "The company will not be liable for any verbal or written agreements you enter into with an employee or their reference.",
         subPara2:
-          "If you have already made such payments, EU Prime Serwis cannot be held responsible for the outcome."
-      }
+          "If you have already made such payments, EU Prime Serwis cannot be held responsible for the outcome.",
+      },
     },
     heading3: {
       title: "Vendors Referred by Employees",
@@ -52,7 +53,7 @@ const antiFraudData: AntiFraudData = {
       paragraph2:
         "Using vendors suggested by an employee is discouraged, as it may expose clients to fraud.",
       paragraph3:
-        "The company will not be responsible for any financial losses resulting from such referrals."
+        "The company will not be responsible for any financial losses resulting from such referrals.",
     },
     heading4: {
       title: "Accuracy of Information and Documentation",
@@ -65,8 +66,8 @@ const antiFraudData: AntiFraudData = {
         subPara1:
           "Submission of false, misleading, or fraudulent documents is strictly prohibited.",
         subPara2:
-          "Cases based on fraudulent data will not be accepted, and EU Prime Serwis cannot be held accountable."
-      }
+          "Cases based on fraudulent data will not be accepted, and EU Prime Serwis cannot be held accountable.",
+      },
     },
     heading5: {
       title: "Preventing Fraud and Scams",
@@ -79,8 +80,8 @@ const antiFraudData: AntiFraudData = {
         subPara1:
           "Beware of individuals posing as visa officers. Genuine officers conduct meetings exclusively in official embassy or consulate premises and never solicit payments.",
         subPara2:
-          "Be cautious of fake websites, job scams, or offers that seem 'too good to be true'."
-      }
+          "Be cautious of fake websites, job scams, or offers that seem 'too good to be true'.",
+      },
     },
     heading6: {
       title: "Fraud Consequences in Europe",
@@ -92,8 +93,8 @@ const antiFraudData: AntiFraudData = {
         subTitle: "Consequences",
         subPara1: "Immediate visa refusal and a ten-year entry ban.",
         subPara2:
-          "Potential legal action under criminal law. Applicants remain personally responsible for their visa submissions."
-      }
+          "Potential legal action under criminal law. Applicants remain personally responsible for their visa submissions.",
+      },
     },
     heading7: {
       title: "Company Position on Honesty",
@@ -102,21 +103,20 @@ const antiFraudData: AntiFraudData = {
       paragraph2:
         "Fraudulent activity or misrepresentation can lead to a long-term ban and legal penalties.",
       paragraph3:
-        "Clients must remain vigilant against individuals who attempt to exploit their situation."
+        "Clients must remain vigilant against individuals who attempt to exploit their situation.",
     },
     heading8: {
       title: "Employment and Education Services",
       paragraph1:
         "EU Prime Serwis is a leading overseas career consulting firm in Poland and one of the largest B2C and B2B immigration consultancies in Europe.",
-      paragraph2:
-        "Company Registration Numbers: REGON: 382604058, NIP: 5252780856, KRS: 0000770916.",
+      paragraph2: `Company Registration Numbers: ${registration}.`,
       paragraph3: {
         subTitle: "Collaboration",
         subPara1:
           "The company collaborates with international universities, employers, and placement agencies to facilitate opportunities.",
         subPara2:
-          "However, EU Prime Serwis does not guarantee employment or university admission, nor does it charge candidates for confirmations."
-      }
+          "However, EU Prime Serwis does not guarantee employment or university admission, nor does it charge candidates for confirmations.",
+      },
     },
     heading9: {
       title: "Guarantees and Limitations",
@@ -125,7 +125,7 @@ const antiFraudData: AntiFraudData = {
       paragraph2:
         "Final decisions rest exclusively with immigration authorities, employers, and universities.",
       paragraph3:
-        "Employees are not authorised to make promises about guaranteed outcomes."
+        "Employees are not authorised to make promises about guaranteed outcomes.",
     },
     heading10: {
       title: "Contact Information",
@@ -134,7 +134,7 @@ const antiFraudData: AntiFraudData = {
       paragraph2:
         "Our Job Search Service for students includes Resume Writing, LinkedIn Profile Optimisation, and Resume Marketing.",
       paragraph3:
-        "This is not a placement or recruitment service and does not guarantee employment or admission."
+        "This is not a placement or recruitment service and does not guarantee employment or admission.",
     },
     heading11: {
       title: "Legal Compliance",
@@ -142,10 +142,9 @@ const antiFraudData: AntiFraudData = {
         "All services are delivered exclusively through our Registered Centres.",
       paragraph2:
         "Official company websites operate across more than five European countries.",
-      paragraph3:
-        "Registration Numbers: REGON: 382604058, NIP: 5252780856, KRS: 0000770916."
-    }
-  }
+      paragraph3: `Registration Numbers: ${registration}.`,
+    },
+  },
 };
 
 const byNumericSuffix =
@@ -156,7 +155,7 @@ const byNumericSuffix =
 const AntiFraudPolicy: React.FC = () => {
   const sections = Object.entries(antiFraudData.antiFraudPolicy)
     .filter(
-      ([key, value]) => key.startsWith("heading") && typeof value === "object"
+      ([key, value]) => key.startsWith("heading") && typeof value === "object",
     )
     .sort(byNumericSuffix("heading"))
     .map(([, value]) => value as Section);
@@ -185,7 +184,7 @@ const AntiFraudPolicy: React.FC = () => {
                 <LegalList
                   items={[
                     section.paragraph3.subPara1,
-                    section.paragraph3.subPara2
+                    section.paragraph3.subPara2,
                   ].filter(Boolean)}
                 />
               </div>

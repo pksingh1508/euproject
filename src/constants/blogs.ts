@@ -1,3 +1,9 @@
+import { permits } from "./guides/permits";
+import { residence } from "./guides/residence";
+import { abroad } from "./guides/abroad";
+import { business } from "./guides/business";
+import { documents } from "./guides/documents";
+import { living } from "./guides/living";
 import type { BlogPost } from "@/lib/content";
 
 /**
@@ -8,7 +14,7 @@ import type { BlogPost } from "@/lib/content";
  * flush-left so indented lines aren't rendered as code blocks. Images must
  * come from a host allowed in next.config.ts.
  */
-export const BLOGS: BlogPost[] = [
+export const featuredGuides: BlogPost[] = [
   {
     slug: "how-to-get-a-work-permit-in-poland",
     title: "How to Get a Work Permit in Poland: A Step-by-Step Guide",
@@ -17,8 +23,7 @@ export const BLOGS: BlogPost[] = [
     category: "Work Permits",
     tags: ["Poland", "Work Permit", "Employment"],
     publishedAt: "2026-09-22",
-    image:
-      "https://images.unsplash.com/photo-1586282391129-76a6df230234?auto=format&fit=crop&w=1600&q=80",
+    image: "/assets/hero/warsaw.webp",
     likes: 142,
     content: `Poland has become one of the most important destinations for non-EU workers in Europe. Employers in logistics, manufacturing, construction, hospitality and IT recruit abroad every year, and the process for hiring foreigners is well established. But for most non-EU citizens, a job offer is only the first step: before you can start work, you need the right permission — and your paperwork has to match your job exactly.
 
@@ -91,8 +96,7 @@ Our team reviews job offers and contracts, helps you put together a complete app
     category: "Residence",
     tags: ["Poland", "Residence Card", "Karta Pobytu"],
     publishedAt: "2026-09-08",
-    image:
-      "https://images.unsplash.com/photo-1607427293702-036933bbf746?auto=format&fit=crop&w=1600&q=80",
+    image: "/assets/hero/passport.webp",
     likes: 118,
     content: `A national visa gets you into Poland, but it has an end date. If you plan to stay longer — to keep working, run a business, study or live with your family — you will usually need a **temporary residence permit** (zezwolenie na pobyt czasowy). It is granted for up to three years and comes with a residence card (karta pobytu) which, together with your passport, also lets you travel to other Schengen countries for up to 90 days in any 180-day period.
 
@@ -165,8 +169,7 @@ EU Prime Serwis guides you through the whole residence application — from choo
     category: "Working Abroad",
     tags: ["Poland", "Lithuania", "Germany", "Croatia"],
     publishedAt: "2026-08-25",
-    image:
-      "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1600&q=80",
+    image: "/assets/banner/Italy--page-banner.jpg",
     likes: 97,
     content: `"Which country should I choose?" is one of the first questions we hear from candidates. There is no single right answer: the best destination depends on your skills, your budget, your family plans and how long you intend to stay. Here is how our four most popular work destinations compare.
 
@@ -231,8 +234,7 @@ We help candidates find opportunities in all four countries. Explore our [work d
     category: "Work Permits",
     tags: ["EU Blue Card", "Skilled Workers", "Residence Permit"],
     publishedAt: "2026-08-11",
-    image:
-      "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1600&q=80",
+    image: "/assets/hero/skilled-worker.webp",
     likes: 131,
     content: `If you are an engineer, IT specialist, doctor or another highly qualified professional, you may be eligible for two different routes into the European labour market: the **EU Blue Card** and a standard **national work-based permit**. Both let you live and work legally, but they differ in their requirements — and in what they offer you over time.
 
@@ -294,8 +296,7 @@ Choosing the wrong route can mean extra costs and months of delay. Our team revi
     category: "Business",
     tags: ["Poland", "Company Registration", "Business Setup"],
     publishedAt: "2026-07-28",
-    image:
-      "https://images.unsplash.com/photo-1519197924294-4ba991a11128?auto=format&fit=crop&w=1600&q=80",
+    image: "/assets/hero/company-registration.webp",
     likes: 88,
     content: `Poland is a popular base for entrepreneurs entering the European market: it offers access to the EU single market, competitive costs and a largely digital company registration process. The first big decision is the **legal form** of your business. Here are the four options we are asked about most often.
 
@@ -375,8 +376,7 @@ Our team and lawyers guide foreign founders through company registration in Pola
     category: "Business",
     tags: ["Employers", "Recruitment", "Compliance"],
     publishedAt: "2026-07-14",
-    image:
-      "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1600&q=80",
+    image: "/assets/hero/warehouse.webp",
     likes: 76,
     content: `Across Poland, employers in logistics, manufacturing, construction, hospitality, transport and healthcare are struggling to fill vacancies locally, and recruiting from outside the EU has become a long-term strategy for many of them. Done well, it brings in motivated, reliable staff. Done badly, it leads to delays, fines and workers who cannot legally start.
 
@@ -442,8 +442,7 @@ We provide end-to-end support — from sourcing and screening candidates to visa
     category: "Documents",
     tags: ["Apostille", "Translation", "Documents"],
     publishedAt: "2026-06-30",
-    image:
-      "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1600&q=80",
+    image: "/assets/hero/consultation.webp",
     likes: 64,
     content: `Almost every immigration process in Poland involves documents issued abroad: diplomas for a Blue Card, birth and marriage certificates for family reunification, police clearance certificates for some visas. Polish offices will generally only accept these documents if they have been **authenticated** in the country where they were issued and **translated into Polish by a sworn translator**. Getting this wrong is one of the most common — and most avoidable — causes of delay.
 
@@ -497,8 +496,7 @@ Our Authentication Serwis covers apostille support, document notarization, power
     category: "Residence",
     tags: ["Family Reunification", "Poland", "Relocation"],
     publishedAt: "2026-06-16",
-    image:
-      "https://images.unsplash.com/photo-1609220136736-443140cffec6?auto=format&fit=crop&w=1600&q=80",
+    image: "/assets/hero/relocation.webp",
     likes: 109,
     content: `Building a new life abroad is easier with your family by your side. Polish law allows foreigners who live in Poland legally to be joined by their closest family members through a **temporary residence permit for family reunification**. Here is how it works.
 
@@ -551,8 +549,7 @@ Our Family and Education Support service covers family relocation, dependent vis
     category: "Working Abroad",
     tags: ["Fraud Prevention", "Job Search", "Safety"],
     publishedAt: "2026-06-02",
-    image:
-      "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1600&q=80",
+    image: "/assets/hero/partnership.webp",
     likes: 156,
     content: `The demand for jobs in Europe is huge, and fraudsters know it. Fake recruiters advertise attractive jobs, collect "processing fees" and disappear — sometimes after sending documents that turn out to be forged. Some even pretend to represent well-known agencies or employers. The good news: most scams follow the same patterns, and a few simple checks expose them.
 
@@ -599,8 +596,7 @@ EU Prime Serwis is a registered Polish company (KRS: 0001133506). All payments a
     category: "Living in Poland",
     tags: ["Poland", "Relocation", "Checklist"],
     publishedAt: "2026-05-19",
-    image:
-      "https://images.unsplash.com/photo-1581553680321-4fffae59fccd?auto=format&fit=crop&w=1600&q=80",
+    image: "/assets/banner/lithuaniapage-banner.jpg",
     likes: 124,
     content: `You have your visa, your contract and your plane ticket — congratulations! The first weeks in a new country can feel overwhelming, but most of what you need to do follows a predictable order. Use this checklist to settle in with confidence.
 
@@ -649,4 +645,12 @@ EU Prime Serwis is a registered Polish company (KRS: 0001133506). All payments a
 
 We support our clients beyond the visa: accommodation support, document translation, health insurance, tax advisory and residence applications are all part of [Our Serwis](/our-serwis). [Contact us](/contact) if you need a hand during your first weeks.`
   }
+];
+
+// Rotate the six sections in the main feed when publication dates tie.
+const sections = [permits, residence, abroad, business, documents, living];
+const rows = Math.max(...sections.map(section => section.length));
+export const BLOGS: BlogPost[] = [
+  ...Array.from({length:rows},(_,row)=>sections.flatMap(section=>section.slice(row,row+1))).flat(),
+  ...featuredGuides
 ];

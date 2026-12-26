@@ -1,55 +1,109 @@
-import type { Metadata, Viewport } from "next";
+import type { Metadata } from "next";
 import "./globals.css";
-import Layout from "@/components/layout/Layout";
 import { fontVariables } from "@/fonts";
-import { Providers } from "@/components/providers/Providers";
-import { Toaster } from "react-hot-toast";
+import { ThemeProvider } from "next-themes";
+import { client } from "@/lib/ads";
+import {
+  origin,
+  library,
+  services,
+  sections,
+  company,
+  policies,
+  registration,
+} from "@/lib/publishing";
+import { Header, Brand, ReadingList } from "@/components/journal/Navigation";
+import { PrivacyChoices } from "@/components/journal/Advertising";
+import { CONTACT_EMAIL } from "@/constants/site";
 
 export const metadata: Metadata = {
-  title: "EU Prime Serwis - International Recruitment Agency",
-  description: "International Recruitment Agency in Europe"
+  metadataBase: new URL(origin),
+  title: "EU Prime Serwis | Working and living in Europe",
+  description:
+    "Read practical guides and immigration news on work permits, residence, hiring and building a life in Poland and across Europe.",
+  other: client ? { "google-adsense-account": client } : undefined,
 };
-
-export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#fbfaf7" },
-    { media: "(prefers-color-scheme: dark)", color: "#151a21" }
-  ]
-};
-
 export default function RootLayout({
-  children
-}: Readonly<{
+  children,
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${fontVariables} font-sans antialiased`}>
-        <Providers>
-          <Layout className="flex-1">{children}</Layout>
-          <Toaster
-            position="top-right"
-            reverseOrder={false}
-            toastOptions={{
-              duration: 4000,
-              style: {
-                background: "var(--popover)",
-                color: "var(--popover-foreground)",
-                border: "1px solid var(--border)",
-                borderRadius: "14px",
-                boxShadow: "var(--elev-2)",
-                fontSize: "14px",
-                padding: "12px 16px"
-              },
-              success: {
-                iconTheme: { primary: "var(--primary)", secondary: "var(--primary-foreground)" }
-              },
-              error: {
-                iconTheme: { primary: "var(--destructive)", secondary: "#fff" }
-              }
-            }}
+      <head>
+        {client && (
+          <script
+            async
+            crossOrigin="anonymous"
+            src={
+              "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" +
+              client
+            }
           />
-        </Providers>
+        )}
+      </head>
+      <body className={fontVariables}>
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="light"
+          enableSystem={false}
+        >
+          <ReadingList>
+            <a className="skip" href="#main">
+              Skip to content
+            </a>
+            <Header
+              library={library.map(
+                ({ href, title, category, tags, excerpt }) => ({
+                  href,
+                  title,
+                  category,
+                  tags,
+                  excerpt,
+                }),
+              )}
+              services={services}
+              sections={sections}
+              company={company}
+            />
+            <main id="main" className="wrap">
+              {children}
+            </main>
+            <footer>
+              <div className="wrap">
+                <div className="footgrid">
+                  <div>
+                    <Brand />
+                    <p>
+                      Practical guides to work, residence and everyday life in
+                      Europe.
+                    </p>
+                    <a href={"mailto:" + CONTACT_EMAIL}>{CONTACT_EMAIL}</a>
+                  </div>
+                  {Object.entries({
+                    Explore: [...sections, ...company],
+                    Services: services,
+                    Policies: policies,
+                  }).map(([name, links]) => (
+                    <div key={name}>
+                      <strong>{name}</strong>
+                      {links.map(([url, label]) => (
+                        <a key={url} href={url}>
+                          {label}
+                        </a>
+                      ))}
+                      {name === "Policies" && <PrivacyChoices />}
+                    </div>
+                  ))}
+                </div>
+                <div className="copyright">
+                  <span>© {new Date().getFullYear()} EU Prime Serwis</span>
+                  <span>{registration}</span>
+                </div>
+              </div>
+            </footer>
+          </ReadingList>
+        </ThemeProvider>
       </body>
     </html>
   );

@@ -1,4 +1,5 @@
-"use client";
+import { registration } from "@/lib/publishing";
+import { CONTACT_EMAIL } from "@/constants/site";
 import { LegalList, LegalPage, LegalSection } from "./LegalLayout";
 import React from "react";
 
@@ -31,8 +32,7 @@ const termsData: TermsData = {
     mainHeading: "EU Prime Serwis – Terms and Conditions",
     heading1: {
       title: "Company Overview and Data Protection Commitment",
-      paragraph1:
-        "EU Prime Serwis (NIP , KRS:  , REGON:  ) is committed to maintaining the highest standards of confidentiality and privacy. We operate in full compliance with European and Polish data protection regulations, including the General Data Protection Regulation (GDPR).",
+      paragraph1: `EU Prime Serwis (${registration}) is committed to maintaining the highest standards of confidentiality and privacy. We operate in full compliance with European and Polish data protection regulations, including the General Data Protection Regulation (GDPR).`,
       paragraph2:
         "All reasonable steps are taken to protect client information from unauthorized access, misuse, loss, alteration, or disclosure.",
       paragraph3:
@@ -41,7 +41,7 @@ const termsData: TermsData = {
         "Client data will never be disclosed to third parties without explicit consent, unless required by law.",
       paragraph5:
         "By engaging with EU Prime Serwis, clients acknowledge and agree to these terms and our data protection practices.",
-      subParagraphs: {}
+      subParagraphs: {},
     },
     heading2: {
       title: "Scope of Services and Client Eligibility",
@@ -57,7 +57,7 @@ const termsData: TermsData = {
         "EU Prime Serwis does not guarantee successful immigration approvals, employment offers, or related outcomes.",
       paragraph6:
         "Services are advisory in nature and are not a substitute for formal legal advice.",
-      subParagraphs: {}
+      subParagraphs: {},
     },
     heading3: {
       title: "Payment Conditions",
@@ -71,8 +71,8 @@ const termsData: TermsData = {
         subParagraph1: "Immigration authorities",
         subParagraph2: "Consulates",
         subParagraph3: "Testing centers",
-        subParagraph4: "Other regulatory entities"
-      }
+        subParagraph4: "Other regulatory entities",
+      },
     },
     heading4: {
       title: "Refund Eligibility",
@@ -88,8 +88,8 @@ const termsData: TermsData = {
         subParagraph1:
           "The client submits a complete Online Refund Claim Form.",
         subParagraph2:
-          "Supporting documents, such as a formal rejection letter, are provided."
-      }
+          "Supporting documents, such as a formal rejection letter, are provided.",
+      },
     },
     heading5: {
       title: "Force Majeure and Exceptional Circumstances",
@@ -104,7 +104,7 @@ const termsData: TermsData = {
         "In such cases, services will resume once feasible. Refunds are not issued for delays caused by uncontrollable circumstances.",
       paragraph8:
         "If a procedural issue on the company's part affects a client's case, EU Prime Serwis may review the matter in good faith and, at its discretion, provide a partial refund or alternative resolution.",
-      subParagraphs: {}
+      subParagraphs: {},
     },
     heading6: {
       title: "Third-Party Fees and Charges",
@@ -116,7 +116,7 @@ const termsData: TermsData = {
         "EU Prime Serwis fees are determined independently to reflect service quality and cannot be contested once registration is completed.",
       paragraph4:
         "Refunds or transfers of services are not permitted if the client voluntarily discontinues services.",
-      subParagraphs: {}
+      subParagraphs: {},
     },
     heading7: {
       title: "Confidentiality and Data Protection Obligations",
@@ -130,8 +130,8 @@ const termsData: TermsData = {
         "Transparency and cooperation are required to ensure effective consultancy.",
       subParagraphs: {
         subParagraph1: "Negatively impact the immigration case.",
-        subParagraph2: "Lead to disqualification from refund eligibility."
-      }
+        subParagraph2: "Lead to disqualification from refund eligibility.",
+      },
     },
     heading8: {
       title: "Limited Liability in Case of Immigration Policy Changes",
@@ -144,8 +144,8 @@ const termsData: TermsData = {
       subParagraphs: {
         subParagraph1: "Eligibility criteria",
         subParagraph2: "Timelines",
-        subParagraph3: "Final outcomes"
-      }
+        subParagraph3: "Final outcomes",
+      },
     },
     heading9: {
       title: "No Guarantee of Outcome or Employment",
@@ -157,8 +157,8 @@ const termsData: TermsData = {
       subParagraphs: {
         subParagraph1: "Immigration approval",
         subParagraph2: "Employment placement",
-        subParagraph3: "University admission"
-      }
+        subParagraph3: "University admission",
+      },
     },
     heading10: {
       title: "Anti-Chargeback Policy",
@@ -168,8 +168,8 @@ const termsData: TermsData = {
       subParagraphs: {
         subParagraph1: "Permanent blacklisting from EU Prime Serwis services.",
         subParagraph2: "Collection proceedings for outstanding balances.",
-        subParagraph3: "Recovery of related costs through legal action."
-      }
+        subParagraph3: "Recovery of related costs through legal action.",
+      },
     },
     heading11: {
       title: "Communication and Timely Updates",
@@ -182,8 +182,8 @@ const termsData: TermsData = {
         subParagraph2: "Changes to personal details or contact information.",
         subParagraph3: "Service delays",
         subParagraph4: "Interruptions",
-        subParagraph5: "Loss of refund eligibility"
-      }
+        subParagraph5: "Loss of refund eligibility",
+      },
     },
     heading12: {
       title: "Professional Integrity and Anti-Defamation Clause",
@@ -195,8 +195,8 @@ const termsData: TermsData = {
         "EU Prime Serwis is committed to addressing issues professionally and constructively.",
       subParagraphs: {
         subParagraph1: "Termination of services.",
-        subParagraph2: "Loss of refund eligibility."
-      }
+        subParagraph2: "Loss of refund eligibility.",
+      },
     },
     heading13: {
       title: "Final Agreement and Jurisdiction",
@@ -206,15 +206,14 @@ const termsData: TermsData = {
         "All disputes fall under the jurisdiction of Polish courts and will be governed by Polish law.",
       paragraph3:
         "Clients are encouraged to request clarification on any term before engaging services.",
-      paragraph4:
-        "For assistance or inquiries, clients may contact EU Prime Serwis at info@eucareerserwis.com.",
+      paragraph4: `For assistance or inquiries, clients may contact EU Prime Serwis at ${CONTACT_EMAIL}.`,
       subParagraphs: {
         subParagraph1: "Refund policies",
         subParagraph2: "Data protection commitments",
-        subParagraph3: "Client responsibilities"
-      }
-    }
-  }
+        subParagraph3: "Client responsibilities",
+      },
+    },
+  },
 };
 
 const byNumericSuffix =
@@ -225,7 +224,7 @@ const byNumericSuffix =
 export const TermsAndConditions: React.FC = () => {
   const sections = Object.entries(termsData.termsAndConditions)
     .filter(
-      ([key, value]) => key.startsWith("heading") && typeof value === "object"
+      ([key, value]) => key.startsWith("heading") && typeof value === "object",
     )
     .sort(byNumericSuffix("heading"))
     .map(([, value]) => value as Section);

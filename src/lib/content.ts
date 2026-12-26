@@ -72,7 +72,8 @@ export function articleMatches(
   article: Pick<Article, "title" | "excerpt" | "category" | "tags">,
   query: string
 ) {
-  return [article.title, article.excerpt, article.category, ...article.tags].some(
-    (field) => field.toLowerCase().includes(query)
-  );
+  const normalize = (text: string) =>
+    text.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replaceAll("ł", "l");
+  const fields = normalize([article.title, article.excerpt, article.category, ...article.tags].join(" "));
+  return normalize(query).trim().split(/\s+/).every(word => fields.includes(word));
 }
