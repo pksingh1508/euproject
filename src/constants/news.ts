@@ -81,7 +81,7 @@ The directive sets minimum standards, but each country applies them through its 
 
 ## Talk to us before you switch jobs
 
-If you hold a temporary residence and work permit in Poland and are thinking about a new job, [book a consultation](/book) and we will check what the move means for your status. Our [temporary residence card guide](/blog/temporary-residence-card-poland-guide) explains the basics.`
+If you hold a temporary residence and work permit in Poland and are thinking about a new job, [contact our team](/contact) and we will check what the move means for your status. Our [temporary residence card guide](/blog/temporary-residence-card-poland-guide) explains the basics.`
   },
   {
     slug: "germany-opportunity-card-chancenkarte",
@@ -128,7 +128,7 @@ In every case, you must also show that you can **support yourself financially** 
 
 The Opportunity Card suits independent professionals with recognised qualifications, some savings and at least basic German. If you would rather arrive with a job already secured, an employer-sponsored work visa is usually more predictable. Our guide to [choosing your first work destination in Europe](/blog/choosing-your-first-work-destination-in-europe) compares Germany with Poland, Lithuania and Croatia.
 
-Want to know whether you would score enough points? [Book a consultation](/book) and we will assess your profile.`
+Want to know whether you would score enough points? [Contact our team](/contact) and we will assess your profile.`
   },
   {
     slug: "ksef-mandatory-e-invoicing-poland",
@@ -164,7 +164,7 @@ Many foreign founders run Polish limited liability companies with directors base
 
 ## Get ready with expert support
 
-Our tax advisory team can help your company prepare for KSeF. If you are still planning to set up a business, our guide to [registering a company in Poland](/blog/registering-a-company-in-poland) is a good place to start — or [book a consultation](/book).`
+Our tax advisory team can help your company prepare for KSeF. If you are still planning to set up a business, our guide to [registering a company in Poland](/blog/registering-a-company-in-poland) is a good place to start — or [contact our team](/contact).`
   },
   {
     slug: "eu-entry-exit-system-launch",
@@ -272,7 +272,7 @@ For professionals with degrees and well-paid job offers, the UK remains an optio
 
 Many of these roles are in demand within the EU. Poland, Lithuania, Germany and Croatia all recruit workers from abroad at a range of skill levels — see our guide to [choosing your first work destination in Europe](/blog/choosing-your-first-work-destination-in-europe).
 
-Not sure which country fits your profile? [Book a consultation](/book) with our team.`
+Not sure which country fits your profile? [Contact our team](/contact).`
   },
   {
     slug: "poland-new-law-on-employing-foreigners",
@@ -348,7 +348,7 @@ Employers supporting work-based applications need someone who can complete and s
 
 ## Need help?
 
-EU Prime Serwis guides clients and employers through MOS applications — from setting up the account to the fingerprint appointment. Read our [temporary residence card guide](/blog/temporary-residence-card-poland-guide) or [book a consultation](/book).`
+EU Prime Serwis guides clients and employers through MOS applications — from setting up the account to the fingerprint appointment. Read our [temporary residence card guide](/blog/temporary-residence-card-poland-guide) or [contact our team](/contact).`
   },
   {
     slug: "romania-bulgaria-join-schengen-in-full",

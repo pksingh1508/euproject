@@ -72,7 +72,11 @@ function Controls({
 export function TopBanner() {
   const router = useRouter();
   const sectionRef = React.useRef<HTMLElement>(null);
-  const reduceMotion = useReducedMotion() ?? false;
+  const prefersReducedMotion = useReducedMotion();
+  // Match the server-rendered controls until the browser preference is available.
+  const [mounted, setMounted] = React.useState(false);
+  React.useEffect(() => setMounted(true), []);
+  const reduceMotion = mounted && !!prefersReducedMotion;
   const total = HERO_SLIDES.length;
   const carousel = useArcCarousel({ count: total, reduceMotion, containerRef: sectionRef });
   const { active, step, goTo, setPaused } = carousel;
@@ -82,19 +86,16 @@ export function TopBanner() {
   React.useEffect(() => setPaused("user", userPaused), [setPaused, userPaused]);
   React.useEffect(() => setPaused("focus", keyboardInside), [setPaused, keyboardInside]);
 
-  // A slide change swaps the buttons out from under keyboard focus; remember
-  // which one was focused so the same button on the next slide can take it.
-  const restoreCta = React.useRef<number | null>(null);
+  // Preserve keyboard focus when the slide changes.
+  const restoreCta = React.useRef(false);
   React.useEffect(() => {
     const focused = document.activeElement as HTMLElement | null;
-    const cta = focused?.closest<HTMLElement>("[data-hero-cta]");
-    restoreCta.current =
-      cta && focused?.matches(":focus-visible") ? Number(cta.dataset.heroCta) : null;
+    restoreCta.current = focused?.matches("[data-hero-cta]:focus-visible") ?? false;
   }, [active]);
-  const ctaRef = (index: number) => (el: HTMLAnchorElement | null) => {
+  const ctaRef = (el: HTMLAnchorElement | null) => {
     // Skip the outgoing button, which keeps focus until it unmounts.
-    if (!el || restoreCta.current !== index || el === document.activeElement) return;
-    restoreCta.current = null;
+    if (!el || !restoreCta.current || el === document.activeElement) return;
+    restoreCta.current = false;
     if (!document.activeElement || document.activeElement === document.body) el.focus();
   };
 
@@ -239,21 +240,13 @@ export function TopBanner() {
                   className="mt-8 flex flex-wrap items-center justify-center gap-3"
                 >
                   <Link
-                    ref={ctaRef(0)}
-                    data-hero-cta="0"
+                    ref={ctaRef}
+                    data-hero-cta
                     href={slide.cta.href}
                     className={cn(buttonVariants({ size: "lg" }), "group w-full sm:w-auto")}
                   >
                     {slide.cta.label}
                     <ArrowRight className="transition-transform duration-300 group-hover:translate-x-0.5" />
-                  </Link>
-                  <Link
-                    ref={ctaRef(1)}
-                    data-hero-cta="1"
-                    href="/book"
-                    className={cn(buttonVariants({ variant: "outline", size: "lg" }), "w-full sm:w-auto")}
-                  >
-                    Book a consultation
                   </Link>
                 </motion.div>
               </motion.div>

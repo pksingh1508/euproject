@@ -78,7 +78,7 @@ Processing times differ between regions and seasons — anything from several we
 
 ## How EU Prime Serwis can help
 
-Our team reviews job offers and contracts, helps you put together a complete application file, coordinates with your employer and guides you through the consulate stage — so that your paperwork matches your job from day one. [Book a free consultation](/book) to discuss your case.
+Our team reviews job offers and contracts, helps you put together a complete application file, coordinates with your employer and guides you through the consulate stage — so that your paperwork matches your job from day one. [Contact our team](/contact) to discuss your case.
 
 > This guide summarises the rules in force at the time of writing. Immigration rules change regularly and every case is different, so always confirm the current requirements before you apply.`
   },
@@ -154,7 +154,7 @@ After **five years of continuous legal residence**, you may qualify for an EU lo
 
 ## Let us guide you
 
-EU Prime Serwis guides you through the whole residence application — from choosing the right ground and checking your documents to coordinating your employer's part and keeping track of deadlines. [Book a consultation](/book) and we will review your situation.`
+EU Prime Serwis guides you through the whole residence application — from choosing the right ground and checking your documents to coordinating your employer's part and keeping track of deadlines. [Contact our team](/contact) and we will review your situation.`
   },
   {
     slug: "choosing-your-first-work-destination-in-europe",
@@ -221,7 +221,7 @@ Croatia has seen fast growth in foreign employment, especially in **tourism and 
 
 ## Talk it through with us
 
-We help candidates find opportunities in all four countries. Explore our [work destinations](/work), or [book a consultation](/book) and we will help you match your profile with the right country and the right employer.`
+We help candidates find opportunities in all four countries. Explore our [work destinations](/work), or [contact our team](/contact) and we will help you match your profile with the right country and the right employer.`
   },
   {
     slug: "eu-blue-card-vs-national-work-permit",
@@ -281,7 +281,7 @@ You are not locked in forever: many professionals start on a national permit and
 
 ## Get the right route from the start
 
-Choosing the wrong route can mean extra costs and months of delay. Our team reviews your qualifications, contract and salary and recommends the option that fits your plans. [Book a consultation](/book) to get started.
+Choosing the wrong route can mean extra costs and months of delay. Our team reviews your qualifications, contract and salary and recommends the option that fits your plans. [Contact our team](/contact) to get started.
 
 > Salary thresholds and requirements are updated regularly. Always check the current figures before signing a contract.`
   },
@@ -365,7 +365,7 @@ Polish companies pay corporate income tax (CIT) at a standard rate of **19%**, o
 
 ## Register your company with EU Prime Serwis
 
-Our team and lawyers guide foreign founders through company registration in Poland — from choosing the legal form to registration and the first compliance steps. Visit our [company registration page](/register-company) or [book a consultation](/book).`
+Our team and lawyers guide foreign founders through company registration in Poland — from choosing the legal form to registration and the first compliance steps. Visit our [company registration page](/register-company) or [contact our team](/contact).`
   },
   {
     slug: "hiring-foreign-workers-in-poland",
@@ -487,7 +487,7 @@ Documents in a foreign language must be translated into Polish by a **sworn tran
 
 ## Let us take care of the details
 
-Our Authentication Serwis covers apostille support, document notarization, power of attorney preparation and document verification, and we also offer document translation. See [Our Serwis](/our-serwis) or [book a consultation](/book) and we will tell you exactly what your documents need.`
+Our Authentication Serwis covers apostille support, document notarization, power of attorney preparation and document verification, and we also offer document translation. See [Our Serwis](/our-serwis) or [contact our team](/contact) and we will tell you exactly what your documents need.`
   },
   {
     slug: "bringing-your-family-to-poland",
@@ -541,7 +541,7 @@ In most cases, family members first come to Poland on a **national visa** and th
 
 ## We help families move together
 
-Our Family and Education Support service covers family relocation, dependent visas, study programmes and school admission assistance. [Book a consultation](/book) and we will map out the steps for your family.`
+Our Family and Education Support service covers family relocation, dependent visas, study programmes and school admission assistance. [Contact our team](/contact) and we will map out the steps for your family.`
   },
   {
     slug: "how-to-spot-a-fake-job-offer-abroad",

@@ -1,16 +1,13 @@
 "use client";
 import EmployerSection from "@/components/common/EmployerSection";
-import { FormCard } from "@/components/common/FormCard";
-import { MyForm } from "@/components/common/MyForm";
 import RotatingCircle from "@/components/common/RotatingCircle";
-import { Reveal } from "@/components/motion/Reveal";
 import React from "react";
 
 export default function page() {
   const partnerItems = [
     {
       id: "1",
-      text: "We are thrilled about the opportunity to work together. To begin our collaboration, we kindly request you to complete the provided form and take a moment to visit our work page, which outlines detailed information about the work process and the countries we operate in. This will give you valuable insight into how we can collaborate effectively."
+      text: "Visit our Work page to learn how recruitment works and which countries we serve. Email our team to discuss a partnership."
     },
     {
       id: "2",
@@ -25,19 +22,6 @@ export default function page() {
         items={partnerItems}
       />
       <RotatingCircle />
-      <section className="py-16 lg:py-20">
-        <div className="page-container">
-          <Reveal blur={false} distance={32} className="mx-auto max-w-2xl">
-            <FormCard
-              eyebrow="Free expert consultation"
-              title="Get in touch"
-              description="Please fill out the form below to become a Partner."
-            >
-              <MyForm />
-            </FormCard>
-          </Reveal>
-        </div>
-      </section>
     </div>
   );
 }

@@ -1,12 +1,9 @@
 "use client";
 import FlagCard from "@/components/common/FlagCard";
-import { FormCard } from "@/components/common/FormCard";
-import { MyForm } from "@/components/common/MyForm";
 import { ProcessFigure } from "@/components/common/ProcessFigure";
 import RotatingCircle from "@/components/common/RotatingCircle";
 import { SectionHeading } from "@/components/common/SectionHeading";
 import { StepWork } from "@/components/common/StepWork";
-import { Reveal } from "@/components/motion/Reveal";
 import { Stagger, StaggerItem } from "@/components/motion/Stagger";
 import { DESTINATION_DATA } from "@/constants/data";
 import React from "react";
@@ -36,7 +33,6 @@ export default function page() {
 
       <RotatingCircle />
 
-      {/* destinations + enquiry form */}
       <section className="relative py-16 lg:py-24">
         <div className="page-container">
           <SectionHeading
@@ -47,33 +43,16 @@ export default function page() {
             description="We help diverse industries to find and recruit the right talent for different job roles. We are focused on providing the best services dedicated to your business success."
           />
 
-          <div className="mt-14 grid gap-10 lg:grid-cols-[1.2fr_1fr] lg:gap-14">
-            {/* Left side - flags */}
-            <Stagger
-              className="grid content-start grid-cols-2 gap-4 sm:grid-cols-3 xl:grid-cols-4"
-              stagger={0.03}
-            >
-              {DESTINATION_DATA.map((item, index) => (
-                <StaggerItem key={index} blur={false} y={16}>
-                  <FlagCard flagImageUrl={item.url} countryName={item.name} />
-                </StaggerItem>
-              ))}
-            </Stagger>
-
-            {/* Right side - sticky form */}
-            <div>
-              <div className="lg:sticky lg:top-28">
-                <Reveal blur={false} distance={32}>
-                  <FormCard
-                    eyebrow="Free expert consultation"
-                    title="Sign up for a free expert consultation"
-                  >
-                    <MyForm />
-                  </FormCard>
-                </Reveal>
-              </div>
-            </div>
-          </div>
+          <Stagger
+            className="mt-14 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5"
+            stagger={0.03}
+          >
+            {DESTINATION_DATA.map((item, index) => (
+              <StaggerItem key={index} blur={false} y={16}>
+                <FlagCard flagImageUrl={item.url} countryName={item.name} />
+              </StaggerItem>
+            ))}
+          </Stagger>
         </div>
       </section>
     </div>

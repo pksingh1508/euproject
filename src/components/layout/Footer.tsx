@@ -1,14 +1,8 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import {
-  ArrowRight,
-  Mail,
-  MapPin,
-  MessageCircleMore,
-  Phone
-} from "lucide-react";
-import { CONTACT, SOCIAL_LINKS } from "@/constants/site";
+import { ArrowRight, Mail } from "lucide-react";
+import { CONTACT_EMAIL } from "@/constants/site";
 import { Reveal } from "@/components/motion/Reveal";
 import { Stagger, StaggerItem } from "@/components/motion/Stagger";
 import { cn } from "@/lib/utils";
@@ -40,7 +34,6 @@ const footerSections: FooterSection[] = [
       { label: "Blog", href: "/blog" },
       { label: "Immigration News", href: "/immigration-news" },
       { label: "Success Stories", href: "/success-story" },
-      { label: "Book Appointment", href: "/book" },
       { label: "About Us", href: "/about" }
     ]
   }
@@ -51,13 +44,6 @@ const bottomLinks: FooterLink[] = [
   { label: "Terms & Condition", href: "/terms" },
   { label: "Anti Fraud Policy", href: "/anti-fraud" },
   { label: "Privacy Policy", href: "/privacy" }
-];
-
-const contactItems = [
-  { icon: Phone, label: CONTACT.phones[0].label, href: CONTACT.phones[0].href },
-  { icon: MessageCircleMore, label: CONTACT.whatsapp.label, href: CONTACT.whatsapp.href },
-  { icon: Mail, label: CONTACT.email.label, href: CONTACT.email.href },
-  { icon: MapPin, label: CONTACT.address.full }
 ];
 
 /** Link with an underline that draws in from the left on hover. */
@@ -98,12 +84,6 @@ const Footer: React.FC = () => {
               Contact Us
               <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1" />
             </Link>
-            <Link
-              href="/book"
-              className="inline-flex h-12 items-center rounded-full border border-white/15 px-7 text-[15px] font-medium text-navy-foreground transition-colors duration-300 hover:border-white/30 hover:bg-white/5"
-            >
-              Book Appointment
-            </Link>
           </div>
         </Reveal>
 
@@ -124,21 +104,6 @@ const Footer: React.FC = () => {
               KRS Number: 0001133506, NIP Number: 7011228130, REGON Number:
               529955956
             </p>
-
-            <div className="mt-7 flex gap-2.5">
-              {SOCIAL_LINKS.map(({ label, href, icon: Icon }) => (
-                <a
-                  key={label}
-                  href={href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={label}
-                  className="inline-flex size-10 items-center justify-center rounded-full border border-white/10 text-navy-muted transition-all duration-300 ease-premium hover:-translate-y-0.5 hover:border-white/25 hover:bg-white/5 hover:text-navy-foreground"
-                >
-                  <Icon className="size-4" strokeWidth={1.75} />
-                </a>
-              ))}
-            </div>
           </StaggerItem>
 
           {footerSections.map((section) => (
@@ -162,24 +127,13 @@ const Footer: React.FC = () => {
             <h3 className="mb-6 text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-navy-foreground/90">
               Get in touch
             </h3>
-            <ul className="space-y-4">
-              {contactItems.map(({ icon: Icon, label, href }) => (
-                <li key={label} className="flex items-start gap-3.5">
-                  <span className="mt-0.5 inline-flex size-8 shrink-0 items-center justify-center rounded-full border border-white/10 text-gold">
-                    <Icon className="size-3.5" strokeWidth={1.75} />
-                  </span>
-                  {href ? (
-                    <a href={href} className={cn("mt-1.5 text-sm", linkClass)}>
-                      {label}
-                    </a>
-                  ) : (
-                    <p className="mt-1.5 text-sm leading-relaxed text-navy-muted">
-                      {label}
-                    </p>
-                  )}
-                </li>
-              ))}
-            </ul>
+            <a
+              href={`mailto:${CONTACT_EMAIL}`}
+              className={cn("inline-flex items-center gap-2 text-sm", linkClass)}
+            >
+              <Mail className="size-4 text-gold" aria-hidden />
+              {CONTACT_EMAIL}
+            </a>
           </StaggerItem>
         </Stagger>
 

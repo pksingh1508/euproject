@@ -130,7 +130,7 @@ const antiFraudData: AntiFraudData = {
     heading10: {
       title: "Contact Information",
       paragraph1:
-        "For questions or complaints, clients may reach out to our Service Integrity Officer at: +48 22 208 5497.",
+        "For questions or complaints, clients may email us and ask for the Service Integrity Officer.",
       paragraph2:
         "Our Job Search Service for students includes Resume Writing, LinkedIn Profile Optimisation, and Resume Marketing.",
       paragraph3:

@@ -1,8 +1,5 @@
 import EmployerSection from "@/components/common/EmployerSection";
-import { FormCard } from "@/components/common/FormCard";
-import { MyForm } from "@/components/common/MyForm";
 import RotatingCircle from "@/components/common/RotatingCircle";
-import { Reveal } from "@/components/motion/Reveal";
 import React from "react";
 
 export default function page() {
@@ -28,19 +25,6 @@ export default function page() {
         items={employerItems}
       />
       <RotatingCircle />
-      <section className="py-16 lg:py-20">
-        <div className="page-container">
-          <Reveal blur={false} distance={32} className="mx-auto max-w-2xl">
-            <FormCard
-              eyebrow="Free expert consultation"
-              title="Get in touch"
-              description="Please fill out the form below to become an Employer."
-            >
-              <MyForm />
-            </FormCard>
-          </Reveal>
-        </div>
-      </section>
     </div>
   );
 }

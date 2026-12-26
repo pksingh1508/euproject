@@ -37,7 +37,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     title: "Your path to a career in Europe",
     highlight: "career in Europe",
     description:
-      "Warsaw-based advisers guiding people and employers through visas, permits and recruitment — from first call to first day at work.",
+      "Warsaw-based advisers guiding people and employers through visas, permits and recruitment — from first enquiry to first day at work.",
     cta: { label: "About EU Prime Serwis", href: "/about" }
   },
   {
@@ -107,7 +107,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     title: "Your local experts in Warsaw",
     highlight: "in Warsaw",
     description:
-      "Visit our office at ul. Bolesława Prusa 2, or talk to our advisers by phone, WhatsApp or email — whichever suits you.",
+      "Email our Warsaw team with questions about work permits, visas or recruitment in Poland.",
     cta: { label: "Contact us", href: "/contact" }
   },
   {
