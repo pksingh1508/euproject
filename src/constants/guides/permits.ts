@@ -19,7 +19,15 @@ Make two columns on a sheet of paper. Under **entry and stay**, write the visa, 
 
 ## Find the gap
 
-Suppose your employer expects you on Monday, but your entry document starts on Wednesday. Send both dates to HR and ask for a revised plan. Confirm entry requirements with the consulate and the permitted start with the employer before committing money.`,
+Suppose your employer expects you on Monday, but your entry document starts on Wednesday. Send both dates to HR and ask for a revised plan. Confirm entry requirements with the consulate and the permitted start with the employer before committing money.
+
+## Read the issuer line before the dates
+
+A letter on company stationery usually describes a proposed job. A decision addressed to the company may authorise it to employ you on stated terms. Neither tells a border officer how long you may stay. On the visa itself, look for the territory, validity window, permitted duration and number of entries. A long validity window can still contain a much shorter allowance.
+
+## A return trip during probation
+
+Imagine using a single-entry visa to start work and planning to fly home for a wedding. Your contract and work permission might still have months to run when you return. Before leaving, identify the document that will support another entry and check transit requirements for every leg.`,
   },
   {
     slug: "poland-change-employer-single-permit",
@@ -41,7 +49,15 @@ Look for a named employer, job, hours and pay. Compare the legal company name ag
 
 Write down your final day, when you learned the old job would end and the proposed first shift. Ask the issuing office promptly which notification duties apply, whether you need an amendment or new authorisation, and what allows work during any wait.
 
-Give the new employer a conditional start date until you can answer that last question. A receipt for an application alone won't answer it.`,
+Give the new employer a conditional start date until you can answer that last question. A receipt for an application alone won't answer it.
+
+## Separate the resignation date from the last day
+
+Put the date you give notice, the effective end of employment and the proposed start at the new company on one timeline. For a single permit tied to an employer, the usual written notification deadline is **15 working days from losing the job**. Identify the voivode who granted the permit and keep proof of delivery. If relying on an amendment application to satisfy that duty, check the filing conditions and timing carefully.
+
+## When two companies share a brand
+
+Compare the entities in your decision and the new contract. A move to another subsidiary may change the employer even if the manager stays the same. Ask the new company what will cover work during processing before agreeing to a handover shift.`,
   },
   {
     slug: "visa-sponsorship-job-ad-poland",
@@ -61,7 +77,15 @@ Send this before the interview. “Which applications will your company handle? 
 
 ## Check the answer against the offer
 
-Put each promise beside the relevant contract paragraph. If the recruiter says the company covers flights but the document says reimbursement after probation, budget for the ticket yourself. Ask what happens if the start date changes or the visa is refused.`,
+Put each promise beside the relevant contract paragraph. If the recruiter says the company covers flights but the document says reimbursement after probation, budget for the ticket yourself. Ask what happens if the start date changes or the visa is refused.
+
+## Ask the recruiter to describe one step they own
+
+A useful reply sounds like “Our Polish company will submit the employer application after the final interview. We will send you the decision and agree a start date after your consular appointment.” Follow up with a request for the company name, who prepares each attachment and what happens if a consular appointment falls after induction.
+
+## Decode the vacancy wording
+
+“Relocation package” may mean a train ticket and two nights in a hotel. “Right to work required” may mean the employer expects you to qualify independently. If both appear in one advert, ask whether the team has budget and staff to handle an application for someone in your particular situation.`,
   },
   {
     slug: "poland-work-permit-authenticity",
@@ -83,7 +107,15 @@ Compare your name, the employer’s registered details, job description and date
 
 Use the issuing office’s own website to find its verification procedure. Ask what reference it needs and how to supply it securely. Avoid uploading a passport to a random “permit checker” from a message.
 
-If you feel rushed, save the conversation and pause payment. An expiring discount tells you nothing about the document.`,
+If you feel rushed, save the conversation and pause payment. An expiring discount tells you nothing about the document.
+
+## Verify the chain behind the attachment
+
+Find the company in an independent register. Use a contact route you obtained separately to ask whether its HR team commissioned this recruiter and recognises the vacancy. Then locate the issuing authority through its public directory. Ask how the named employer can verify the case reference if privacy rules prevent the authority discussing it with you.
+
+## What a real document can still get wrong
+
+A genuine decision for a similarly named worker can circulate as a sample. Compare the identity fields, employer, period and job conditions with your own offer. If the sender supplies only a cropped screenshot, request the complete original electronic document through a secure channel. Preserve the message history if money has changed hands.`,
   },
   {
     slug: "poland-seasonal-work-offer",
@@ -103,7 +135,15 @@ At an illustrative 32 zł per hour, 40 hours would produce 1,280 zł before dedu
 
 ## Check what happens at the end
 
-Ask for the last paid day, checkout date and return transport arrangements. Confirm which seasonal authorisation covers the duties. A move from picking fruit to a different company’s packing line deserves a fresh check.`,
+Ask for the last paid day, checkout date and return transport arrangements. Confirm which seasonal authorisation covers the duties. A move from picking fruit to a different company’s packing line deserves a fresh check.
+
+## Price a week when it rains
+
+Suppose a farm quotes a piece rate of PLN 4 a crate. At 40 accepted crates on five days the illustration gives PLN 800. At 25 on three days it gives PLN 300 before deductions. Ask who counts rejected crates, whether you can see the tally and how any legally required wage floor, downtime and accommodation costs are handled under the proposed agreement. These figures illustrate variability only.
+
+## Identify the end of the assignment
+
+A second harvest at another site could involve another grower. Get the legal name of each operator and check the permitted scope before moving. The residence route for continuing seasonal activity has its own entry conditions.`,
   },
   {
     slug: "poland-second-job-permit",
@@ -125,7 +165,15 @@ Write a short comparison with the contracting companies, actual workplaces, duti
 
 “Does my current status cover these additional duties for this company, or what separate permission is needed before Saturday?” Ask for the answer against your actual decision and circumstances.
 
-Even if you have broad access to employment, check rest time and transport. Finishing at midnight across town can make a six o’clock Monday start surprisingly difficult.`,
+Even if you have broad access to employment, check rest time and transport. Finishing at midnight across town can make a six o’clock Monday start surprisingly difficult.
+
+## Make a separate file for the weekend role
+
+Copy out the exact wording of any labour market access endorsement and find the underlying decision. Someone whose work rights follow from an independent status may have more flexibility than someone holding an employer-specific decision with similar wording on the plastic card. Ask the second business to identify which situation it is relying on and to record its reasoning.
+
+## Look at the shift boundary
+
+A Saturday restaurant shift ending at midnight leaves only six hours before a Sunday warehouse start at six. Include travel and changing time in your personal plan. Discuss fatigue, applicable rest requirements and any conflict clauses with both employers before accepting fixed weekend hours.`,
   },
   {
     slug: "poland-student-work-status",
@@ -147,7 +195,15 @@ Request confirmation of the course type, mode of study, enrolment date and expec
 
 Bring the confirmation and your current basis of stay. Ask the employer to identify the work entitlement it relies on and whether a change in enrolment triggers another check.
 
-Put a reminder before the earliest change. If your final exam moves forward, move the reminder too. That small update can prevent a whole month of shifts being scheduled on an outdated assumption.`,
+Put a reminder before the earliest change. If your final exam moves forward, move the reminder too. That small update can prevent a whole month of shifts being scheduled on an outdated assumption.
+
+## Ask the registrar for the wording payroll needs
+
+Request a dated certificate giving the institution, programme, mode of study and current enrolment period. A student discount card may remain in your wallet after an interruption. A timetable with weekday classes tells payroll little about the formal designation of the programme. Send the relevant certificate alongside evidence of a stay basis compatible with work.
+
+## Mark the dates when evidence changes
+
+Check what happens during approved leave, removal from the student list or a switch to part-time study. If the university records a change retroactively, tell HR promptly and establish whether another authorisation is necessary before the next shift. At graduation, replace enrolment evidence with evidence of completion.`,
   },
   {
     slug: "after-graduation-poland-job",
@@ -170,7 +226,15 @@ A hiring manager may accept a transcript for the interview. The person checking 
 
 “I completed my degree on 18 June. My university expects to issue the diploma in September. Can you review the attached completion certificate and confirm what is still outstanding?”
 
-Check your continued right to stay separately. Keep a copy of the response so a new recruiter can understand any agreed delay.`,
+Check your continued right to stay separately. Keep a copy of the response so a new recruiter can understand any agreed delay.
+
+## Choose between a job search and a signed offer
+
+Poland has a temporary residence option for eligible graduates looking for work or planning a business. The Office for Foreigners describes it as a one-off nine-month permit applied for directly after graduation. A graduate who already has a firm offer should compare the appropriate work-based residence route before choosing what to file.
+
+## Your diploma answers a different question
+
+Graduates of full-time studies at Polish universities can qualify for a work permit exemption. Check that your programme fits and retain evidence of its mode if the diploma leaves this unclear. The exemption alone cannot extend your stay. Ask the university what interim proof it issues while the diploma is being printed.`,
   },
   {
     slug: "work-permit-poland-delay",
@@ -192,7 +256,15 @@ Agree on a weekly update. Ask HR to tell you immediately about any request for a
 
 Suppose temporary accommodation costs 140 zł a night. A two-week delay adds 1,960 zł before food. Compare a flexible reservation with the cost of changing a prepaid one.
 
-If a recruiter offers a paid fast track, look for that service in the authority’s published procedures before sending money.`,
+If a recruiter offers a paid fast track, look for that service in the authority’s published procedures before sending money.
+
+## Find the queue that actually holds the case
+
+Ask HR for three milestones with dates. When did they send the application, when did the authority acknowledge it and has the authority since requested a correction? A screenshot of a completed draft settles none of these questions. If the company is waiting for your passport renewal, agree who will upload the replacement and how receipt will be confirmed.
+
+## Work backwards from induction
+
+Suppose training runs once a month and you still need a consular appointment after the decision. Ask for a provisional seat on the following course and written confirmation of what happens to accommodation booked for the first one. Keep ticket change fees separate from refundable deposits when comparing options.`,
   },
   {
     slug: "remote-work-poland-foreign-employer",
@@ -214,7 +286,15 @@ List arrival and departure dates, working days, holidays and any regular trips b
 
 Ask for named contacts covering immigration permission, payroll and tax, social insurance and access to customer data. A positive reply from IT only settles the laptop question.
 
-If you need to sign a lease, ask when the review will finish and whether the company has approved the proposed arrangement in writing.`,
+If you need to sign a lease, ask when the review will finish and whether the company has approved the proposed arrangement in writing.
+
+## Draw a map of an ordinary month
+
+Write down the country where you sit for each working day, where your employer is established and where you meet clients. A developer on a permanent schedule in Gdańsk presents a different payroll question from a colleague sent there for one installation. Share the expected pattern and the actual travel record with the employer’s payroll adviser.
+
+## Get four answers before changing address
+
+Ask who checked immigration permission for the physical work location, which social insurance system applies, who will handle withholding and whether company data can be accessed there. A manager’s permission to work remotely covers only the internal arrangement. Revisit the answer if occasional visits become a weekly commute.`,
   },
   {
     slug: "poland-agency-direct-contract",
@@ -236,7 +316,15 @@ Ask what happens when the gate scanner fails. Who records that you arrived? Who 
 
 Check how the agency and workplace appear in the documents supporting your employment. If a coordinator proposes moving you to another site, ask them to confirm whether the existing paperwork covers the change.
 
-Keep copies of approved hours somewhere you can access after the assignment ends, especially if your work account closes on the final day.`,
+Keep copies of approved hours somewhere you can access after the assignment ends, especially if your work account closes on the final day.
+
+## Trace the names on three different records
+
+Take an agency payslip, a site access badge and the proposed direct contract. The agency may pay your wages while the business on the badge supervises the work. A direct offer can move payroll to that business. For a temporary worker, the user employer can also be relevant to the existing permit conditions. Give HR both names when checking an amendment.
+
+## Close out the agency account
+
+Get an agreed last timesheet, an inventory of equipment returned and a date for final pay. If the agency supplies your room, settle the move-out and deposit terms in writing. A permanent badge may arrive before you have somewhere else to sleep.`,
   },
   {
     slug: "poland-promotion-permit-conditions",
@@ -258,7 +346,15 @@ Copy the old job description into one column and put the proposed duties alongsi
 
 Ask HR to review the comparison with the relevant office or adviser before assigning the new responsibilities. Get the agreed transition date in writing.
 
-Keep the promotion letter with your employment records. It will also help explain why later payslips and reference letters use different job titles.`,
+Keep the promotion letter with your employment records. It will also help explain why later payslips and reference letters use different job titles.
+
+## Compare duties in verbs
+
+“Senior operator” might mean running the same machine at a higher rate. It might also mean approving leave, training staff and signing off production. Ask your supervisor to mark which duties disappear, which remain and which become your responsibility. Compare hours, remuneration and contract type on separate lines so a pay rise does not hide a reduction in hours.
+
+## Record why an exception applies
+
+The single permit rules distinguish a change of job title with unchanged duties from a substantive change of role. Ask HR to identify the provision it relies on, keep the signed job description and set the effective date after any necessary authorisation is in place.`,
   },
   {
     slug: "poland-work-permit-expiry-calendar",
@@ -280,7 +376,15 @@ For each row, record the expiry, the earliest action date confirmed by the relev
 
 If your contract runs to December and employment permission ends in August, ask HR how it plans to cover September. A contract end date cannot answer that.
 
-Review the calendar after a passport replacement, promotion or job change. Mark completed steps only when you have the corresponding evidence.`,
+Review the calendar after a passport replacement, promotion or job change. Mark completed steps only when you have the corresponding evidence.
+
+## Build a calendar around dependencies
+
+Enter the last valid day shown on the work decision, the last day of authorised stay and the end of your contract as separate events. If the first expires on 30 June and the second on 31 August, put the June issue on the employer’s calendar too. A reminder in August cannot recover missed shifts in July.
+
+## Add an evidence column
+
+For every renewal, distinguish “requested”, “signed”, “received by authority” and “decided”. Attach the relevant receipt to each date. Ask the office which specific continuation rule would let you keep working if the decision is pending. Record the employer and conditions covered by that answer before relying on it.`,
   },
   {
     slug: "poland-job-loss-permit",
@@ -302,7 +406,15 @@ The day you received notice, your last shift and the formal end of employment ca
 
 Find the decision supporting your stay and contact the issuing authority promptly about deadlines, required notices and evidence. Explain whether you have already received another offer.
 
-Keep proof of any notice you send. A former employer may have duties of its own, so ask what you personally must do.`,
+Keep proof of any notice you send. A former employer may have duties of its own, so ask what you personally must do.
+
+## Prepare the notification while arranging final pay
+
+For an employer-specific temporary residence and work permit, check the duty to notify the granting voivode in writing within **15 working days** of losing the covered job. Use the actual termination date. Gather the decision reference, employer’s legal name, your identification details, termination evidence and an address for correspondence. Keep the accepted submission receipt with your copy.
+
+## If a new job is already lined up
+
+Ask the office whether a timely amendment application will fulfil the notice requirement in your circumstances. Confirm the route even when a recruiter promises a quick start. Permission to remain while finding another role and permission to work for that business require separate checks.`,
   },
   {
     slug: "work-permit-cost-breakdown-poland",
@@ -324,7 +436,15 @@ Find the procedure on the responsible authority’s website. Compare the named a
 
 A recruiter quotes 900 zł for documents. The translation quote accounts for 240 zł, leaving 660 zł unexplained. Ask for a written basis for the balance and a receipt for every legitimate payment.
 
-Walk away from promises that an extra payment guarantees a positive decision.`,
+Walk away from promises that an extra payment guarantees a positive decision.
+
+## Turn a package price into a ledger
+
+For each cost, write the legal payer, actual recipient, currency, due date and evidence you will receive. An employer application fee, a consular charge and optional help translating documents have different recipients. Verify public charges on the relevant office page for your route. Ask the intermediary to identify its basis for charging you personally before making a transfer.
+
+## Work out the downside
+
+If a quoted PLN 900 includes PLN 600 for travel and PLN 300 for an optional service, which part can you recover after a refusal? Ask for cancellation terms from each supplier. Stop if an agent introduces a second “release fee” payable to a private account after claiming approval.`,
   },
   {
     slug: "poland-van-driver-job",
@@ -346,7 +466,15 @@ Ask the transport manager which driving entitlement, professional qualifications
 
 For a three-day trip, list fuel advances, meals, parking and lodging. Mark which costs the company pays directly and when it reimburses the rest. Ask how to record delays.
 
-Finally, have the employer check your permission for the actual assignment, including any cross-border duties, before you accept a route.`,
+Finally, have the employer check your permission for the actual assignment, including any cross-border duties, before you accept a route.
+
+## Request a dispatch sheet for a typical run
+
+Look for the vehicle’s maximum authorised mass including any trailer, origin, destination, border crossings and whether goods are carried for hire or for the company itself. Those details help determine which transport rules apply. A licence category alone cannot answer questions about recording equipment, posting or rest periods. Ask the transport manager for the basis of any claimed exemption.
+
+## Count the time at the depot
+
+Take a run listed as six hours behind the wheel. Add an hour loading, half an hour checking returns and another hour completing paperwork. Ask dispatch how each period is recorded and paid and who arranges relief if a delay makes the next departure unsafe.`,
   },
   {
     slug: "posted-worker-poland-assignment",
@@ -368,7 +496,15 @@ Attending a meeting, training operators and physically installing equipment invo
 
 If a part arrives late, who approves the extra nights and checks whether the longer assignment is covered? Put that contact in your travel notes.
 
-Take the assignment letter and confirmation of applicable arrangements with you. A calendar invitation rarely explains why you are carrying tools into a client’s factory.`,
+Take the assignment letter and confirmation of applicable arrangements with you. A calendar invitation rarely explains why you are carrying tools into a client’s factory.
+
+## Follow the supervisor and the invoice
+
+Write down who employs you, who directs the work on site, which business receives the service and where wages are processed. A client visit to demonstrate equipment and a three-month installation under a service contract can trigger different host-country obligations. Ask the sending employer who checked Polish work permission and any posting notification.
+
+## What to keep on the assignment
+
+Where EU coordination applies, ask the competent institution about a portable A1 confirming the applicable social security legislation. Keep the dates, host address and assignment letter together. If the customer extends the installation, ask payroll to revisit all three before the original end date. A social security certificate cannot establish immigration rights.`,
   },
   {
     slug: "poland-trial-shift",
@@ -390,7 +526,15 @@ Ask the manager for the location, duration, duties, supervisor, pay arrangements
 
 “I’m happy to explain my workflow or demonstrate it on a sample during the interview. Can we schedule customer work after HR confirms my start date and written terms?”
 
-If you already worked, write down your hours, tasks and the person who requested them. Contact the labour inspectorate for guidance if there is a dispute.`,
+If you already worked, write down your hours, tasks and the person who requested them. Contact the labour inspectorate for guidance if there is a dispute.
+
+## Identify the moment the interview changes
+
+Watching a supervisor demonstrate a packing line is different from taking a station, scanning live orders and meeting a production target. Before handling customer goods, ask whether the exercise is a supervised simulation or productive work, who is responsible for safety and how any work time will be recorded and paid.
+
+## A reply you can use at the door
+
+“I can demonstrate my technique with a sample now. Before joining today’s orders, could we confirm my agreement, work clearance and safety induction with HR?” For Polish employment contracts, check written confirmation of the terms before starting. If you already worked, record times, instructions and witnesses for a labour inspectorate enquiry.`,
   },
   {
     slug: "poland-couple-work-rights",
@@ -412,7 +556,15 @@ Make a folder for each adult. For your partner, identify the basis of stay, whet
 
 For one month, compare projected rent, food, transport and insurance with the confirmed salary alone. Record the shortfall and multiply it by a realistic delay scenario.
 
-That exercise also tells you what to negotiate. Temporary housing can help more than a reimbursement paid at the end of the year.`,
+That exercise also tells you what to negotiate. Temporary housing can help more than a reimbursement paid at the end of the year.
+
+## Trace each partner’s route independently
+
+In a two-person household, one partner might hold a single permit tied to a logistics company. The other might be applying under a qualifying family reunification provision or simply visiting. Look up the legal provision on the second partner’s own decision. Family-related grounds differ, and a marriage certificate by itself cannot tell an employer whether a work permit exemption applies.
+
+## Plan for a change in the household
+
+Before the main earner leaves a job, check which pending applications rely on their income, insurance or continuing status. Ask each employer to assess the documents of the person it plans to hire. Budget for the possibility of different start dates.`,
   },
   {
     slug: "poland-work-authorisation-first-day",
@@ -434,6 +586,14 @@ Look for the agreed role, location, gross rate, working hours and start date. Re
 
 Find out where to clock in, who approves overtime and how a missed scan is corrected. Note the payroll cutoff and expected first payment.
 
-At the end of the day, compare your recorded hours with the rota while the supervisor can still remember the shift.`,
+At the end of the day, compare your recorded hours with the rota while the supervisor can still remember the shift.
+
+## Run a handover at the HR desk
+
+Ask HR to put the final contract next to the authorisation. Read the legal employer, job, working time, pay and relevant dates aloud together. For an exemption, identify the supporting record and when it will next be checked. For employment contracts, confirm the required medical clearance and safety arrangements before entering the work area.
+
+## Keep evidence from the first shift
+
+Record the supervisor, site, start and finish times, and how you log breaks. Save your signed copy in a place you can access without a work login. If the rota assigns you to another entity, ask for clarification while HR is available and before accepting the reassignment.`,
   },
 ];
