@@ -127,7 +127,7 @@ const pages = {
       ],
       [
         "About our articles",
-        "EU Prime Serwis publishes the guides and news on this site. Articles are general information. Check publication dates and the official resources linked in each article before acting. Advertising is labelled separately from editorial content.",
+        "EU Prime Serwis publishes these guides and news updates. We used AI to help draft and expand guides. Worked examples illustrate decisions and costs using sample figures. Check the dates and linked official guidance before acting, especially for immigration or tax matters. Articles provide general information and advertising is labelled separately.",
       ],
       [
         "Corrections and questions",

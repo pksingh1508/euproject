@@ -51,7 +51,7 @@ export interface SuccessStory {
 /** Estimated minutes to read a Markdown body at ~200 words per minute. */
 export function getReadingTime(markdown: string) {
   const words = markdown.trim().split(/\s+/).length;
-  return Math.max(1, Math.round(words / 200));
+  return Math.max(1, Math.ceil(words / 200));
 }
 
 /**

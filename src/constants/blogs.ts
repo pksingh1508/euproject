@@ -41,16 +41,16 @@ If you are not sure whether an exemption applies to you, check before you sign a
 
 ## The main routes to legal work
 
-**Work permits** come in several types. Types A to E are issued by the voivode (the regional governor's office), while seasonal permits are handled by the district labour office.
+Start with the actual employment arrangement. The [Mazowieckie province work permit guide](https://www.gov.pl/web/uw-mazowiecki/zezwolenia-na-prace-cudzoziemcow2) describes the categories under the June 2025 law. Older decisions and job adverts may still use letter codes.
 
-| Type | When it is used |
+| Arrangement | What to establish |
 | --- | --- |
-| A | Work for an employer whose registered office or branch is in Poland — by far the most common |
-| B | Serving on the management board of a Polish company for more than 6 months in a 12-month period |
-| C, D, E | Postings by a foreign employer to Poland, for example to a Polish branch or to deliver an export service |
-| Seasonal | Seasonal work in sectors such as agriculture, horticulture and tourism — up to 9 months in a calendar year |
+| Work for a Polish entity | Which company or temporary employment agency signs the contract |
+| A specified company function | The legal role, responsibilities and time spent in Poland |
+| Posting by a foreign employer | The sending employer, host, service and duration |
+| Seasonal employment | Whether the activity qualifies under the seasonal procedure handled by the district labour office |
 
-**Declarations on entrusting work** (oświadczenie o powierzeniu wykonywania pracy) are a simpler route for citizens of Armenia, Belarus, Georgia and Moldova, allowing work for up to 24 months. Citizens of Ukraine can generally be employed on the basis of a notification submitted by the employer.
+A registered employer declaration is available only for specified nationalities and eligible work. Ask the district labour office to confirm eligibility for the filing date and whether a special notification procedure applies. The worker also needs a compatible basis of stay.
 
 ## What changed in June 2025
 
@@ -65,11 +65,11 @@ You can read more in our news story on [Poland's new law on employing foreigners
 
 ## Step by step: from job offer to first day
 
-1. **Get a genuine job offer.** Confirm that the employer exists, check its entry in the National Court Register (KRS) and make sure the job title, working hours and salary are in writing. Pay must be at least the Polish minimum wage, adjusted for working time.
+1. **Get a genuine job offer.** Confirm that the employer exists, check its entry in the National Court Register (KRS) and make sure the job title, working hours and salary are in writing. Confirm the wage requirements for both the contract and the permit route.
 2. **The employer applies for the permit.** The application is filed online by the employer, not by you. You will be asked for a copy of your passport and details of your qualifications and experience.
 3. **Receive the permit.** Once the permit is issued, the employer sends you a copy. Check that your name, passport number, position and salary are correct.
 4. **Apply for a national (D-type) visa.** Book an appointment at the Polish consulate or visa centre responsible for your country of residence. You will typically need your passport, photos, the work permit, travel medical insurance, proof of accommodation and proof of sufficient funds.
-5. **Travel, sign and start.** Sign your written contract before your first working day. Your employer then registers you with the Social Insurance Institution (ZUS), which also gives you access to public healthcare.
+5. **Travel, sign and start.** Sign your written contract before your first working day. Check which social and health insurance registrations apply to your agreement.
 6. **Plan your next step early.** Your visa has an end date. If you plan to stay longer, prepare your [temporary residence card application](/blog/temporary-residence-card-poland-guide) well before it expires.
 
 Processing times differ between regions and seasons — anything from several weeks to a few months — so start as early as you can.
@@ -77,7 +77,7 @@ Processing times differ between regions and seasons — anything from several we
 ## Common mistakes that cost time
 
 - **Details that don't match.** The position, salary or working hours in your contract differ from those in the permit.
-- **Working for someone else.** A Type A permit covers one employer and one position. Taking a second job or switching employers usually requires a new permit.
+- **Working for someone else.** An employer-specific authorisation has defined conditions. Taking a second job or switching employers usually requires a new permit.
 - **Letting your visa run out.** Residence applications must be filed while your stay is still legal.
 - **Paying for "guaranteed" permits.** No one can guarantee a decision. Read our guide on [how to spot a fake job offer](/blog/how-to-spot-a-fake-job-offer-abroad).
 
@@ -118,15 +118,13 @@ Our advice: start preparing at least two to three months before your visa expire
 
 ## How the process works now
 
-Since 27 April 2025, residence applications are submitted **online only**, through the Office for Foreigners' MOS system (Moduł Obsługi Spraw). In practice:
+On **27 April 2026**, Poland launched electronic filing through MOS for most temporary residence, permanent residence and EU long-term resident applications. The [official launch notice](https://www.mos.cudzoziemcy.gov.pl/en/articles/information-on-the-launch-of-the-mos-system/) lists paper exceptions including specified intra-company transfers and some family cases involving a person abroad.
 
-1. **Create an account in MOS** and complete the application form.
-2. **Upload scans** of your passport, a recent photograph and the documents that support your application.
-3. **For work-based permits**, your employer completes and signs its part of the application (Annex 1) electronically.
-4. **Sign the application electronically** — with a trusted profile (Profil Zaufany), a qualified electronic signature or a personal signature.
-5. **Pay the fees** and keep the official confirmation of submission.
-6. **Attend your appointment** at the voivodeship office to give fingerprints and show your original passport.
-7. **Wait for the decision** and reply quickly to any letter asking for more documents — deadlines can be as short as 7 days.
+1. **Check access early.** Read the [MOS account instructions](https://www.gov.pl/web/udsc-en/mos-QA) and confirm you can authenticate through login.gov.pl.
+2. **Prepare the right attachments.** Follow the requirements for your purpose, including your passport, photograph and proof of required payments.
+3. **Coordinate annexes.** Where Annex 1 is required, give the employer time to complete and sign it electronically.
+4. **Sign and send.** Use the accepted signature method and save the official receipt (UPO). A saved draft is insufficient.
+5. **Attend when summoned.** Present originals and give fingerprints where required. Check notices promptly and meet the deadlines specified in them.
 
 Once the decision is positive, your card is produced and you will be told when and where to collect it.
 
@@ -140,7 +138,7 @@ Once the decision is positive, your card is produced and you will be told when a
 - documents specific to your purpose — for example an employment contract and the employer's annex,
 - proof of payment of the fees.
 
-Documents issued abroad generally need an apostille or legalization and a sworn Polish translation. Our guide to [preparing documents for Poland](/blog/apostille-legalization-sworn-translation-poland) explains how.
+Check authentication and translation requirements with the recipient. Some [EU public documents](https://europa.eu/youreurope/citizens/family/couple/getting-public-documents-accepted/) are exempt from apostille requirements. Our guide to [preparing documents for Poland](/blog/apostille-legalization-sworn-translation-poland) explains how.
 
 ## Mistakes that delay most cases
 
@@ -356,7 +354,7 @@ There is an important catch for foreigners: only non-EU nationals with certain r
 2. **Secure a registered office address** — a virtual office is acceptable for many businesses.
 3. **Sign the articles of association**, online through S24 or before a notary.
 4. **Register in the National Court Register (KRS).** All filings are electronic, and the tax (NIP) and statistical (REGON) numbers are assigned automatically.
-5. **Report the beneficial owners** to the Central Register of Beneficial Owners (CRBR) within 14 days of registration.
+5. **Report the beneficial owners** to the Central Register of Beneficial Owners (CRBR) where required. Check the [Ministry of Finance filing rules](https://www.gov.pl/web/finanse/zgloszenie-informacji-o-beneficjentach) as soon as the KRS entry is made.
 6. **Register for VAT** if your activity requires it, and open a business bank account.
 7. **Prepare for invoicing and accounting.** Companies keep full accounting books, and structured e-invoicing through KSeF is now mandatory — see our article on [KSeF e-invoicing](/immigration-news/ksef-mandatory-e-invoicing-poland).
 
@@ -388,9 +386,8 @@ The route depends on the candidate's nationality and current status:
 
 - **EU, EEA and Swiss citizens** can be hired without any permit.
 - **Candidates already in Poland** may hold a residence card or permit that allows work — but check the exact document, as many work-based permits are tied to a specific employer.
-- **Citizens of Armenia, Belarus, Georgia and Moldova** can be employed for up to 24 months on the basis of a declaration registered with the district labour office.
-- **Citizens of Ukraine** can generally start work on the basis of a notification submitted by the employer.
-- **Other nationalities** usually need a Type A work permit from the voivode, or a seasonal work permit for seasonal roles.
+- **Declaration or notification routes** have eligibility conditions that can change. Confirm current nationality, stay and activity rules with the district labour office before relying on either procedure.
+- **Other cases** may require an [employer work permit](https://www.gov.pl/web/uw-mazowiecki/zezwolenia-na-prace-cudzoziemcow2) or a seasonal permit. Confirm any exemption separately.
 
 ## Step 2: Apply the new rules correctly
 
@@ -609,14 +606,14 @@ EU Prime Serwis is a registered Polish company (KRS: 0001133506). All payments a
 
 ## Week 1: arrive and start work
 
+- **Check address registration (zameldowanie) immediately.** Deadlines vary by nationality, family status and length of stay. Check the [municipal registration instructions](https://www.gov.pl/web/gov/zamelduj-sie-na-pobyt-staly-dla-cudzoziemcow-en) before arrival and prepare identity, stay and housing documents.
 - **Get a Polish SIM card.** Prepaid cards must be registered with an ID document, which shop staff can do for you.
 - **Sign your employment contract** if you have not done so already — it must be in writing before you start work.
 - **Complete your onboarding:** the occupational medical examination and health and safety training.
-- **Check your ZUS registration.** Once your employer registers you, you are covered by public health insurance (NFZ).
+- **Check your ZUS registration.** Ask payroll to confirm your health insurance registration and effective date.
 
 ## Week 2: make it official
 
-- **Register your address (zameldowanie)** at the city or municipal office. Non-EU nationals generally have to register their place of stay no later than 30 days after moving in. You will need your passport and confirmation from your landlord.
 - **Get your PESEL number.** It is usually assigned when you register your address, and you will need it for banking, healthcare and online public services.
 - **Open a bank account.** Many Polish banks offer accounts for foreigners; bring your passport and, if you have them, your PESEL number and residence documents.
 - **Set up a trusted profile (Profil Zaufany).** It lets you sign documents and handle official matters online — including residence applications in the MOS system.
@@ -638,7 +635,7 @@ EU Prime Serwis is a registered Polish company (KRS: 0001133506). All payments a
 ## A few final tips
 
 - Get your **rental agreement in writing** — you will need it for both your address registration and your residence application.
-- If you stay in Poland for **more than 183 days in a year**, you will usually be treated as a Polish tax resident.
+- Check [Polish tax residence](https://podatki.gov.pl/en/tax-residence). Poland considers both the centre of your personal or economic interests and whether you spend more than 183 days in Poland during the tax year. Either can establish residence under domestic rules. A tax treaty may resolve dual residence.
 - Join local **expat and community groups** — they are a great source of practical advice.
 
 ## Settling in with EU Prime Serwis

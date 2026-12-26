@@ -1,4 +1,3 @@
-import { Ad } from "../journal/Advertising";
 type Props = { children: React.ReactNode; title: string };
 export function LegalPage({ crumb, children }: Props & { crumb: string }) {
   return (
@@ -13,17 +12,17 @@ export function LegalPage({ crumb, children }: Props & { crumb: string }) {
         )}
       </div>
       {children}
-      <Ad />
     </div>
   );
 }
 export function LegalSection({
+  id,
   number,
   title,
   children,
-}: Props & { number: number }) {
+}: Props & { number: number; id?: string }) {
   return (
-    <section className="entry">
+    <section className="entry scroll-mt-28" id={id}>
       <small>{String(number).padStart(2, "0")}</small>
       <div>
         <h2>{title}</h2>

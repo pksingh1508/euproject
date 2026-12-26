@@ -106,16 +106,16 @@ const antiFraudData: AntiFraudData = {
         "Clients must remain vigilant against individuals who attempt to exploit their situation.",
     },
     heading8: {
-      title: "Employment and Education Services",
+      title: "Verify a business or offer",
       paragraph1:
-        "EU Prime Serwis is a leading overseas career consulting firm in Poland and one of the largest B2C and B2B immigration consultancies in Europe.",
-      paragraph2: `Company Registration Numbers: ${registration}.`,
+        "Compare the legal name and authorised representatives with the Polish National Court Register (KRS). Anyone can copy a registration number into an email.",
+      paragraph2: `Company identifiers · ${registration}`,
       paragraph3: {
-        subTitle: "Collaboration",
+        subTitle: "Check third parties independently",
         subPara1:
-          "The company collaborates with international universities, employers, and placement agencies to facilitate opportunities.",
+          "Contact an employer or university using details from its own website to verify an offer and the person who sent it.",
         subPara2:
-          "However, EU Prime Serwis does not guarantee employment or university admission, nor does it charge candidates for confirmations.",
+          "Do not pay anyone who claims they can guarantee a place, permit or job.",
       },
     },
     heading9: {
@@ -128,21 +128,12 @@ const antiFraudData: AntiFraudData = {
         "Employees are not authorised to make promises about guaranteed outcomes.",
     },
     heading10: {
-      title: "Contact Information",
-      paragraph1:
-        "For questions or complaints, clients may email us and ask for the Service Integrity Officer.",
+      title: "Report impersonation",
+      paragraph1: `To check a message claiming to come from us, email ${CONTACT_EMAIL} with the sender’s address and date.`,
       paragraph2:
-        "Our Job Search Service for students includes Resume Writing, LinkedIn Profile Optimisation, and Resume Marketing.",
+        "Keep the original message and receipts. Remove personal identifiers from screenshots before sharing them. Never send passwords or payment codes.",
       paragraph3:
-        "This is not a placement or recruitment service and does not guarantee employment or admission.",
-    },
-    heading11: {
-      title: "Legal Compliance",
-      paragraph1:
-        "All services are delivered exclusively through our Registered Centres.",
-      paragraph2:
-        "Official company websites operate across more than five European countries.",
-      paragraph3: `Registration Numbers: ${registration}.`,
+        "If you sent money, contact your bank promptly and report suspected fraud to the police.",
     },
   },
 };

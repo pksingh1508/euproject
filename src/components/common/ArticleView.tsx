@@ -1,3 +1,4 @@
+import { guideSources } from "@/constants/guideSources";
 import Markdown from "react-markdown";
 import gfm from "remark-gfm";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
@@ -8,31 +9,6 @@ import { Save } from "../journal/Navigation";
 import { Cards, Stamp } from "../journal/Stories";
 
 function official(article: Article) {
-  if (article.slug === "pesel-number-poland-foreigners")
-    return [
-      "How to get a PESEL number",
-      "https://www.gov.pl/web/gov/uzyskaj-numer-pesel--usluga-dla-cudzoziemcow-en",
-    ];
-  if (article.slug === "poland-change-employer-single-permit")
-    return [
-      "Amending a single permit",
-      "https://mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/work/single-permit/permit-amendment/",
-    ];
-  if (article.slug === "mos-residence-application-receipt")
-    return [
-      "MOS questions and answers",
-      "https://www.gov.pl/web/udsc-en/mos-QA",
-    ];
-  if (article.slug === "poland-work-visa-vs-permit")
-    return [
-      "Work and residence permissions",
-      "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/work/single-permit/introduction/",
-    ];
-  if (article.slug === "poland-marriage-certificate-eu")
-    return [
-      "Public documents in the EU",
-      "https://europa.eu/youreurope/citizens/family/couple/getting-public-documents-accepted/index_en.htm",
-    ];
   if (article.slug.includes("ksef"))
     return ["KSeF invoicing system", "https://ksef.podatki.gov.pl/"];
   switch (article.category) {
@@ -96,11 +72,13 @@ export function ArticleView({
   }
   const [start, ...parts] = article.content.split(/^## /m);
   const headings = parts.map((x) => x.split("\n")[0]);
+  const sources = guideSources(article.slug);
   const [name, url] = official(article);
   const schema = {
     "@context": "https://schema.org",
     "@type": base === "/blog" ? "BlogPosting" : "NewsArticle",
     headline: item.title,
+    citation: sources.length ? sources.map((source) => source.url) : undefined,
     datePublished: item.publishedAt,
     image: origin + item.image,
     description: item.excerpt,
@@ -176,16 +154,39 @@ export function ArticleView({
                 </section>
               ))}
             </div>
-            <div className="note">
-              <strong>Check current requirements</strong>
-              <p>
-                This article reflects its publication date. Confirm current
-                rules with the relevant authority before making plans.
-              </p>
-              <a className="link" href={url}>
-                {name} ↗
-              </a>
-            </div>
+            {sources.length > 0 ? (
+              <section id="references" className="note scroll-mt-28">
+                <h2 className="text-xl font-semibold">Official references</h2>
+                <ul className="mt-4 space-y-5">
+                  {sources.map((source) => (
+                    <li key={source.url}>
+                      <a
+                        href={source.url}
+                        className="font-semibold underline underline-offset-4"
+                      >
+                        {source.name}
+                      </a>
+                      <p>{source.description}</p>
+                    </li>
+                  ))}
+                </ul>
+                <small>
+                  Examples are illustrative. Check the current rules with the
+                  authority handling your case.
+                </small>
+              </section>
+            ) : (
+              <div className="note">
+                <strong>Check current requirements</strong>
+                <p>
+                  This article reflects its publication date. Confirm current
+                  rules with the relevant authority before making plans.
+                </p>
+                <a className="link" href={url}>
+                  {name} ↗
+                </a>
+              </div>
+            )}
           </div>
           <aside>
             <div className="contents">
@@ -195,9 +196,15 @@ export function ArticleView({
                   {h}
                 </a>
               ))}
-              <a className="link" href={url}>
-                {name} <ArrowUpRight size={16} />
-              </a>
+              {sources.length ? (
+                <a className="link" href="#references">
+                  Official references ↓
+                </a>
+              ) : (
+                <a className="link" href={url}>
+                  {name} <ArrowUpRight size={16} />
+                </a>
+              )}
             </div>
           </aside>
         </div>

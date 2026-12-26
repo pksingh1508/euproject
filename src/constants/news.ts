@@ -307,39 +307,33 @@ Our guides explain [how to get a work permit in Poland](/blog/how-to-get-a-work-
   },
   {
     slug: "poland-residence-permit-applications-move-online",
-    title: "Poland Moves Residence Permit Applications Fully Online",
+    title: "Poland Launches Electronic Residence Filing Through MOS",
     excerpt:
-      "Since 27 April 2025, applications for temporary residence, permanent residence and EU long-term resident permits in Poland must be submitted electronically through the MOS system. Paper forms are no longer accepted.",
+      "Most applications moved to MOS on 27 April 2026. Check the paper exceptions, proof of submission and steps that still require a visit.",
     category: "Poland",
     tags: ["Poland", "Residence Permit", "MOS"],
-    publishedAt: "2025-04-28",
+    publishedAt: "2026-04-27",
     image: "/assets/hero/consultation.webp",
-    views: 3215,
-    content: `Poland has switched residence procedures to digital-only filing. **Since 27 April 2025**, applications for a **temporary residence permit**, a **permanent residence permit** and an **EU long-term resident permit** must be submitted electronically through **MOS (Moduł Obsługi Spraw)** — the online case-handling system of the Office for Foreigners. Paper application forms are no longer accepted at voivodeship offices for these procedures.
+    views: 0,
+    content: `Poland launched electronic submission for most temporary, permanent and EU long-term residence applications on **27 April 2026**. An earlier version of this article gave the wrong year and described the whole process as online. The change concerns filing. Applicants may still need to visit the provincial office.
 
-## How filing works now
+## Who still uses paper?
 
-1. **Create an account in MOS** and fill in the application online.
-2. **Attach scans** of your passport, a recent photograph and the supporting documents for your case.
-3. **Employer's part:** for work-based permits, the employer completes and signs its section of the application (Annex 1) electronically.
-4. **Sign electronically**, using a trusted profile (Profil Zaufany), a qualified electronic signature or a personal signature.
-5. **Pay the fees** and keep the official confirmation of submission.
-6. **Attend in person** at the voivodeship office when invited, to give fingerprints and present your original passport.
+The [official MOS announcement](https://www.mos.cudzoziemcy.gov.pl/en/articles/information-on-the-launch-of-the-mos-system/) retains paper applications for intra-corporate transfers and specified long-term mobility of managers, specialists and trainees. It also lists family reunification and certain family cases involving Polish, EU or qualifying UK citizens when the foreign applicant is outside Poland. Check the precise relationship and location conditions before choosing a channel.
 
-## What this means for applicants
+For cases that moved online, the transition depended on receipt at the office. Posting a paper application before the change did not by itself establish timely delivery.
 
-- **Submission is electronic.** Applications must still be filed while your stay in Poland is legal, so don't leave it to the last day.
-- **You need a way to sign electronically.** A trusted profile requires a PESEL number, so first-time applicants without one may need a qualified electronic signature instead.
-- **Scan quality counts.** Blurry or incomplete scans are a common reason for requests to supplement an application.
-- **Keep an eye on your account.** Letters and deadlines can arrive electronically, and response times can be short.
+## What proves submission?
 
-## What this means for employers
+Follow the [Office for Foreigners account and filing instructions](https://www.gov.pl/web/udsc-en/mos-QA). Arrange access through login.gov.pl, prepare the required scans and proof of payment and allow time for any employer or institution to sign its annex. Sign the complete application, send it and download the official confirmation of receipt (UPO).
 
-Employers supporting work-based applications need someone who can complete and sign Annex 1 electronically. Build this step into your onboarding process so that it does not hold up your employees' applications.
+Compare the identifier on the receipt with the saved submission. An account, completed draft or signed employer annex alone cannot show that the final application reached the authority.
 
-## Need help?
+## What happens afterwards?
 
-EU Prime Serwis guides clients and employers through MOS applications — from setting up the account to the fingerprint appointment. Read our [temporary residence card guide](/blog/temporary-residence-card-poland-guide) or [contact our team](/contact).`
+Watch for correspondence, keep the originals and attend for fingerprints or identity checks when required. If you need to travel, establish your return documents separately. A receipt alone gives no right to cross the border or start a job.
+
+Read the [residence filing checklist](/blog/temporary-residence-card-poland-guide) and [how to check an MOS receipt](/blog/mos-residence-application-receipt).`
   },
   {
     slug: "romania-bulgaria-join-schengen-in-full",

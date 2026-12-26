@@ -21,7 +21,15 @@ Imagine rent of 2,000 zł, building charges and utilities of 550 zł, groceries 
 
 Add the deposit, temporary accommodation, bedding and any overlap between leases. Check when the first salary reaches your account.
 
-The most useful number is the cash you need on the day before payday, when the deposit has already left your account.`,
+The most useful number is the cash you need on the day before payday, when the deposit has already left your account.
+
+## Find the minimum balance during the month
+
+A household can cover its monthly expenses and still run short on the fifth. Put each payment on its actual date, beginning with rent, travel pass and subscriptions. If PLN 3,100 leaves before payday and you arrive with PLN 2,500 after paying the deposit, the immediate shortfall is PLN 600 regardless of the salary due later.
+
+## Give irregular costs a monthly place
+
+Divide annual travel, replacement clothing and insurance bills by twelve. Include a separate provision for utility settlements if the rent includes advances. After four weeks, replace estimates with receipts and flag any category that looked cheap only because you arrived with supplies.`,
   },
   {
     slug: "pesel-number-poland-foreigners",
@@ -43,7 +51,15 @@ If an institution says a number is required and you cannot register an address, 
 
 Keep the confirmation in a private folder. Ask why a company needs the number before entering it on a website.
 
-A PESEL number identifies you. Check your residence and employment documents separately when dealing with immigration questions.`,
+A PESEL number identifies you. Check your residence and employment documents separately when dealing with immigration questions.
+
+## Choose the municipal procedure
+
+Gov.pl explains that registering residence for a stay of more than 30 days leads to assignment of a PESEL number if needed. If registration is unavailable and a legal requirement calls for the number, ask the institution requesting it to identify the provision. Take that information and proof of identity to the municipal office for the separate application.
+
+## What to check at the counter
+
+Compare the spelling, date of birth and passport details with your document before leaving. If you lived in Poland years ago, ask whether a number already exists. Getting a PESEL does not automatically activate a trusted profile, register you for insurance or grant residence rights.`,
   },
   {
     slug: "rent-flat-poland-czynsz-media",
@@ -65,7 +81,15 @@ An example listing shows 2,500 zł rent, 620 zł administration and 180 zł esti
 
 **Kaucja** means deposit. If it is 3,000 zł, the move-in cash in this example reaches 6,300 zł before any agency fee.
 
-Ask for the latest utility reconciliation. A low monthly advance can lead to a later balancing payment.`,
+Ask for the latest utility reconciliation. A low monthly advance can lead to a later balancing payment.
+
+## Translate the listing into payment instructions
+
+Ask the owner to label **odstępne** or the amount retained by the landlord, **czynsz administracyjny** for building charges and **media** for utilities. Advertisers use these words inconsistently. Ask for a recent redacted statement and identify whether hot water, heating, waste and electricity appear on it. Check which charges depend on the number of residents.
+
+## Watch for a double count
+
+If a PLN 750 building charge includes a PLN 180 heating advance, adding another PLN 180 to the monthly total overstates regular payments. A later settlement can still change the final cost. Find the adjustment period and agree who covers consumption before your tenancy began.`,
   },
   {
     slug: "warsaw-vs-krakow-vs-wroclaw",
@@ -87,7 +111,15 @@ Locate a grocery shop, clinic, park and language class near each address. For a 
 
 Spend one weekday evening and one weekend morning in the neighbourhood if possible. Listen for noise and try the walk from the stop with a bag of groceries.
 
-Rank each location on your three most important needs. A city with fewer overall attractions may offer more free time every week.`,
+Rank each location on your three most important needs. A city with fewer overall attractions may offer more free time every week.
+
+## Build three comparable neighbourhood samples
+
+For each city, choose a specific workplace or campus and a maximum door-to-door journey. Collect several current listings within that limit for the same room type and lease term. Remove duplicate listings and add compulsory charges. Compare the middle total in each group. Record how many genuinely suitable options remain after you apply your budget.
+
+## Stress-test a difficult day
+
+Try the route from a candidate flat to work, a clinic and a late supermarket on a wet evening. Check the last connection and the distance from the stop. Warsaw’s zone information helps with one city only. Use each local operator’s rules before comparing pass prices.`,
   },
   {
     slug: "poland-rental-deposit-handover",
@@ -109,7 +141,15 @@ Check appliances, taps, floors, window locks and furniture. Note the number of k
 
 Replace “normal wear” with “two scratches on the bedroom wardrobe beside the handle.” Report anything you discover after moving in promptly in writing.
 
-At departure, use the same room order and photograph the final readings. Ask for an itemised explanation of any proposed deductions and retain the rental agreement and payment records.`,
+At departure, use the same room order and photograph the final readings. Ask for an itemised explanation of any proposed deductions and retain the rental agreement and payment records.
+
+## Turn the handover into a shared record
+
+The Polish term **protokół zdawczo-odbiorczy** is useful when asking for a handover report. Include dates, the address, meter serial numbers and readings, keys, furniture and existing damage. Agree a photo index with the owner so “photo 12” identifies a specific scratch on the hallway floor. Keep matching signed copies and proof of the deposit transfer.
+
+## Repeat the same inspection when leaving
+
+Recreate the original photo angles and document repairs already agreed. Ask for an itemised account of proposed deductions and supporting bills. Keep the date possession was returned distinct from the date of the final utility statement. Check the rules applicable to your particular lease.`,
   },
   {
     slug: "poland-bank-account-foreigners",
@@ -131,7 +171,15 @@ Which fees depend on salary deposits or card activity? What happens in a month w
 
 If your device is lost, how do you recover access? Can you get support in a language you understand? Confirm the process directly with the bank.
 
-Before giving payroll your account details, compare the account holder name and number with your bank confirmation. Send them only through the employer’s designated channel.`,
+Before giving payroll your account details, compare the account holder name and number with your bank confirmation. Send them only through the employer’s designated channel.
+
+## Name the account you need
+
+Ask whether the product is a standard current account, a basic payment account or a package including credit. People legally resident in the EU have protections when applying for a basic payment account, subject to conditions and checks. These protections do not promise an overdraft or every commercial product. Ask which evidence the branch accepts for your particular status.
+
+## Compare a complete transfer
+
+For the same PLN amount, request the final sum a recipient abroad would receive. Compare the exchange rate, fixed fee and any intermediary deduction. Check whether the account’s monthly fee waiver depends on salary deposits, debit card purchases or a minimum balance.`,
   },
   {
     slug: "poland-payslip-brutto-netto",
@@ -153,7 +201,15 @@ Identify basic pay, premiums, overtime, bonuses and reimbursements. Check the ho
 
 Ask payroll to explain contributions, tax entries and any deductions for accommodation or advances. Your contract type and individual circumstances affect the calculation.
 
-If the difference remains unexplained, send a small reconciliation showing the statement amount, transfer date and exact difference. Keep the reply with that month’s records.`,
+If the difference remains unexplained, send a small reconciliation showing the statement amount, transfer date and exact difference. Keep the reply with that month’s records.
+
+## Trace one absence through payroll
+
+Suppose your June statement includes a day away from work. Check how HR classified it, which dates the payroll period covers and whether an adjustment relates to an earlier month. Compare the attendance record with the line description. Two workers with the same base salary can receive different bank credits because of deductions, benefits or personal tax arrangements.
+
+## Request the calculation behind one amount
+
+“Proszę o wyjaśnienie sposobu obliczenia wynagrodzenia za czerwiec” asks for an explanation of June’s pay calculation. Identify the line and amount you cannot reconcile. For employment contracts, the Labour Inspectorate explains access to records underlying the calculation. Share the query privately with payroll.`,
   },
   {
     slug: "poland-public-transport-ticket",
@@ -175,7 +231,15 @@ Check the permitted zones, duration and activation instructions. A paper ticket 
 
 If your route takes 35 minutes on a good day, compare the longer ticket with the risk of waiting for a connection. Check how delays are treated under local rules.
 
-Keep the device, card or paper proof required for inspection accessible throughout the journey. If using a reduced fare, verify the evidence needed to qualify.`,
+Keep the device, card or paper proof required for inspection accessible throughout the journey. If using a reduced fare, verify the evidence needed to qualify.
+
+## Follow the product from purchase to inspection
+
+A paper ticket in your pocket, an unused mobile purchase and a pass already associated with an account can require different actions before travel. Read the operator’s instructions for validation or activation. Check what an inspector must see and whether a discounted fare requires separate evidence. Keep enough battery to display a mobile ticket.
+
+## Check the edge of the network
+
+A bus stop with a familiar city logo can sit beyond your ticket zone. Search the destination stop and line, including any replacement bus. For airport journeys, check the train operator as well as the route. A city fare may cover only certain services or sections.`,
   },
   {
     slug: "poland-monthly-pass-vs-tickets",
@@ -197,7 +261,15 @@ With an illustrative 120 zł pass and a 5 zł single journey, the costs are equa
 
 Add weekend trips and subtract holidays or days away. Check whether the pass covers your airport route, regional train or outer zone before counting those savings.
 
-Look at the validity period. A month starting on activation may suit a mid-month arrival differently from a calendar-month product.`,
+Look at the validity period. A month starting on activation may suit a mid-month arrival differently from a calendar-month product.
+
+## Count paid journeys instead of vehicles
+
+If one time ticket covers a tram and a bus, those two boardings can consume just one fare. Suppose a hypothetical pass costs PLN 120 and each covered journey costs PLN 5. Twelve return days cost PLN 120. On the thirteenth day the pass saves money, provided it covers the same zones and services.
+
+## Compare the correct dates
+
+Mark an upcoming holiday, weekend outings and the day your employer’s travel subsidy begins. Check whether the product runs for a calendar month or a fixed number of days after activation. Include replacement costs if a personal card is required and any trips outside the pass area.`,
   },
   {
     slug: "poland-grocery-budget-one-person",
@@ -219,7 +291,15 @@ Choose two breakfast options, a staple such as potatoes or rice, two protein sou
 
 Compare price per kilogram or litre. Check whether an advertised discount depends on a loyalty account or buying several packs. Put the full basket price into your calculation.
 
-After a week, list what you threw away and what you had to buy twice. Adjust quantities before looking for a cheaper supermarket.`,
+After a week, list what you threw away and what you had to buy twice. Adjust quantities before looking for a cheaper supermarket.
+
+## Compare the cost of food you actually eat
+
+A kilogram of produce for PLN 8 looks cheaper than 500 grams for PLN 5. If you throw away 400 grams of the larger bag, the usable portion costs about PLN 13.33 per kilogram. The smaller bag costs PLN 10 per usable kilogram if you finish it. Repeat this check for bread and dairy before buying in bulk.
+
+## Build a week around overlapping ingredients
+
+Choose two dinners that share vegetables, plan one lunch using the leftovers and set aside a freezer portion for a late shift. Record household supplies separately at checkout. A large detergent purchase can make a normal food week look unusually expensive.`,
   },
   {
     slug: "poland-nfz-family-doctor",
@@ -241,7 +321,15 @@ Confirm your entitlement to publicly funded care and how to document it. Ask the
 
 Ask how appointments are booked, which languages are available and how to obtain an interpreter if needed. Confirm any charges before choosing a private appointment.
 
-Save the clinic’s official booking instructions and opening hours. Establishing access while you have time makes the first routine appointment easier to arrange.`,
+Save the clinic’s official booking instructions and opening hours. Establishing access while you have time makes the first routine appointment easier to arrange.
+
+## Learn the three names used at reception
+
+**POZ** is primary care. **Przychodnia** is a clinic. **Deklaracja wyboru** is a declaration of choice. Ask whether the clinic provides NFZ-funded primary care, whether the selected doctor accepts new patients and how to submit the declaration. Check arrangements for each family member separately. A PESEL identifies you but does not by itself prove entitlement.
+
+## Make the first call easier
+
+“Czy mogę złożyć deklarację wyboru lekarza POZ?” asks whether you can submit the doctor selection declaration. Ask which documents to bring and how routine appointments are booked. If coverage cannot be confirmed, ask the clinic and NFZ what evidence is appropriate for your status.`,
   },
   {
     slug: "poland-apartment-winter-heating",
@@ -263,7 +351,15 @@ Imagine twelve advances of 180 zł. You paid 2,160 zł. If the cost allocated to
 
 Compare your handover readings and tenancy dates with the period being billed. Ask the landlord to explain how the cost was divided between occupants.
 
-Keep the settlement when deciding what you can afford next year. It is more informative than a single summer bill.`,
+Keep the settlement when deciding what you can afford next year. It is more informative than a single summer bill.
+
+## Find out how the building allocates heat
+
+Ask whether the flat has individual metering, radiator allocators or a shared allocation formula. Identify fixed building costs and the portion based on measured use. A number displayed on a radiator device may be an allocation unit, so multiplying it by an electricity tariff can produce a meaningless estimate. Ask for the previous settlement with identifying details removed.
+
+## Reconcile the advance payments
+
+If twelve PLN 200 advances are credited against PLN 2,850 in allocated charges, the balance is PLN 450. Check that the statement covers your tenancy and the advances actually credited. Ask how a move during the heating period affects the split between occupants.`,
   },
   {
     slug: "polish-language-first-week",
@@ -285,7 +381,15 @@ Keep the settlement when deciding what you can afford next year. It is more info
 
 **Proszę to zapisać** means please write it down. **Gdzie mam podpisać?** asks where to sign. **Ile to kosztuje?** asks how much something costs.
 
-Finish with **Dziękuję za pomoc**, thank you for your help. If a document carries obligations, ask for time and translation before signing it. A polite conversation can still leave important details unclear.`,
+Finish with **Dziękuję za pomoc**, thank you for your help. If a document carries obligations, ask for time and translation before signing it. A polite conversation can still leave important details unclear.
+
+## Practise a complete exchange at the counter
+
+Start with “Dzień dobry, mam pytanie” to say hello and introduce a question. “Gdzie mogę odebrać dokument?” asks where to collect a document. If the reply is too quick, try “Czy może pani zapisać numer pokoju?” when addressing a woman or “Czy może pan zapisać numer pokoju?” when addressing a man. Both ask for the room number in writing.
+
+## Verify the answer you heard
+
+Repeat the number and day as a question. “W środę o dziesiątej?” means “On Wednesday at ten?” Write down the confirmed answer before leaving. Practise changing only the day or hour so you can recognise replies outside the original script.`,
   },
   {
     slug: "poland-parcel-locker-first-delivery",
@@ -307,7 +411,15 @@ Use the collection method shown in the operator’s official app or notification
 
 Open the retailer or courier’s service independently and check the order. Avoid entering bank details through an unexpected delivery link. Treat collection codes like keys to the compartment.
 
-For your first order, choose a convenient location you can visit twice if necessary.`,
+For your first order, choose a convenient location you can visit twice if necessary.
+
+## Diagnose an empty compartment
+
+Check the locker identifier and parcel number in the original order. If the door opens onto an empty compartment or another person’s parcel, follow the operator’s incident instructions at the machine. Note the time, machine and compartment, contact support through the official app and avoid publishing another customer’s label. Notify the retailer promptly if your order is missing.
+
+## If the collection window is closing
+
+Check the original tracking record for the actual deadline and whether an extension or authorised collection option exists. Treat a pickup code like a key. If the parcel goes back, contact the seller directly to agree redelivery or cancellation and keep the correspondence.`,
   },
   {
     slug: "poland-grocery-shopping-sunday",
@@ -329,7 +441,15 @@ If your timing is uncertain, plan something you can eat without kitchen equipmen
 
 Check the coming weekend for closures before making a shopping list. Buy enough for breakfast and a simple evening meal. Include essentials such as laundry supplies if your only free day is Sunday.
 
-A small reserve of shelf-stable food is often cheaper than an unexpected late-night delivery.`,
+A small reserve of shelf-stable food is often cheaper than an unexpected late-night delivery.
+
+## Check a specific date and branch
+
+Poland’s Sunday trading restrictions have designated shopping Sundays and exceptions. A familiar chain name does not establish whether a particular branch will trade. Check the year’s calendar, any adjacent public holiday and the branch’s own notice. A shopping centre can keep restaurants or a cinema open while many retail units remain closed.
+
+## Plan for a Sunday arrival with no kitchen
+
+Before leaving, check whether your room has a fridge, kettle and utensils. Save two meal options near the station and one near the flat, including their closing times. If a grocery delivery service is available, check the next actual slot before relying on the app.`,
   },
   {
     slug: "poland-flatmates-shared-costs",
@@ -351,7 +471,15 @@ If three people share a 180 zł internet bill equally, each pays 60 zł. A holid
 
 Record the billing period, amount, person who paid, individual shares and settlement date. Share the relevant receipt without exposing unrelated banking information.
 
-Agree what happens when a balancing utility bill arrives after somebody leaves. Write down the forwarding arrangement before returning keys.`,
+Agree what happens when a balancing utility bill arrives after somebody leaves. Write down the forwarding arrangement before returning keys.
+
+## Separate room costs from household costs
+
+Imagine rooms priced at PLN 1,500 and PLN 1,200 because one has a balcony. Keep that agreed rent split separate from a PLN 240 internet and cleaning bill split equally. If one room is occupied by a couple, decide whether variable costs follow people, rooms or measured usage. Record how guests and extended absences affect the rule.
+
+## Close the account when someone leaves
+
+Photograph readings on the handover date and list bills still expected. Agree in writing how later credits or charges will be settled. Confirm with the owner who is on the lease and who receives the deposit before a new flatmate pays the departing tenant.`,
   },
   {
     slug: "poland-moving-with-children-school",
@@ -374,7 +502,15 @@ Explain how your child gets to school, what languages they use and which activit
 
 Confirm the entrance, start time, classroom contact, collection arrangements and items to bring. Practise the journey together before term begins.
 
-Ask for a follow-up date after the first few weeks. It can be easier to discuss specific language or timetable difficulties once your child knows the routine.`,
+Ask for a follow-up date after the first few weeks. It can be easier to discuss specific language or timetable difficulties once your child knows the routine.
+
+## Prepare a school history the headteacher can use
+
+List the child’s age, years completed, most recent subjects, language of instruction and any interruptions caused by moving. Bring available reports and ask which translations are needed. For a local public primary school, ask the municipality which catchment area covers the new address. Secondary school placement can involve different admissions arrangements.
+
+## Ask about support in concrete terms
+
+Find out when additional Polish lessons take place, how teachers communicate homework and whether after-school care is available. Ask who will help the child find the classroom and lunch area on day one. Schedule a short review after a few weeks to discuss participation as well as marks.`,
   },
   {
     slug: "poland-local-sim-mobile-plan",
@@ -396,7 +532,15 @@ Check the regular price after the introductory period, how often the package ren
 
 If you visit family abroad, check the operator’s specific roaming allowance and destination list. Calls from Poland to another country may be priced differently from calls while travelling there.
 
-Before changing numbers, list the bank, employer and online accounts that use your old number for recovery. Update them while you can still receive messages.`,
+Before changing numbers, list the bank, employer and online accounts that use your old number for recovery. Update them while you can still receive messages.
+
+## Read the offer as a renewal calendar
+
+A PLN 30 bundle renewing every 28 days costs PLN 390 over 13 cycles covering 364 days. A PLN 32 monthly plan costs PLN 384 over twelve months. Compare the data allowance, activation charge and what happens if the prepaid balance is too low on renewal day. Check account validity separately from the bundle’s expiry.
+
+## Distinguish roaming from calling overseas
+
+Calling another country while sitting in Poland is an international call. Using a Polish SIM during a visit to another EU country raises roaming questions. Ask for the relevant tariff for both situations, including any data allowance abroad and the cost of calls to family outside the EU.`,
   },
   {
     slug: "poland-flat-viewing-scam",
@@ -418,7 +562,15 @@ Arrange a viewing in person or through somebody you trust. Ask how the person of
 
 Read the proposed agreement, identify the recipient and ask why any account holder differs from the contracting party. Confirm the payment schedule and request receipts.
 
-If you already sent money and suspect fraud, contact your bank promptly through its official channels and preserve the advert, messages and payment confirmation.`,
+If you already sent money and suspect fraud, contact your bank promptly through its official channels and preserve the advert, messages and payment confirmation.
+
+## Verify access and authority separately
+
+Someone who can open the door may be a short-term guest or an agent with limited authority. Ask who owns or controls the tenancy, who can sign and who is entitled to receive the deposit. Compare those answers with the agreement and payment instructions. If the supposed owner is abroad, request independent evidence of the local person’s mandate.
+
+## If you already transferred money
+
+Contact your bank promptly through a known channel and ask what recovery options are available. Save the original listing, conversation, payment reference and recipient details. Report suspected fraud to the platform and police. Be cautious of follow-up offers to recover the deposit for an advance fee.`,
   },
   {
     slug: "poland-first-winter-commute",
@@ -440,6 +592,14 @@ Think about time spent standing outside as well as the warm vehicle or workplace
 
 Check the timetable after overtime and keep a backup way to buy a ticket if your device runs out of charge. Ask colleagues where they wait for a staff shuttle during bad weather.
 
-A few minutes of preparation can remove several small decisions from a very early morning.`,
+A few minutes of preparation can remove several small decisions from a very early morning.
+
+## Time the overlooked part of the route
+
+Walk from the building door to the correct platform while wearing the footwear and outer layers you plan to use. Notice shaded steps, exposed footbridges and crossings with short signals. A route that takes five minutes longer on a clear day may be easier in icy conditions if it avoids a steep shortcut.
+
+## Prepare an alternative before the first disruption
+
+Save the operator’s service alert page and identify another line leaving from a reachable stop. Check whether your ticket covers the alternative, particularly if a regional train replaces a city bus. Agree with your supervisor how to report a delay before a shift and keep the workplace address available offline.`,
   },
 ];

@@ -21,7 +21,15 @@ Imagine a customer disputes a large invoice while a supplier still needs paying.
 
 Who signs contracts when you are away? Could someone buy into the business? How would you split profits if one founder stopped working?
 
-Take the answers and a twelve-month revenue estimate to an accountant. A comparison built around your plans is more useful than a single advertised tax rate.`,
+Take the answers and a twelve-month revenue estimate to an accountant. A comparison built around your plans is more useful than a single advertised tax rate.
+
+## Trace one sale all the way to your pocket
+
+For a sole trader, ask the accountant to show how a customer payment becomes available personal income after expenses, insurance and tax. For a company, follow the same payment into the company account and identify the legal basis for paying a founder. Compare the administration and timing of each option. Turnover alone is a poor guide to personal cash.
+
+## Check what happens if the sale fails
+
+Who signed the warranty, guaranteed the lease or borrowed to buy equipment? Review personal guarantees and potential management responsibilities with counsel. Confirm separately whether your residence status permits the proposed activity and your role in it.`,
   },
   {
     slug: "poland-business-startup-costs",
@@ -43,7 +51,15 @@ Imagine spending 6,000 zł on equipment and a deposit. The business then needs 3
 
 A sale in month one with payment due in month three still leaves a gap. Plot expected bank deposits against bill dates. Try moving the biggest receipt back a month.
 
-If the balance turns negative, negotiate staged payments or postpone a purchase before committing to rent.`,
+If the balance turns negative, negotiate staged payments or postpone a purchase before committing to rent.
+
+## Build a cash runway by week
+
+A business has PLN 12,000 after buying equipment. It spends PLN 2,000 a week and expects its first customer payment at the end of week six. That leaves no margin for a late transfer. If materials costing PLN 3,000 must be ordered in week four, the business runs short in week five even though the invoice may be profitable.
+
+## Separate commitments from experiments
+
+Mark every expense with the earliest cancellation date and the cost of leaving. Compare renting equipment for the first two orders with financing it for three years. Check whether a supplier requires a deposit before counting customer instalments as working capital.`,
   },
   {
     slug: "check-polish-company-krs-ceidg",
@@ -65,7 +81,15 @@ Compare the legal name, registration status and address. For a company, check th
 
 Imagine an established supplier emails new bank details just before a large deposit. Contact a known representative using a previously verified channel before changing the payment record.
 
-A real registration entry confirms that a business exists. Someone else can still copy that business’s name into a fraudulent invoice.`,
+A real registration entry confirms that a business exists. Someone else can still copy that business’s name into a fraudulent invoice.
+
+## Read the representation clause in full
+
+A register may name three board members while requiring two people to act together. Match the proposed signatures with the current representation entry. Where an employee signs under authority, ask for evidence of that authority and its scope. A person copied on months of correspondence may still lack permission to commit the company.
+
+## Recognise a genuine-company impersonation
+
+A copied registration number can lead you to a perfectly legitimate company. Verify any unexpected change of payment account through an established contact obtained independently of the invoice. Save a dated extract and your verification record. A VAT number check answers only a narrow tax registration question.`,
   },
   {
     slug: "first-b2b-contract-poland",
@@ -89,7 +113,15 @@ For a website project, “five pages, two rounds of revisions and written approv
 
 Cover the remaining three points. When is payment due, who can use the work and what happens if either side ends the project early?
 
-Ask a local professional to review liability, tax and employment classification issues. A template cannot tell you whether the arrangement matches how you will actually work.`,
+Ask a local professional to review liability, tax and employment classification issues. A template cannot tell you whether the arrangement matches how you will actually work.
+
+## Write a test for acceptance
+
+“Website complete” leaves room for disagreement. Try “Five named pages on the staging site, tested in the two agreed browsers, with the client supplying final photographs by Friday.” Specify who reviews the delivery, how issues are reported and when an invoice can be issued. Define what happens if the client misses its own deadline.
+
+## Price the handover
+
+List source files, licences, training and support separately. Agree when the client can publish the work, who pays for third-party assets and which rights can actually transfer. Ask a Polish lawyer to review any copyright transfer, exclusivity or liability clause before using a template for a valuable project.`,
   },
   {
     slug: "how-to-price-freelance-work-poland",
@@ -111,7 +143,15 @@ Suppose your monthly target for revenue is 12,000 zł after allowing for your pl
 
 A client offers 3,000 zł for a project. At your 150 zł target that covers 20 hours, including revisions. If your estimate is 28 hours, narrow the scope or change the price.
 
-Confirm how taxes and VAT affect the amount you quote with your accountant.`,
+Confirm how taxes and VAT affect the amount you quote with your accountant.
+
+## Measure a project by its realised rate
+
+A PLN 3,000 assignment estimated at 30 hours looks like PLN 100 per hour. If meetings add six hours, corrections another four and a subcontractor costs PLN 400, the remaining PLN 2,600 across 40 hours yields PLN 65 per hour before overhead and tax. That difference can explain why a full diary still produces a weak month.
+
+## Choose the right unit
+
+For recurring work, quote a defined monthly volume with a rate for excess items. For uncertain research, propose a paid discovery stage with a cap. Compare estimates with actual hours by task before quoting the next project.`,
   },
   {
     slug: "first-invoice-polish-client",
@@ -133,7 +173,15 @@ Compare the agreed currency, price, quantities, payment terms and tax treatment.
 
 Ask your accountant which invoicing rules apply, including whether you need Poland’s [KSeF system](https://ksef.podatki.gov.pl/). Separately confirm what the client needs for internal matching.
 
-Keep the issued invoice, submission confirmation and acceptance of the work in one folder. If payment is delayed, start by asking which of those three records the client cannot locate.`,
+Keep the issued invoice, submission confirmation and acceptance of the work in one folder. If payment is delayed, start by asking which of those three records the client cannot locate.
+
+## Follow an invoice through three systems
+
+Your contract may require an order reference, the statutory invoice may require specific tax fields and the client’s portal may need a receipt number. Confirm which document goes where. Ask your accountant whether mandatory KSeF issuance applies to this transaction and date, including any exemption or special procedure. An emailed preview may have a different function from the structured invoice.
+
+## Keep a correction trail
+
+If procurement spots a wrong quantity after issue, preserve the original number, acceptance evidence and dispute message. Check the appropriate correction process before changing anything. Reconcile the corrected amount with open receivables so the client does not receive a reminder for the old balance.`,
   },
   {
     slug: "late-invoice-payment-email",
@@ -157,7 +205,15 @@ If they mention a missing approval, try “Who needs to confirm completion? I ca
 
 “We expected payment on 21 June following your last message. Please confirm the outstanding balance and revised payment date in writing.”
 
-Keep the thread factual. If the amount is disputed or a deadline may affect your rights, get advice before taking formal action or suspending work.`,
+Keep the thread factual. If the amount is disputed or a deadline may affect your rights, get advice before taking formal action or suspending work.
+
+## Separate a dispute from an administrative delay
+
+Ask accounts payable whether the invoice is registered, approved and scheduled. A missing purchase order needs the buyer’s help. A rejected deliverable needs a description of the disputed work. If the customer says payment was sent, ask for the transfer date, amount and reference before treating the invoice as settled.
+
+## Prepare an escalation file
+
+Combine the signed terms, proof of delivery, valid invoice, receipt evidence and dated correspondence. Record partial payments against the balance. For an eligible business transaction, check governing law and the applicable interest period before calculating statutory amounts. Keep an ordinary reminder separate from a formal demand reviewed by counsel.`,
   },
   {
     slug: "poland-company-bank-account-meeting",
@@ -179,7 +235,15 @@ Explain what you sell, who buys it, the typical amount, expected currencies and 
 
 Compare monthly fees, transfers, currency conversion, payment cards and access for an accountant. Ask whether one person can prepare a transfer and another approve it.
 
-Before leaving, identify who can restore access if the administrator is unavailable. A cheap account becomes awkward when only one travelling director can pay wages.`,
+Before leaving, identify who can restore access if the administrator is unavailable. A cheap account becomes awkward when only one travelling director can pay wages.
+
+## Bring a sample payment flow
+
+Describe where the first three customers are based, invoice currencies, usual order sizes and how you expect to pay suppliers. For a company, bring current representation information and ask what evidence the bank needs about ownership and signatory authority. Check whether one founder can prepare transfers while another approves them.
+
+## Price a realistic month
+
+Compare ten domestic transfers, two euro receipts, one foreign exchange conversion and a cash deposit across the shortlisted accounts. Ask about minimum balances and charges after the introductory period. Include access to statements in your accountant’s preferred format and a procedure for recovering access when the authorised person is unavailable.`,
   },
   {
     slug: "poland-vat-net-gross-quote",
@@ -201,7 +265,15 @@ Suppose a supplier quotes 1,000 zł net and shows 230 zł VAT on the estimate. T
 
 Ask your accountant whether any VAT can be recovered in your particular transaction and how timing affects your budget. The example above assumes the numbers printed on a fictional quote.
 
-Request a revised all-in total whenever a salesperson adds delivery or installation after the initial comparison.`,
+Request a revised all-in total whenever a salesperson adds delivery or installation after the initial comparison.
+
+## Work backwards from a fixed customer price
+
+For arithmetic only, assume the transaction is taxable at 23%. If the final price is PLN 1,230, divide by 1.23 to find PLN 1,000 net. The VAT component is PLN 230. Subtracting 23% of the gross amount would give the wrong base. Confirm the actual rate, exemption or place-of-supply treatment for the sale.
+
+## Prevent a margin surprise
+
+If a buyer agrees a fixed total and the tax assumption changes, who absorbs the difference? State currency, unit count, delivery costs and whether the agreed figure includes applicable tax. Have the accountant check cross-border quotes before the buyer accepts.`,
   },
   {
     slug: "poland-hire-first-employee-budget",
@@ -223,7 +295,15 @@ Imagine a supervisor spends 15 hours training the new starter. At an internal pl
 
 Estimate how many orders a new employee can handle during the first four weeks. Compare that with the volume you need to cover the recurring cost.
 
-If the numbers work only at full productivity from day one, consider a later launch or a larger cash reserve.`,
+If the numbers work only at full productivity from day one, consider a later launch or a larger cash reserve.
+
+## Model the first quarter of productive time
+
+Suppose a new hire needs 30 hours of supervised practice. Add the trainer’s lost production and time spent reviewing early work. If the trainer normally completes two orders an hour and spends ten hours coaching, that is capacity for 20 orders you may need to reschedule. Avoid counting the same lost time twice in your cost model.
+
+## Put onboarding costs on dates
+
+Ask payroll for a full employer cost calculation for the actual contract. Schedule equipment, applicable medical checks, safety instruction, software access and work authorisation checks before the first task. Assign someone to maintain time records and cover absences during the first payroll cycle.`,
   },
   {
     slug: "business-partner-agreement-poland",
@@ -247,7 +327,15 @@ Next, one founder needs to work fewer hours for six months. Discuss how responsi
 
 Would the other founder have the funds to buy them out? Who would value the business and handle customers during negotiations?
 
-Take the agreed principles to a lawyer to reflect them in the appropriate documents. Revisit them when the company hires staff or takes on debt.`,
+Take the agreed principles to a lawyer to reflect them in the appropriate documents. Revisit them when the company hires staff or takes on debt.
+
+## Simulate a disagreement over a purchase
+
+A supplier offers a discount if a PLN 25,000 order is signed today. One founder wants it and the other is overseas. Write down who can approve the budget internally, who can bind the business externally and who can release the payment. Check the answers against the governing documents, register and bank mandate.
+
+## Make an exit workable
+
+Agree how to select a valuer, how outstanding founder loans are treated and whether a buyout can be paid in stages. Inventory the domain, customer records, software rights and equipment owned personally. Ask counsel to document transfers and a deadlock procedure before either partner loses access.`,
   },
   {
     slug: "poland-online-shop-returns-budget",
@@ -269,7 +357,15 @@ Imagine 100 orders each contribute 30 zł before returns. Ten are fully refunded
 
 Record why customers return products. A missing measurement chart may be cheaper to fix than a recurring fit problem.
 
-Check applicable consumer rights and return obligations before publishing shop policies. Cost modelling helps you plan how to honour them.`,
+Check applicable consumer rights and return obligations before publishing shop policies. Cost modelling helps you plan how to honour them.
+
+## Split the return queue by reason
+
+A consumer changing their mind about an ordinary online purchase, a buyer reporting a defect and a customer requesting a voluntary exchange may have different remedies. For many EU distance sales the withdrawal period is 14 days from delivery, subject to exceptions. Check the information duties, standard outbound delivery reimbursement and who bears return postage in the particular case.
+
+## Cost one returned parcel
+
+Track original shipping, return label, inspection time, packaging and any reduction in resale value separately from the refunded sale. Recoverable stock still has value. If a product comes back repeatedly for the same sizing issue, compare the loss with the cost of improved measurements and photographs.`,
   },
   {
     slug: "poland-business-address-virtual-office",
@@ -291,7 +387,15 @@ If a document arrives at 3 p.m. before a public holiday, when will you be notifi
 
 Confirm that the arrangement fits your registration, business activity and bank’s requirements. Some businesses also need physical operating premises.
 
-Before signing, check the exit procedure. Ask how long mail is forwarded after cancellation and which organisations you must notify when you change address.`,
+Before signing, check the exit procedure. Ask how long mail is forwarded after cancellation and which organisations you must notify when you change address.
+
+## Test a delivery requiring a signature
+
+Ask the provider who can accept a registered letter, when the envelope is scanned, whether the original is retained and how quickly you can collect it. Ask what happens if the addressee is you personally instead of the company. Get a concrete process for a Friday delivery before a holiday weekend.
+
+## Consider access and confidentiality
+
+Request the list of people who can open mail and how access is removed when staff change. Check whether the address can serve your intended registration and any sector requirements. An address contract may leave separate electronic delivery obligations untouched. Include redirection and retrieval of stored originals in the exit plan.`,
   },
   {
     slug: "small-business-break-even-poland",
@@ -313,7 +417,15 @@ Suppose monthly fixed costs are 18,000 zł and an average order contributes 12 z
 
 If higher ingredient costs cut the contribution to 10 zł, the daily target rises to 72. Can the kitchen handle that many orders at peak times?
 
-Include your own planned compensation in the budget. Otherwise reaching the target could still leave the person running the café unpaid.`,
+Include your own planned compensation in the budget. Otherwise reaching the target could still leave the person running the café unpaid.
+
+## Mix two products in one calculation
+
+Imagine selling three takeaway coffees earning PLN 6 each after variable costs for every sandwich earning PLN 10. That four-item mix contributes PLN 28. With PLN 8,400 fixed monthly costs, you need 300 such groups, or 900 coffees and 300 sandwiches. If customers mostly buy the lower-contribution item, recalculate using the actual mix.
+
+## Check whether the counter can keep up
+
+Over 20 days those volumes mean 60 items daily. Count how many orders arrive during the busiest hour, time a real preparation cycle and include cleanup. If the model needs a second employee, add that cost before treating the volume as achievable.`,
   },
   {
     slug: "poland-accountant-questions",
@@ -335,7 +447,15 @@ Imagine a customer pays in euros, a supplier corrects an invoice and a new emplo
 
 Who uploads documents, who monitors official correspondence and how do you approve a filing? Ask for a sample monthly reporting calendar without client data.
 
-Finally, confirm how to export your records if you change providers. Your future bookkeeper will need more than a folder of bank statements.`,
+Finally, confirm how to export your records if you change providers. Your future bookkeeper will need more than a folder of bank statements.
+
+## Ask for a demonstration of the monthly close
+
+Bring a fictional sale, a foreign subscription and a personal card purchase made for the business. Ask the accountant to show where each record goes, which evidence is missing and when you receive a payment instruction. Confirm whether the fee includes corrections, payroll, annual returns and replies to official correspondence.
+
+## Keep control of permissions
+
+For KSeF and other systems, list who can view, issue and delegate access. Use an appropriate authorisation process instead of handing over personal credentials. Agree on how you will receive a full export, filing receipts and a list of open deadlines if you switch firms.`,
   },
   {
     slug: "cross-border-client-europe",
@@ -357,7 +477,15 @@ Provide those details before quoting. Ask how VAT, registration, invoice wording
 
 Choose an invoice currency, confirm who covers bank charges and decide how long your quote remains valid. A month of exchange-rate changes can affect a tight margin.
 
-Save the approved order, delivery evidence and payment record together for reconciliation.`,
+Save the approved order, delivery evidence and payment record together for reconciliation.
+
+## Classify the sale before opening the invoice editor
+
+A custom workshop delivered on site, a downloadable subscription and a shipment of equipment can follow different rules even for the same customer. Identify the actual service recipient, its business status, the establishment involved and where any goods move. Check whether a special rule overrides the general treatment.
+
+## If VIES returns an invalid result
+
+Check the country prefix and digits with the customer and ask whether cross-border activation is pending. Record when the check was attempted. An unavailable service and an invalid number are different outcomes. Ask your accountant what additional evidence or tax treatment is appropriate before relying on a proposed reverse charge.`,
   },
   {
     slug: "poland-commercial-lease-checklist",
@@ -379,7 +507,15 @@ Can deliveries reach the entrance? Is the electricity supply adequate for your e
 
 List the deposit, removal of equipment, restoration work and possible overlap with your next premises. Ask a professional to review the lease before committing to a long term.
 
-Photograph the handover condition with permission and agree a written inventory. Those records become particularly useful when discussing restoration.`,
+Photograph the handover condition with permission and agree a written inventory. Those records become particularly useful when discussing restoration.
+
+## Make permission to operate a condition of the deal
+
+A former shop might lack suitable extraction, power capacity or approval for a food business. Ask for technical records and written consent for proposed alterations. Identify which permissions are the landlord’s responsibility and which depend on your activity. Have a professional review an exit provision if permission is denied after signing.
+
+## Reconstruct an expensive quarter
+
+Include rent, service charge advances, any indexation, fit-out invoices and the annual reconciliation. Find out how common area costs are allocated during vacancies. Photograph the condition at handover and mark every alteration that must be removed at the end, including signage and cabling.`,
   },
   {
     slug: "poland-start-business-while-employed",
@@ -401,7 +537,15 @@ Use your own equipment, accounts and properly licensed materials. Keep a record 
 
 Ask a qualified professional which business activities your status permits and how the second income affects registration, insurance and reporting.
 
-Try a one-project calendar before taking a recurring contract. Leave time for revisions and administration. A Saturday job becomes difficult when the customer expects support throughout Monday morning.`,
+Try a one-project calendar before taking a recurring contract. Leave time for revisions and administration. A Saturday job becomes difficult when the customer expects support throughout Monday morning.
+
+## Check who owns the first deliverable
+
+List tools, datasets and designs you intend to reuse. Identify which were developed on employer time or under employment terms that may affect ownership. Build separate accounts and storage for the side business. If a potential customer also buys from your employer, get advice on conflicts and any applicable competition restrictions.
+
+## Model the transition if payroll ends
+
+Ask an accountant to compare insurance and tax obligations while employed and after resignation, using your actual earnings. A foreign national should also check whether the residence basis permits the business and what happens if employment ends. Set a review date before promising clients full-time availability.`,
   },
   {
     slug: "poland-freelance-scope-creep",
@@ -423,7 +567,15 @@ Include any effect on translation, testing and review rounds. Confirm the agreed
 
 ## Learn from the next invoice
 
-Record the actual hours spent on the addition. If every customer asks for the same extra, include it as a clearly priced option in your next proposal.`,
+Record the actual hours spent on the addition. If every customer asks for the same extra, include it as a clearly priced option in your next proposal.
+
+## Keep a decision history for each change
+
+Record the original deliverable, the new request, the reason it falls outside scope and the decision maker. A request to repair a broken link may be a defect. A request to translate the entire site creates new work. Treating both as chargeable extras damages trust and makes the final invoice harder to defend.
+
+## Write a small change order
+
+“Add a Polish version of the five approved pages using text supplied by you. Additional fee PLN 900 plus applicable tax. Delivery moves by three working days after receipt of final text. Please confirm acceptance before translation layout begins.” Attach approval to the project record and invoice the agreed item separately.`,
   },
   {
     slug: "poland-first-year-business-calendar",
@@ -445,6 +597,14 @@ Work backwards from the confirmed deadline. Set a date to collect the records, a
 
 Compare invoices with actual receipts, inspect outstanding bills and check whether hiring, overseas sales or a new activity changes your obligations.
 
-At the end of each month, save acknowledgements in a dated folder. A completed calendar reminder tells you someone clicked a button. The acknowledgement tells you what was filed.`,
+At the end of each month, save acknowledgements in a dated folder. A completed calendar reminder tells you someone clicked a button. The acknowledgement tells you what was filed.
+
+## Add events that do not recur every month
+
+Put the first foreign sale, first employee, address change and a projected turnover threshold on a watchlist. Each may change duties before the next routine review. Give a named person responsibility for asking the accountant what changes and when. Tag official deadlines separately from internal dates for sending records.
+
+## Close the loop on a sample month
+
+Choose one sale and trace its contract, issue record, receipt, accounting treatment and settlement. Confirm that filings have acknowledgements and payments reached the intended account. Carry unresolved items into the following month with an owner and date. Store export instructions alongside the calendar so a colleague can cover holidays.`,
   },
 ];

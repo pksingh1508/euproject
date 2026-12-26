@@ -1,245 +1,144 @@
-import { LegalList, LegalPage, LegalSection } from "./LegalLayout";
-import React from "react";
+import { CONTACT_EMAIL } from "@/constants/site";
+import { publisher, registration } from "@/lib/publishing";
+import { LegalPage, LegalSection } from "./LegalLayout";
 
-interface Section {
-  title: string;
-  point1?: string;
-  point2?: string;
-  point3?: string;
-  point4?: string;
-  point5?: string;
-}
-
-interface PrivacyPolicyData {
-  "term&Conditions": {
-    mainHeading: string;
-    [key: string]: Section | string;
-  };
-}
-
-const privacyPolicyData: PrivacyPolicyData = {
-  "term&Conditions": {
-    mainHeading: "EU Prime Serwis – Terms, Conditions & Policies",
-    heading1: {
-      title: "Organisation Affiliation & Disclaimer",
-      point1:
-        "EU Prime Serwis charges a service fee and provides general information on immigration and job markets through its private publishing website www.euprimeserwis.pl.",
-      point2:
-        "We are not affiliated with any government, embassy, or consulate.",
-      point3: "We are not a law firm and do not offer legal representation.",
-      point4:
-        "Information on our site is for guidance only and should not be considered legal advice.",
-      point5:
-        "By purchasing any service, you agree to be bound by our Terms of Use.",
-    },
-    heading2: {
-      title: "Certifications & Legitimacy",
-      point1:
-        "EU Prime Serwis has undergone verification checks to prove legitimacy.",
-      point2:
-        "The company is registered in Poland and supported by legal professionals who ensure all services and documentation are compliant with regulations.",
-    },
-    heading3: {
-      title: "Intellectual Property Rights",
-      point1:
-        "The website content, including design, text, graphics, logos, and data, belongs to EU Prime Serwis unless otherwise stated.",
-      point2: "It is protected under Polish and international copyright law.",
-      point3:
-        "Unauthorised use, copying, or distribution is strictly prohibited and may lead to legal enforcement.",
-    },
-    heading4: {
-      title: "Limitation of Liability",
-      point1:
-        "EU Prime Serwis shall not be held liable for any direct, indirect, or consequential damages resulting from the use of our services or website.",
-      point2:
-        "This limitation applies even if we have been informed of possible damages.",
-      point3:
-        "Some jurisdictions may not allow full limitations, in which case local law applies.",
-    },
-    heading5: {
-      title: "Legal Structure & Governing Law",
-      point1:
-        "By using our website or services, you agree to enter into a legally binding agreement with EU Prime Serwis.",
-      point2:
-        "In case of disputes, the prevailing party may recover legal fees.",
-      point3:
-        "All matters will be governed under the jurisdiction of the Warsaw Courts, Poland.",
-    },
-    heading6: {
-      title: "Limitations for Personal Use",
-      point1:
-        "Services, content, and products are strictly for personal, non-commercial use.",
-      point2:
-        "You may not copy, modify, resell, or distribute our content without permission.",
-    },
-    heading7: {
-      title: "Pricing Errors & Typographical Mistakes",
-      point1:
-        "While we aim for accuracy, errors in pricing or details may occur.",
-      point2:
-        "EU Prime Serwis reserves the right to refuse or cancel orders listed at incorrect prices.",
-      point3: "Refunds will be processed if payment has already been made.",
-    },
-    heading8: {
-      title: "Bulletin & Newsletter Policy",
-      point1:
-        "Clients may subscribe to receive newsletters, guides, and updates.",
-      point2: "You may unsubscribe at any time.",
-      point3: "We do not sell subscriber data.",
-      point4:
-        "External links in bulletins are for information only, and EU Prime Serwis is not responsible for third-party content.",
-    },
-    heading9: {
-      title: "Refund Policy",
-      point1:
-        "Non-refundable services: evaluations, guidebooks, directories, job search tools.",
-      point2:
-        "Refunds are not provided if: Client withdraws after payment; Documents are false or incomplete; Medical/security checks are failed; Funds are insufficient; Client has prior immigration violations.",
-      point3: "Refunds, if approved, may take up to 45 working days.",
-      point4: "Refunds are issued only via company check.",
-      point5: "Clients agree not to initiate chargebacks.",
-    },
-    heading10: {
-      title: "Services & Products",
-      point1:
-        "Evaluations – profile assessments within 48 hours (non-refundable).",
-      point2: "Immigration Guidance – consultancy and document support.",
-      point3: "Guidebooks & Kits – informational resources for clients.",
-      point4: "Directories – curated lists of employers and agencies.",
-      point5: "Requisition Forms – official forms from government sources.",
-    },
-    heading11: {
-      title: "Copyright & Distribution Rules",
-      point1: "Digital products are copyright-protected.",
-      point2:
-        "Sharing, copying, or republishing without permission is prohibited.",
-      point3: "Violations will result in legal action.",
-    },
-    heading12: {
-      title: "Shipping Policy",
-      point1: "Most products are delivered electronically via email.",
-      point2:
-        "Physical delivery (if applicable) is made to the address provided by the client.",
-      point3: "We are not responsible for postal or courier delays.",
-    },
-    heading13: {
-      title: "Warranty Disclaimer",
-      point1: "Services are provided on an as-is basis.",
-      point2: "We do not guarantee visa approvals, employment, or residency.",
-      point3: "Final decisions rest with government authorities.",
-    },
-    heading14: {
-      title: "Terms & Conditions Amendments",
-      point1: "We may update or revise these terms without prior notice.",
-      point2:
-        "Continued use of services implies agreement with updated policies.",
-    },
-    heading15: {
-      title: "Data Protection & Privacy",
-      point1: "EU Prime Serwis follows strict privacy protocols.",
-      point2:
-        "Client information supplied for a service is used only for service delivery and is never sold to third parties.",
-      point3: "We comply with GDPR and Polish data protection laws.",
-    },
-    heading16: {
-      title: "GDPR Principles & Sensitive Data",
-      point1: "Fairness, transparency, and lawfulness.",
-      point2: "Limited use of data for specified purposes.",
-      point3: "Accuracy and accountability.",
-      point4:
-        "Special protection for sensitive data (medical, biometric, criminal records).",
-      point5:
-        "Clients may request correction or deletion of their personal data.",
-    },
-    heading17: {
-      title: "Advertising, cookies and privacy choices",
-      point1:
-        "We store your display theme and bookmarked articles locally in this browser. Clear site data to remove those preferences.",
-      point2:
-        "When advertising is enabled, Google AdSense and other advertising partners may read or set cookies, use web beacons and process IP addresses, device identifiers and browsing activity to deliver and measure ads, limit repetition and detect fraud.",
-      point3:
-        "With applicable consent, Google and its partners may personalise ads using visits to this and other websites. Non-personalised advertising may still use storage for measurement and fraud prevention.",
-      point4:
-        "Where a consent message is available, you can accept, decline or manage your choices and reopen Privacy choices in the footer to withdraw consent. You can also manage cookies in your browser.",
-    },
-    heading18: {
-      title: "Data Subject Rights",
-      point1: "Request access to your data.",
-      point2: "Correct inaccuracies.",
-      point3: "Request deletion right to be forgotten.",
-      point4: "Object to certain processing.",
-      point5: "File a complaint with supervisory authorities.",
-    },
-    heading19: {
-      title: "CCPA Privacy Notice (California Residents)",
-      point1: "You may request details about data collected.",
-      point2: "You may request deletion of personal data.",
-      point3: "We do not sell client data.",
-      point4: "Requests may be made in writing or electronically.",
-    },
-    heading20: {
-      title: "Trademark & Legal Protection",
-      point1: "EU Prime Serwis, its name, and logo are protected trademarks.",
-      point2: "Any misuse, imitation, or misrepresentation is prohibited.",
-      point3:
-        "We actively enforce our rights under Polish, EU, and international law.",
-    },
-  },
-};
-
-const byNumericSuffix =
-  (prefix: string) =>
-  ([a]: [string, unknown], [b]: [string, unknown]) =>
-    parseInt(a.replace(prefix, "")) - parseInt(b.replace(prefix, ""));
-
-const PrivacyPolicy: React.FC = () => {
-  const sections = Object.entries(privacyPolicyData["term&Conditions"])
-    .filter(
-      ([key, value]) => key.startsWith("heading") && typeof value === "object",
-    )
-    .sort(byNumericSuffix("heading"))
-    .map(([, value]) => value as Section);
-
-  const pointsOf = (section: Section) =>
-    Object.entries(section)
-      .filter(([key, value]) => key.startsWith("point") && value)
-      .sort(byNumericSuffix("point"))
-      .map(([, value]) => value as string);
-
+export default function PrivacyPolicy() {
   return (
-    <LegalPage
-      title={privacyPolicyData["term&Conditions"].mainHeading}
-      crumb="Privacy Policy"
-    >
-      {sections.map((section, index) => (
-        <LegalSection
-          key={section.title}
-          number={index + 1}
-          title={section.title}
-        >
-          <LegalList items={pointsOf(section)} />
-          {section.title.startsWith("Advertising") && (
-            <p id="advertising">
-              <a
-                className="link"
-                href="https://policies.google.com/technologies/partner-sites"
-              >
-                How Google uses data on partner sites
-              </a>{" "}
-              ·{" "}
-              <a className="link" href="https://myadcenter.google.com/">
-                Manage or opt out of Google ad personalisation
-              </a>{" "}
-              ·{" "}
-              <a className="link" href="https://www.youronlinechoices.com/">
-                Other advertising providers
-              </a>
-            </p>
-          )}
-        </LegalSection>
-      ))}
+    <LegalPage title="Privacy and cookies" crumb="Privacy Policy">
+      <LegalSection number={1} title="Who runs this site">
+        <p>
+          {publisher}, Warsaw, Poland, publishes these articles and handles
+          enquiries sent to us. Our registration details are {registration}.
+        </p>
+        <p>
+          For privacy questions or requests, email{" "}
+          <a className="link" href={"mailto:" + CONTACT_EMAIL}>
+            {CONTACT_EMAIL}
+          </a>
+          . You can read the guides without creating an account or sending us
+          documents.
+        </p>
+      </LegalSection>
+      <LegalSection number={2} title="Browsing and saved guides">
+        <p>
+          To deliver pages, our hosting provider receives technical information
+          including your IP address, requested URL, browser information and
+          request time. Technical logs can help diagnose errors and protect the
+          site against abuse.
+        </p>
+        <p>
+          Your theme preference and saved article links use this browser’s local
+          storage. Remove individual bookmarks in Saved articles or clear site
+          data in your browser to remove all local preferences. Bookmarks do not
+          sync through a publisher account.
+        </p>
+      </LegalSection>
+      <LegalSection
+        number={3}
+        title="Advertising, cookies and privacy choices"
+        id="advertising"
+      >
+        <p>
+          This site loads Google’s AdSense script for site verification. Even if
+          you see no ad, the request can send Google your IP address, browser
+          information and referring page.
+        </p>
+        <p>
+          When ads are served, Google and other advertising partners may set or
+          read cookies, use web beacons and process device identifiers and
+          browsing activity to deliver ads, measure performance, limit
+          repetition and detect fraud. With applicable consent, ads may be
+          personalised using visits to this and other sites. Non-personalised
+          advertising can still use storage for measurement and fraud
+          prevention.
+        </p>
+        <p>
+          Where Google presents a consent message, you can review partners and
+          purposes and change or withdraw consent using Privacy and cookie
+          settings when shown at the bottom of the page. You can also control
+          cookies in your browser. Changing ad personalisation in your Google
+          account is separate from changing consent on this site.
+        </p>
+        <p>
+          <a
+            className="link"
+            href="https://policies.google.com/technologies/partner-sites"
+          >
+            How Google uses data on partner sites
+          </a>{" "}
+          ·{" "}
+          <a className="link" href="https://myadcenter.google.com/">
+            Google ad preferences
+          </a>{" "}
+          ·{" "}
+          <a className="link" href="https://www.youronlinechoices.com/">
+            Other advertising providers
+          </a>
+        </p>
+      </LegalSection>
+      <LegalSection number={4} title="When you email us">
+        <p>
+          We receive your address, message and attachments through our email
+          provider to respond to enquiries, investigate corrections or discuss
+          services you request. Please leave passport scans, financial records,
+          health information and other sensitive details out of general
+          enquiries.
+        </p>
+        <p>
+          We use information supplied for a service to deliver that service. We
+          do not sell client data. See our{" "}
+          <a className="link" href="/terms">
+            terms
+          </a>{" "}
+          and{" "}
+          <a className="link" href="/refund">
+            refund policy
+          </a>{" "}
+          for service conditions.
+        </p>
+      </LegalSection>
+      <LegalSection number={5} title="How we use and retain information">
+        <p>
+          Our interests in running a reliable site, preventing abuse and
+          responding to correspondence guide routine processing. Where
+          applicable we also process information to take requested steps before
+          a contract, perform a contract, meet legal obligations or follow your
+          consent choices.
+        </p>
+        <p>
+          How long records are needed depends on the enquiry, any ongoing
+          service, applicable record-keeping obligations and the resolution of
+          disputes. Hosting, email and advertising providers may process
+          information outside your country. See{" "}
+          <a
+            className="link"
+            href="https://policies.google.com/privacy/frameworks"
+          >
+            Google’s information on international transfers
+          </a>{" "}
+          for its arrangements.
+        </p>
+      </LegalSection>
+      <LegalSection number={6} title="Your rights">
+        <p>
+          Depending on the applicable law, you can request access, correction,
+          deletion, restriction or a portable copy of your personal data, object
+          to processing and withdraw consent. Withdrawing consent does not
+          affect earlier lawful processing.
+        </p>
+        <p>
+          Email{" "}
+          <a className="link" href={"mailto:" + CONTACT_EMAIL}>
+            {CONTACT_EMAIL}
+          </a>{" "}
+          with enough information to locate your correspondence. You can also
+          contact your local supervisory authority or{" "}
+          <a className="link" href="https://www.uodo.gov.pl/en/681/1404">
+            lodge a complaint with Poland’s Personal Data Protection Office
+          </a>
+          .
+        </p>
+      </LegalSection>
     </LegalPage>
   );
-};
-
-export default PrivacyPolicy;
+}

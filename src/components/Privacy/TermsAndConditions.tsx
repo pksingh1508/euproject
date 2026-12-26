@@ -121,7 +121,7 @@ const termsData: TermsData = {
     heading7: {
       title: "Confidentiality and Data Protection Obligations",
       paragraph1:
-        "EU Prime Serwis guarantees full compliance with GDPR standards, ensuring client data remains confidential and secure.",
+        "Our Privacy Policy explains how we handle personal data and how you can exercise your data protection rights.",
       paragraph2:
         "Clients must provide accurate and complete information relevant to the immigration process.",
       paragraph3:

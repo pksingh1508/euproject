@@ -1,26 +1,45 @@
 "use client";
 import { client, slots, enabled } from "@/lib/ads";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 
 declare global {
   interface Window {
     adsbygoogle?: Record<string, never>[];
-    googlefc?: { showRevocationMessage?: () => void };
+    googlefc?: {
+      callbackQueue?: { CONSENT_API_READY: () => void }[];
+      showRevocationMessage?: () => void;
+    };
   }
 }
 export function PrivacyChoices() {
-  if (!enabled) return null;
+  const [available, setAvailable] = useState(false);
+  useEffect(() => {
+    if (!client) return;
+    let active = true;
+    const api = (window.googlefc ??= {});
+    (api.callbackQueue ??= []).push({
+      CONSENT_API_READY: () => {
+        if (active && window.googlefc?.showRevocationMessage)
+          setAvailable(true);
+      },
+    });
+    return () => {
+      active = false;
+    };
+  }, []);
   return (
-    <button
-      onClick={() => {
-        if (window.googlefc?.showRevocationMessage)
+    <a
+      href="/privacy#advertising"
+      onClick={(event) => {
+        if (available && window.googlefc?.showRevocationMessage) {
           window.googlefc.showRevocationMessage();
-        else location.assign("/privacy#advertising");
+          event.preventDefault();
+        }
       }}
     >
-      Privacy choices
-    </button>
+      {available ? "Privacy and cookie settings" : "Advertising and cookies"}
+    </a>
   );
 }
 export function Ad({
