@@ -1,4 +1,6 @@
 "use client";
+import { PageLink } from "@/components/journal/PageLink";
+
 import { client, slots, enabled } from "@/lib/ads";
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
@@ -29,7 +31,7 @@ export function PrivacyChoices() {
     };
   }, []);
   return (
-    <a
+    <PageLink
       href="/privacy#advertising"
       onClick={(event) => {
         if (available && window.googlefc?.showRevocationMessage) {
@@ -39,7 +41,7 @@ export function PrivacyChoices() {
       }}
     >
       {available ? "Privacy and cookie settings" : "Advertising and cookies"}
-    </a>
+    </PageLink>
   );
 }
 export function Ad({

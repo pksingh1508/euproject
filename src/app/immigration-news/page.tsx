@@ -1,3 +1,4 @@
+import { Panorama, NextStep } from "@/components/journal/PageElements";
 import { Collection } from "@/components/journal/Stories";
 import { news } from "@/lib/publishing";
 export const metadata = {
@@ -8,13 +9,16 @@ export const metadata = {
 };
 export default function News() {
   return (
-    <>
-      <div className="intro">
-        <small>Newsroom</small>
-        <h1>Immigration news</h1>
-        <p>{metadata.description}</p>
-      </div>
+    <div className="inside archive">
+      <Panorama
+        title="Immigration news"
+        image="eu-flag"
+        description={metadata.description}
+        primary={["#browse", "Browse news"]}
+        secondary={["/blog", "All guides"]}
+      />
       <Collection stories={news} />
-    </>
+      <NextStep href="/blog" label="Explore the guides" />
+    </div>
   );
 }

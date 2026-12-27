@@ -1,3 +1,8 @@
+import { PageLink } from "@/components/journal/PageLink";
+import { PageImage } from "@/components/journal/PageImage";
+import { Contents, NextStep } from "../journal/PageElements";
+import { ReadingProgress } from "../journal/PageMotion";
+import { GeistSans } from "geist/font/sans";
 import { guideSources } from "@/constants/guideSources";
 import Markdown from "react-markdown";
 import gfm from "remark-gfm";
@@ -7,6 +12,18 @@ import type { Article } from "@/lib/content";
 import { Ad } from "../journal/Advertising";
 import { Save } from "../journal/Navigation";
 import { Cards, Stamp } from "../journal/Stories";
+
+function ArticleLink({
+  href,
+  children,
+  title,
+}: React.ComponentPropsWithoutRef<"a">) {
+  return (
+    <PageLink href={href} title={title}>
+      {children}
+    </PageLink>
+  );
+}
 
 function official(article: Article) {
   if (article.slug.includes("ksef"))
@@ -91,54 +108,69 @@ export function ArticleView({
     publisher: { "@type": "Organization", name: publisher, url: origin },
   };
   return (
-    <>
+    <div className="inside reader">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(schema).replace(/</g, "\\u003c"),
         }}
       />
-      <a className="link inline-flex items-center gap-2" href={base}>
-        <ArrowLeft size={16} />
-        {base === "/blog" ? "Blog & guides" : "Immigration news"}
-      </a>
       <article>
-        <div className="intro">
-          <small>
-            {base === "/blog" ? (
-              <a
-                href={
-                  "/blog/browse/" +
-                  item.category.toLowerCase().replaceAll(" ", "-") +
-                  "/1"
-                }
-              >
-                {item.category}
-              </a>
-            ) : (
-              item.category
-            )}
-          </small>
-          <h1>{item.title}</h1>
+        <ReadingProgress />
+        <div className="storyHeading arrive">
+          <div className="crumbs">
+            <PageLink
+              className="link inline-flex items-center gap-2"
+              href={base}
+            >
+              <ArrowLeft size={16} />
+              {base === "/blog" ? "Blog & guides" : "Immigration news"}
+            </PageLink>
+
+            <small>
+              {base === "/blog" ? (
+                <PageLink
+                  href={
+                    "/blog/browse/" +
+                    item.category.toLowerCase().replaceAll(" ", "-") +
+                    "/1"
+                  }
+                >
+                  {item.category}
+                </PageLink>
+              ) : (
+                item.category
+              )}
+            </small>
+          </div>
+          <h1
+            className={GeistSans.className + " w-full max-w-5xl"}
+            style={{ "--length": item.title.length } as React.CSSProperties}
+          >
+            {item.title}
+          </h1>
           <p>{item.excerpt}</p>
           <div className="articleTools">
-            <a href="/about">By {publisher}</a>
+            <PageLink href="/about">By {publisher}</PageLink>
             <Stamp item={item} />
             <Save url={item.href} />
           </div>
         </div>
+        <div className="photo cover">
+          <PageImage src={item.image} fetchPriority="high" alt="" />
+        </div>
         <div className="reading">
           <div>
-            <div className="photo cover">
-              <img src={item.image} alt="" />
-            </div>
             <div className="prose copybody">
-              <Markdown remarkPlugins={[gfm]}>{start}</Markdown>
+              <Markdown remarkPlugins={[gfm]} components={{ a: ArticleLink }}>
+                {start}
+              </Markdown>
               {parts.map((part, i) => (
                 <section id={"section-" + i} key={i}>
                   <Markdown
                     remarkPlugins={[gfm]}
                     components={{
+                      a: ArticleLink,
                       table: ({ children }) => (
                         <div className="overflow-x-auto">
                           <table>{children}</table>
@@ -188,25 +220,22 @@ export function ArticleView({
               </div>
             )}
           </div>
-          <aside>
-            <div className="contents">
-              <strong>In this article</strong>
-              {headings.map((h, i) => (
-                <a key={i} href={"#section-" + i}>
-                  {h}
-                </a>
-              ))}
-              {sources.length ? (
-                <a className="link" href="#references">
-                  Official references ↓
-                </a>
-              ) : (
-                <a className="link" href={url}>
-                  {name} <ArrowUpRight size={16} />
-                </a>
-              )}
-            </div>
-          </aside>
+          <Contents title="In this article">
+            {headings.map((h, i) => (
+              <a key={i} href={"#section-" + i}>
+                {h}
+              </a>
+            ))}
+            {sources.length ? (
+              <a className="link" href="#references">
+                Official references ↓
+              </a>
+            ) : (
+              <a className="link" href={url}>
+                {name} <ArrowUpRight size={16} />
+              </a>
+            )}
+          </Contents>
         </div>
       </article>
       <Ad />
@@ -216,6 +245,10 @@ export function ArticleView({
         </div>
         <Cards stories={related} />
       </section>
-    </>
+      <NextStep
+        href={base}
+        label={base === "/blog" ? "Browse all guides" : "More news"}
+      />{" "}
+    </div>
   );
 }

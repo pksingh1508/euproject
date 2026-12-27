@@ -1,11 +1,14 @@
+import { Panorama } from "@/components/journal/PageElements";
 export default function Missing() {
   return (
-    <div className="intro">
-      <small>404</small>
-      <h1>Page not found</h1>
-      <a className="link" href="/">
-        Return home
-      </a>
+    <div className="inside">
+      <Panorama
+        image="warsaw"
+        title="Page not found"
+        description="This link may be out of date. You can return home or browse our guides."
+        primary={["/", "Return home"]}
+        secondary={["/blog", "Browse guides"]}
+      />
     </div>
   );
 }

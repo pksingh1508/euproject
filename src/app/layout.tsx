@@ -1,5 +1,14 @@
+import { RouteMotion } from "@/components/journal/PageMotion";
+import { PageLink } from "@/components/journal/PageLink";
 import type { Metadata } from "next";
 import "./globals.css";
+import "./interior.css";
+import "./navigation.css";
+import "./picker.css";
+import "./theme.css";
+import "./transitions.css";
+import "./interactions.css";
+import { ArrowUp, ArrowUpRight } from "lucide-react";
 import { fontVariables } from "@/fonts";
 import { ThemeProvider } from "next-themes";
 import { client } from "@/lib/ads";
@@ -12,7 +21,12 @@ import {
   policies,
   registration,
 } from "@/lib/publishing";
-import { Header, Brand, ReadingList } from "@/components/journal/Navigation";
+import {
+  Header,
+  Brand,
+  ReadingList,
+  FooterGroup,
+} from "@/components/journal/Navigation";
 import { PrivacyChoices } from "@/components/journal/Advertising";
 import { CONTACT_EMAIL } from "@/constants/site";
 
@@ -42,19 +56,30 @@ export default function RootLayout({
           />
         )}
       </head>
-      <body className={fontVariables}>
+      <body id="top" className={fontVariables}>
         <ThemeProvider
           attribute="class"
           defaultTheme="light"
           enableSystem={false}
         >
           <ReadingList>
+            <RouteMotion />
             <a className="skip" href="#main">
               Skip to content
             </a>
             <Header
               library={library.map(
-                ({ href, title, category, tags, excerpt }) => ({
+                ({
+                  href,
+                  title,
+                  category,
+                  tags,
+                  excerpt,
+                  image,
+                  readingTime,
+                }) => ({
+                  image,
+                  readingTime,
                   href,
                   title,
                   category,
@@ -69,36 +94,41 @@ export default function RootLayout({
             <main id="main" className="wrap">
               {children}
             </main>
-            <footer>
+            <footer className="siteFooter">
               <div className="wrap">
                 <div className="footgrid">
-                  <div>
+                  <div className="signature">
                     <Brand />
                     <p>
                       Practical guides to work, residence and everyday life in
                       Europe.
                     </p>
-                    <a href={"mailto:" + CONTACT_EMAIL}>{CONTACT_EMAIL}</a>
+                    <a className="emailLink" href={"mailto:" + CONTACT_EMAIL}>
+                      {CONTACT_EMAIL}
+                      <ArrowUpRight size={17} />
+                    </a>
                   </div>
                   {Object.entries({
                     Explore: [...sections, ...company],
                     Services: services,
                     Policies: policies,
                   }).map(([name, links]) => (
-                    <div key={name}>
-                      <strong>{name}</strong>
+                    <FooterGroup key={name} title={name}>
                       {links.map(([url, label]) => (
-                        <a key={url} href={url}>
+                        <PageLink prefetch={false} key={url} href={url}>
                           {label}
-                        </a>
+                        </PageLink>
                       ))}
                       {name === "Policies" && <PrivacyChoices />}
-                    </div>
+                    </FooterGroup>
                   ))}
                 </div>
                 <div className="copyright">
                   <span>© {new Date().getFullYear()} EU Prime Serwis</span>
                   <span>{registration}</span>
+                  <a href="#top" className="toTop">
+                    Back to top <ArrowUp size={18} />
+                  </a>
                 </div>
               </div>
             </footer>

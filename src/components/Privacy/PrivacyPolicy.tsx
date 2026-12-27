@@ -1,3 +1,4 @@
+import { PageLink } from "@/components/journal/PageLink";
 import { CONTACT_EMAIL } from "@/constants/site";
 import { publisher, registration } from "@/lib/publishing";
 import { LegalPage, LegalSection } from "./LegalLayout";
@@ -87,13 +88,13 @@ export default function PrivacyPolicy() {
         <p>
           We use information supplied for a service to deliver that service. We
           do not sell client data. See our{" "}
-          <a className="link" href="/terms">
+          <PageLink className="link" href="/terms">
             terms
-          </a>{" "}
+          </PageLink>{" "}
           and{" "}
-          <a className="link" href="/refund">
+          <PageLink className="link" href="/refund">
             refund policy
-          </a>{" "}
+          </PageLink>{" "}
           for service conditions.
         </p>
       </LegalSection>

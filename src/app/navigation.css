@@ -1,0 +1,558 @@
+html {
+  --nav-clearance: 110px;
+  scroll-padding-top: var(--nav-clearance);
+}
+.masthead {
+  position: sticky;
+  top: 12px;
+  z-index: 4;
+  padding-top: 0;
+  margin-top: 18px;
+}
+.head,
+.head nav,
+.actions,
+.panelTop,
+.shortcuts,
+.menu button,
+.menu > a,
+.contactButton,
+.menuContact,
+.shortcuts button,
+.head details a,
+.emailLink,
+.toTop,
+.copyright,
+.footGroup button {
+  display: flex;
+  align-items: center;
+}
+.head {
+  justify-content: space-between;
+  gap: 12px;
+  height: 74px;
+  padding: 0 14px 0 22px;
+  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  border: 1px solid var(--rule);
+  border-radius: 60px;
+  backdrop-filter: blur(14px) saturate(140%);
+  box-shadow: var(--head-shadow);
+}
+.brand {
+  font:
+    800 clamp(21px, 1.85vw, 28px)/1 var(--font-cabinet),
+    sans-serif;
+  letter-spacing: -0.035em;
+}
+.brand svg {
+  width: 1.48em;
+  height: 1.48em;
+}
+.head nav {
+  gap: 2px;
+  white-space: nowrap;
+  font-weight: 700;
+  font-size: clamp(14px, 1.13vw, 16px);
+}
+.head nav > a,
+.head summary {
+  padding: 11px clamp(10px, 1vw, 18px);
+  border-radius: 32px;
+}
+.head nav > a[aria-current],
+.head summary.currentService,
+.head details[open] summary,
+.head details a[aria-current] {
+  background: var(--selected);
+  color: var(--blue);
+}
+@media (hover: hover) and (pointer: fine) {
+  .head nav > a:hover,
+  .head summary:hover,
+  .head details a:hover {
+    background: var(--selected);
+    color: var(--blue);
+  }
+}
+.head details > div {
+  position: absolute;
+  top: calc(100% + 12px);
+  left: -12px;
+  width: 265px;
+  padding: 10px;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 22px;
+  box-shadow: var(--menu-shadow);
+  max-height: calc(100dvh - 120px);
+  overflow-y: auto;
+}
+.head details a {
+  gap: 13px;
+  border-radius: 13px;
+  padding: 12px;
+  font-size: 15px;
+}
+.head details a svg,
+.menu .fold svg {
+  color: var(--blue);
+}
+.actions {
+  gap: 2px;
+}
+.actions svg,
+.panelTop button svg {
+  width: 20px;
+  height: 20px;
+  stroke-width: 1.8;
+}
+.actions i {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--blue);
+}
+.contactButton,
+.menuContact,
+.actions .mobile,
+.panelTop .dismiss {
+  background: var(--action);
+  color: white;
+}
+.contactButton {
+  margin-left: 10px;
+  gap: 10px;
+  font-weight: 750;
+  padding: 12px 19px;
+  border-radius: 32px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .contactButton:hover,
+  .menuContact:hover,
+  .actions .mobile:hover,
+  .panelTop .dismiss:hover {
+    background: var(--action-hover);
+    color: white;
+  }
+}
+.head .mobile {
+  display: none;
+}
+.masthead :focus-visible,
+.siteFooter :focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+.lookup {
+  border: 1px solid var(--rule);
+  border-radius: 26px;
+}
+.lookup,
+.drawer {
+  box-shadow: var(--modal-shadow);
+  overflow-x: hidden;
+}
+.panelTop {
+  gap: 10px;
+  margin-bottom: 22px;
+}
+.panelTop .brand,
+.panelTop h2 {
+  margin-right: auto;
+}
+.panelTop .theme,
+.shortcuts button {
+  background: var(--wash);
+}
+.panelTop h2 {
+  font: 800 30px/1.1 var(--font-cabinet);
+  letter-spacing: -0.035em;
+}
+.drawer {
+  width: min(100%, 460px);
+  max-width: none;
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0 0 0 auto;
+  border-radius: 26px 0 0 26px;
+}
+.drawer .panel {
+  min-height: 100%;
+  padding: max(22px, env(safe-area-inset-top)) clamp(18px, 6vw, 30px)
+    max(26px, env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+}
+.drawer .panelTop {
+  position: sticky;
+  top: 0;
+  background: var(--surface);
+  z-index: 1;
+  padding: 10px 0;
+  margin-top: -10px;
+  margin-bottom: 14px;
+}
+.drawer .brand {
+  font-size: clamp(19px, 5.6vw, 25px);
+}
+.shortcuts {
+  gap: 10px;
+}
+.shortcuts button {
+  flex: 1;
+  gap: 9px;
+  justify-content: center;
+  border-radius: 15px;
+  min-height: 48px;
+  font-weight: 700;
+}
+.menu {
+  margin: clamp(14px, 3vh, 32px) 0 30px;
+}
+.menu > a,
+.menu button {
+  width: 100%;
+  justify-content: space-between;
+  font: 750 clamp(23px, 3.5dvh, 32px)/1.2 var(--font-cabinet);
+  letter-spacing: -0.035em;
+  padding: clamp(10px, 1.55dvh, 18px) 2px;
+}
+.menu > * {
+  border-bottom: 1px solid var(--rule);
+}
+.menu [aria-current],
+.menu button[aria-expanded="true"] {
+  color: var(--blue);
+}
+.menu > a[aria-current]:after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: currentColor;
+  margin-right: 8px;
+}
+.menu .fold a {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 11px 5px;
+  font-weight: 650;
+  font-size: 17px;
+}
+.menu .fold a:last-child {
+  margin-bottom: 14px;
+}
+.menuContact {
+  justify-content: space-between;
+  font: 750 22px/1.2 var(--font-cabinet);
+  padding: 17px 24px;
+  border-radius: 36px;
+  margin-top: auto;
+}
+.fold {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+}
+.fold > div {
+  overflow: hidden;
+}
+.fold[data-expanded="true"] {
+  grid-template-rows: 1fr;
+  visibility: visible;
+}
+:is(.footGroup, .menu) button[aria-expanded="true"] svg {
+  transform: rotate(45deg);
+}
+.siteFooter {
+  --blue: #93b9ff;
+  background:
+    radial-gradient(ellipse at 2% 105%, #173877 0%, transparent 53%), #09152e;
+  color: #c3cfe8;
+  border-radius: 36px 36px 0 0;
+}
+.footgrid {
+  display: grid;
+  grid-template-columns: 1.65fr 1fr 1fr 1fr;
+  grid-auto-flow: dense;
+  gap: clamp(24px, 4vw, 72px);
+  padding: clamp(58px, 6vw, 90px) 0;
+}
+.signature .brand {
+  color: white;
+  font-size: clamp(26px, 2.25vw, 34px);
+  width: max-content;
+}
+.signature p {
+  max-width: 27ch;
+  margin: 22px 0;
+  font-size: 17px;
+  line-height: 1.6;
+}
+.emailLink,
+.toTop {
+  width: max-content;
+  gap: 10px;
+  font-weight: 700;
+  color: white;
+}
+.emailLink {
+  border-bottom: 1px solid #ffffff50;
+  padding-bottom: 5px;
+}
+.footGroup h2 {
+  font: 750 20px/1.4 var(--font-cabinet);
+  color: white;
+  letter-spacing: -0.015em;
+  margin-bottom: 16px;
+}
+.footGroup .fold > div {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 4px;
+  padding: 3px;
+}
+.footGroup a {
+  padding: 5px 0;
+  font-weight: 500;
+}
+@media (hover: hover) and (pointer: fine) {
+  .siteFooter a:hover {
+    color: var(--blue);
+  }
+}
+.copyright {
+  padding: 24px 0 max(24px, env(safe-area-inset-bottom));
+  gap: 20px;
+  border-top: 1px solid #ffffff26;
+  color: #b9c6e0;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+.toTop svg {
+  border-radius: 50%;
+  border: 1px solid #ffffff52;
+  padding: 9px;
+  width: 38px;
+  height: 38px;
+}
+@media (min-width: 701px) {
+  .footGroup button {
+    display: none;
+  }
+  .footGroup .fold {
+    grid-template-rows: 1fr;
+    visibility: visible;
+  }
+}
+@media (max-width: 1180px) {
+  .head nav {
+    display: none;
+  }
+  .head .mobile {
+    display: flex;
+    margin-left: 8px;
+    width: 44px;
+    height: 44px;
+  }
+  .head .mobile svg {
+    width: 23px;
+    height: 23px;
+  }
+  .head .contactButton {
+    background: var(--wash);
+    color: var(--ink);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .head .contactButton:hover {
+      color: var(--blue);
+    }
+  }
+}
+@media (min-width: 701px) and (max-width: 960px) {
+  .footgrid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px 22px;
+  }
+  .signature {
+    grid-column: 1/-1;
+  }
+  .signature p {
+    max-width: none;
+    margin: 14px 0;
+  }
+  .copyright {
+    gap: 10px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 700px) {
+  html {
+    --nav-clearance: 90px;
+  }
+  .masthead {
+    margin-top: 12px;
+    top: 8px;
+  }
+  .head {
+    height: 62px;
+    padding: 0 8px 0 14px;
+    gap: 4px;
+  }
+  .head .brand {
+    font-size: clamp(18px, 5vw, 23px);
+    gap: 6px;
+  }
+  .head .contactButton {
+    display: none;
+  }
+  .head .mobile {
+    width: 42px;
+    height: 42px;
+    margin-left: 3px;
+  }
+  .actions {
+    gap: 0;
+  }
+  .siteFooter {
+    border-radius: 26px 26px 0 0;
+  }
+  .footgrid {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding: 42px 4px 0;
+  }
+  .signature {
+    padding-bottom: 36px;
+  }
+  .signature p {
+    font-size: 16px;
+    margin: 18px 0;
+    max-width: 36ch;
+  }
+  .footGroup {
+    border-top: 1px solid #ffffff26;
+  }
+  .footGroup h2 {
+    margin: 0;
+  }
+  .footGroup h2 span {
+    display: none;
+  }
+  .footGroup button {
+    width: 100%;
+    justify-content: space-between;
+    padding: 18px 0;
+  }
+  .footGroup .fold > div {
+    gap: 0;
+    padding: 0 3px;
+  }
+  .footGroup a {
+    padding: 10px 0;
+  }
+  .footGroup a:last-child {
+    margin-bottom: 18px;
+  }
+  .copyright {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 16px 6px;
+    padding-inline: 4px;
+    font-size: 12px;
+  }
+  .copyright span:nth-child(2) {
+    grid-column: 1/-1;
+    grid-row: 2;
+  }
+  .toTop {
+    gap: 6px;
+  }
+  .toTop svg {
+    width: 32px;
+    height: 32px;
+    padding: 6px;
+  }
+  .panelTop h2 {
+    font-size: 24px;
+  }
+}
+@media (max-width: 460px) {
+  .drawer {
+    border-radius: 0;
+  }
+}
+@media (max-width: 359px) {
+  .actions .savedButton {
+    display: none;
+  }
+  .panelTop {
+    gap: 5px;
+  }
+  .drawer .brand {
+    font-size: 17px;
+    gap: 5px;
+  }
+  .copyright {
+    font-size: 11px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .fold {
+    transition:
+      grid-template-rows 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+      visibility 0.42s;
+  }
+  .fold[data-expanded="true"] {
+    transition: grid-template-rows 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  :is(.footGroup, .menu) button svg {
+    transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .actions svg,
+  .brand svg,
+  .toTop svg,
+  .emailLink svg,
+  .menuContact svg {
+    transition:
+      transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+      color 0.22s;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .footGroup a:hover,
+    .menu .fold a:hover {
+      translate: 3px 0;
+    }
+    .toTop:hover svg {
+      transform: translateY(-4px);
+    }
+    :is(.emailLink, .menuContact, .contactButton):hover svg {
+      transform: translate(2px, -2px);
+    }
+    .brand:hover svg {
+      transform: rotate(-9deg) scale(1.05);
+    }
+    .actions button:not(.theme):hover svg {
+      transform: scale(1.08);
+    }
+  }
+  dialog[open][data-closing]::backdrop {
+    opacity: 0;
+    transition: opacity 0.2s;
+    animation: none;
+  }
+  dialog[open]::backdrop {
+    animation: veil 0.25s ease-out;
+  }
+  @keyframes veil {
+    from {
+      opacity: 0;
+    }
+  }
+}

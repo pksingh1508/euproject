@@ -31,7 +31,7 @@ export const policies = [
   ["/refund", "Refund policy"],
 ];
 export const company = [
-  ["/about", "About us"],
+  ["/about", "Our team"],
   ["/success-story", "Stories"],
   ["/contact", "Contact"],
 ];

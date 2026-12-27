@@ -1,3 +1,5 @@
+import { PageLink } from "@/components/journal/PageLink";
+import { Panorama, NextStep } from "./PageElements";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import {
   topics,
@@ -21,25 +23,33 @@ export function GuideIndex({
   const entries = topic.items.slice(offset, offset + pageSize);
   const all = topic.id === "all";
   return (
-    <>
-      <div className="intro">
-        <small>Resource library</small>
-        <h1>{all ? "Blog & guides" : topic.label}</h1>
-        <p>
-          {all
+    <div className="inside archive">
+      <Panorama
+        title={all ? "Blog & guides" : topic.label}
+        image={all ? "warsaw" : "passport"}
+        description={
+          all
             ? "Practical guides to work permits, residence, business and daily life across Europe."
-            : "Explore all " + topic.items.length + " guides in this section."}
-        </p>
-      </div>
-      <div className="filters" role="navigation" aria-label="Guide categories">
+            : "Explore all " + topic.items.length + " guides in this section."
+        }
+        primary={["#browse", "Browse guides"]}
+        secondary={["/immigration-news", "Latest news"]}
+      />
+      <div
+        id="browse"
+        className="filters"
+        role="navigation"
+        aria-label="Guide categories"
+      >
         {topics.map((x) => (
-          <a
+          <PageLink
+            prefetch={false}
             key={x.id}
             aria-current={topic === x ? "page" : undefined}
             href={guideUrl(x, 1)}
           >
             {x.label}
-          </a>
+          </PageLink>
         ))}
       </div>
       <p className="range">
@@ -50,34 +60,42 @@ export function GuideIndex({
       {entries.length > 6 && <Cards previews stories={entries.slice(6)} />}
       <div className="pager" role="navigation" aria-label="Guide pages">
         {page > 1 && (
-          <a
+          <PageLink
+            prefetch={false}
             rel="prev"
             aria-label="Previous page"
             href={guideUrl(topic, page - 1)}
           >
             <ArrowLeft size={17} />
-          </a>
+          </PageLink>
         )}
         {Array.from({ length: total }, (_, i) => i + 1).map((n) => {
           if (n !== 1 && n !== total && Math.abs(page - n) > 1)
             return n === 2 || n === total - 1 ? <span key={n}>…</span> : null;
           return (
-            <a
+            <PageLink
+              prefetch={false}
               key={n}
               aria-label={"Page " + n}
               aria-current={n === page ? "page" : undefined}
               href={guideUrl(topic, n)}
             >
               {n}
-            </a>
+            </PageLink>
           );
         })}
         {page < total && (
-          <a rel="next" aria-label="Next page" href={guideUrl(topic, page + 1)}>
+          <PageLink
+            prefetch={false}
+            rel="next"
+            aria-label="Next page"
+            href={guideUrl(topic, page + 1)}
+          >
             <ArrowRight size={17} />
-          </a>
+          </PageLink>
         )}
       </div>
-    </>
+      <NextStep />{" "}
+    </div>
   );
 }

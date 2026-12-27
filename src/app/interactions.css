@@ -1,0 +1,179 @@
+/* Individual transforms compose with route and scroll animations. */
+.card > a {
+  display: block;
+  border-radius: 14px;
+}
+.cardArrow {
+  position: absolute;
+  inset: auto auto 14px 14px;
+  width: 36px;
+  height: 36px;
+  padding: 8px;
+  border-radius: 50%;
+  color: var(--ink);
+  background: var(--floating);
+  box-shadow: var(--control-shadow);
+  pointer-events: none;
+  opacity: 0;
+}
+.card > a:focus-visible .cardArrow {
+  opacity: 1;
+}
+:is(.card, .result) > a:focus-visible {
+  color: var(--blue);
+}
+:where(
+  .line > a,
+  .link,
+  .galleryTitle a,
+  .crumbs a,
+  .articleTools a,
+  .copyright a:not(.toTop),
+  .footGroup a,
+  .undoRow button
+) {
+  text-decoration: underline transparent;
+  text-underline-offset: 0.28em;
+  text-decoration-thickness: 0.08em;
+}
+:is(a, button):is(:focus-visible, :active, [data-touch-press]) {
+  text-decoration-color: currentColor;
+}
+:is(.copybody, .policyBody, .note)
+  a:is(:focus-visible, :active, [data-touch-press]) {
+  background-color: var(--selected);
+}
+@media (hover: hover) and (pointer: fine) {
+  :is(a, button):hover {
+    text-decoration-color: currentColor;
+  }
+  :is(.copybody, .policyBody, .note) a:hover {
+    background-color: var(--selected);
+  }
+  .card > a:hover .cardArrow {
+    opacity: 1;
+  }
+  .filters :is(button, a):not([aria-current], [aria-pressed="true"]):hover,
+  .storyPicker button:not([aria-pressed="true"]):hover,
+  .pager a:not([aria-current]):hover {
+    border-color: var(--blue);
+    background-color: var(--selected);
+  }
+  .shortcuts button:hover,
+  .menu > a:hover,
+  .menu > button:hover {
+    color: var(--blue);
+  }
+  .emailLink:hover {
+    border-color: currentColor;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .card {
+    transition: translate 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .cardArrow {
+    translate: -6px 6px;
+    scale: 0.85;
+    transition:
+      opacity 0.18s,
+      translate 0.42s var(--settle),
+      scale 0.42s var(--settle);
+  }
+  .card > a:focus-visible .cardArrow {
+    translate: 0;
+    scale: 1;
+  }
+  :is(
+      .panels,
+      .choices,
+      .controls,
+      .head details a,
+      .copyEmail,
+      .queryBox,
+      .dismiss,
+      .save,
+      .moreResults
+    )
+    svg {
+    transition:
+      translate 0.36s var(--settle),
+      rotate 0.36s var(--settle);
+  }
+  .compactContents[open] summary svg {
+    transform: rotate(180deg);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .card:has(> a:hover) {
+      translate: 0 -4px;
+    }
+    .card > a:hover .cardArrow {
+      translate: 0;
+      scale: 1;
+    }
+    :is(
+      .coverLinks a,
+      .contactButton,
+      .menuContact,
+      .choices a,
+      .copyEmail,
+      .pickerEmpty a,
+      .pickerEmpty button,
+      .moreResults,
+      .invitation
+    ):hover {
+      translate: 0 -2px;
+      box-shadow: 0 8px 18px -8px
+        color-mix(in srgb, var(--action) 54%, transparent);
+    }
+    :is(.filters, .storyPicker, .pager, .pickerBar)
+      :is(button, a):not([aria-pressed="true"], [aria-current]):hover,
+    .icon:not(.theme):hover {
+      translate: 0 -2px;
+    }
+    :is(.choices, .panels) a:hover svg {
+      translate: 3px -3px;
+    }
+    .choices a[href^="#"]:hover svg {
+      translate: 0 3px;
+    }
+    .controls button:first-child:hover svg {
+      translate: -3px 0;
+    }
+    .controls button:last-child:hover svg,
+    .moreResults:hover svg {
+      translate: 3px 0;
+    }
+    :is(.save, .copyEmail):hover svg {
+      rotate: -9deg;
+    }
+    :is(.dismiss, .queryBox button):hover svg {
+      rotate: 12deg;
+    }
+    .head details a:hover svg {
+      translate: 2px 0;
+    }
+    :is(.toc, .result, .menu, .mailroom) a:hover {
+      translate: 3px 0;
+    }
+  }
+  /* A short downstroke and a longer release, including native keyboard activation. */
+  :is(button:enabled, summary, a[href]):is(:active, [data-touch-press]):not(
+      .panels a
+    ) {
+    scale: 0.97;
+    translate: 0;
+    transition-duration: 75ms;
+  }
+  button.icon:is(:active, [data-touch-press]) {
+    scale: 0.9;
+  }
+  :is(.card, .panels, .result, .coverArt) > a:is(:active, [data-touch-press]),
+  .invitation:is(:active, [data-touch-press]) {
+    scale: 0.988;
+  }
+  .card:has(> a:is(:active, [data-touch-press])) {
+    translate: 0;
+    transition-duration: 75ms;
+  }
+}

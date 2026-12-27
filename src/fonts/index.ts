@@ -1,27 +1,15 @@
-import { Fraunces, Plus_Jakarta_Sans } from "next/font/google";
+import localFont from "next/font/local";
 
-/**
- * Brand typography
- *
- * - Plus Jakarta Sans: body copy, navigation, buttons and UI. Calm, modern and
- *   highly legible for the long-form consultancy content.
- * - Fraunces: editorial display serif for headings. Gives the brand the
- *   trustworthy, premium feel of a European advisory firm.
- *
- * Both include `latin-ext` so Polish characters (ą, ę, ł, ż …) render in the
- * brand fonts instead of falling back to system fonts.
- */
-export const fontSans = Plus_Jakarta_Sans({
-  subsets: ["latin", "latin-ext"],
-  variable: "--font-jakarta",
-  display: "swap"
+const satoshi = localFont({
+  src: "./Satoshi-Variable.woff2",
+  weight: "300 900",
+  display: "swap",
+  variable: "--font-satoshi",
 });
-
-export const fontDisplay = Fraunces({
-  subsets: ["latin", "latin-ext"],
-  variable: "--font-fraunces",
-  axes: ["opsz"],
-  display: "swap"
+const cabinet = localFont({
+  src: "./CabinetGrotesk-Variable.woff2",
+  weight: "100 900",
+  display: "swap",
+  variable: "--font-cabinet",
 });
-
-export const fontVariables = `${fontSans.variable} ${fontDisplay.variable}`;
+export const fontVariables = satoshi.variable + " " + cabinet.variable;

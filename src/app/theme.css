@@ -1,0 +1,298 @@
+:root {
+  color-scheme: light;
+  --paper: #fff;
+  --surface: #fff;
+  --floating: #fff;
+  --ink: #101c34;
+  --muted: #536175;
+  --rule: #dce3ee;
+  --blue: #144ee8;
+  --wash: #f3f6fc;
+  --selected: #eaf0ff;
+  --action: #144ee8;
+  --action-hover: #0c39ac;
+  --hero-action: white;
+  --hero-text: #101c34;
+  --cta: #103ed3;
+  --cta-glow: #436df5;
+  --head-shadow: 0 8px 26px #1027550b, 0 2px 5px #10275505;
+  --control-shadow: 0 2px 12px #04163714;
+  --menu-shadow: 0 20px 50px #091c4624;
+  --modal-shadow: 0 30px 110px #04163745;
+  --backdrop: #03102882;
+  --halo: #3267ff06;
+}
+:root.dark {
+  color-scheme: dark;
+  --paper: #0b101b;
+  --surface: #131c2b;
+  --floating: #101b30f2;
+  --ink: #f1f5ff;
+  --muted: #adbcd3;
+  --rule: #2c3950;
+  --blue: #91b6ff;
+  --wash: #182336;
+  --selected: #20365c;
+  --action: #315cea;
+  --action-hover: #2149ca;
+  --hero-action: #e1eaff;
+  --hero-text: #0a2049;
+  --cta: #1639a6;
+  --cta-glow: #305ee3;
+  --head-shadow: 0 12px 35px #01071445, inset 0 1px #ffffff07;
+  --control-shadow: 0 0 0 1px #ffffff24, 0 3px 16px #01061035;
+  --menu-shadow: 0 16px 42px #02060e80;
+  --modal-shadow: 0 28px 110px #01030a99;
+  --backdrop: #02050dc4;
+  --halo: #2853b522;
+}
+html {
+  background-color: var(--paper);
+  accent-color: var(--action);
+}
+body {
+  display: flow-root;
+  background-image: radial-gradient(
+    ellipse min(90vw, 1100px) 660px at 20% 0,
+    var(--halo),
+    transparent
+  );
+  background-repeat: no-repeat;
+}
+::selection {
+  background: var(--selected);
+  color: var(--ink);
+}
+:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+.dark
+  :is(
+    .contents,
+    .note,
+    .compactContents,
+    .places li,
+    .examples,
+    .mailroom > div + div
+  ) {
+  box-shadow: inset 0 0 0 1px #ffffff0c;
+}
+.dark .siteFooter {
+  background:
+    radial-gradient(ellipse at 0 115%, #132c5f, transparent 58%), #080e1a;
+  box-shadow: inset 0 1px 0 var(--rule);
+}
+.dark .invitation {
+  box-shadow: inset 0 0 0 1px #87aaff33;
+}
+.dark .reader tbody tr:nth-child(even) {
+  background: var(--surface);
+}
+.dark
+  :is(.filters a, .filters button, .pager a):not(
+    [aria-pressed="true"],
+    [aria-current]
+  ) {
+  background-color: var(--surface);
+}
+.dark :is(.photo, .thumb, .coverArt) img {
+  opacity: 0.9;
+}
+@media (hover: hover) and (pointer: fine) {
+  .dark :is(.card, .result, .coverArt) > a:hover img {
+    opacity: 1;
+  }
+}
+.dark .choices a + a {
+  background: #08111ec9;
+  border-color: #ffffff69;
+}
+.dark .card .save,
+.dark .coverArt .controls button {
+  backdrop-filter: blur(10px);
+}
+.dark .result .save[aria-pressed="true"] {
+  background: var(--selected);
+}
+@media (hover: hover) and (pointer: fine) {
+  .dark .pickerBar button:hover:not([aria-pressed="true"]) {
+    background: var(--selected);
+  }
+}
+.dark .queryBox input {
+  caret-color: var(--blue);
+}
+.dark .copybody {
+  color: #d6e0f1;
+}
+.dark .copybody :is(h2, h3, h4, strong) {
+  color: var(--ink);
+}
+.dark .head .contactButton[aria-current] {
+  box-shadow: 0 0 0 3px var(--selected);
+}
+.dark .storyPicker button:not([aria-pressed="true"]) {
+  box-shadow: inset 0 0 0 1px var(--rule);
+}
+:where(.dark) .coverLinks .save:where(:not([aria-pressed="true"])) {
+  background: var(--surface);
+}
+.dark .pickerEmpty > svg {
+  color: var(--blue);
+}
+@media (hover: hover) and (pointer: fine) {
+  .dark .theme:hover {
+    color: var(--blue);
+  }
+}
+
+/* Both icons are present before hydration so the stored mode paints immediately. */
+.theme.icon {
+  position: relative;
+  width: 68px;
+  height: 36px;
+  gap: 0;
+  margin-inline: 6px;
+  border: 1px solid var(--rule);
+  background: var(--wash);
+  border-radius: 32px;
+  color: var(--muted);
+}
+.theme.icon::before {
+  content: "";
+  position: absolute;
+  left: 3px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: 0 1px 4px #14284d22;
+}
+.theme.icon svg {
+  width: 17px;
+  height: 17px;
+  position: relative;
+  margin: 0 7.5px;
+}
+.theme.icon svg:first-child {
+  color: var(--blue);
+}
+.dark .theme.icon::before {
+  transform: translateX(32px);
+  background: var(--selected);
+  box-shadow: inset 0 0 0 1px #9dbaff2b;
+}
+.dark .theme.icon svg:first-child {
+  color: var(--muted);
+}
+.dark .theme.icon svg:last-child {
+  color: #c5d9ff;
+  fill: #c5d9ff;
+}
+@media (hover: hover) and (pointer: fine) {
+  .theme.icon:hover {
+    border-color: var(--blue);
+  }
+}
+@media (max-width: 700px) {
+  .actions .theme.icon {
+    width: 38px;
+    height: 38px;
+    margin: 0 2px;
+    background: var(--wash);
+    border-color: transparent;
+  }
+  .actions .theme.icon::before {
+    display: none;
+  }
+  .actions .theme.icon svg {
+    position: absolute;
+    width: 19px;
+    height: 19px;
+    margin: 0;
+    color: var(--ink);
+  }
+  .actions .theme.icon svg:first-child,
+  .dark .actions .theme.icon svg:last-child {
+    opacity: 0;
+    transform: rotate(-65deg) scale(0.45);
+  }
+  .dark .actions .theme.icon svg:first-child {
+    opacity: 1;
+    transform: none;
+    color: var(--blue);
+  }
+}
+@media (min-width: 360px) and (max-width: 399px) {
+  .head {
+    padding-inline: 12px 7px;
+  }
+  .head .brand {
+    font-size: clamp(17px, 4.8vw, 19px);
+  }
+  .actions .icon:not(.mobile) {
+    width: 36px;
+    height: 36px;
+    margin: 0;
+  }
+  .actions .mobile {
+    margin-left: 2px;
+    width: 40px;
+    height: 40px;
+  }
+}
+@media (max-width: 359px) {
+  .actions .theme.icon {
+    display: none;
+  }
+  .panelTop .theme.icon {
+    margin: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :is(.photo, .thumb, .coverArt) img {
+    transition:
+      transform 0.7s ease-out,
+      opacity 0.35s ease-out;
+  }
+  .theme.icon::before {
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .theme.icon svg {
+    transition:
+      opacity 0.24s,
+      transform 0.36s,
+      color 0.24s;
+  }
+  /* The browser composites the reveal from two complete, stable page images. */
+  html.themeReveal :is(a, button, summary, img, svg, .queryBox),
+  html.themeReveal .theme::before {
+    transition-duration: 0s !important;
+  }
+  html.themeReveal::view-transition-old(root),
+  html.themeReveal::view-transition-new(root) {
+    animation: none;
+    mix-blend-mode: normal;
+  }
+  html.themeReveal::view-transition-new(root) {
+    animation: revealTheme 0.42s cubic-bezier(0.35, 0, 0.19, 1) both;
+  }
+  @keyframes revealTheme {
+    from {
+      clip-path: circle(0 at var(--theme-origin));
+    }
+    to {
+      clip-path: circle(var(--theme-radius) at var(--theme-origin));
+    }
+  }
+  html.themeFade,
+  html.themeFade body,
+  html.themeFade :is(.head, .siteFooter, .examples, .panel, .theme) {
+    transition:
+      background-color 0.3s,
+      color 0.3s,
+      border-color 0.3s,
+      box-shadow 0.3s !important;
+  }
+}

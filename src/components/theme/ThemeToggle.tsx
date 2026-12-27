@@ -1,82 +1,73 @@
 "use client";
 
-import * as React from "react";
+import { useEffect, useState, type MouseEvent } from "react";
 import { flushSync } from "react-dom";
 import { useTheme } from "next-themes";
-import { AnimatePresence, motion } from "framer-motion";
 import { Moon, Sun } from "lucide-react";
-import { cn } from "@/lib/utils";
-import { EASE_OUT } from "@/lib/motion";
 
-/**
- * Light / dark switch. Uses the View Transitions API (when available) so the
- * whole page cross-fades between themes instead of snapping.
- */
-export function ThemeToggle({ className }: { className?: string }) {
+let activeReveal: ViewTransition | undefined;
+let fadeTimer: number | undefined;
+
+export function ThemeToggle({ className = "" }: { className?: string }) {
   const { resolvedTheme, setTheme } = useTheme();
-  const [mounted, setMounted] = React.useState(false);
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+  const dark = mounted && resolvedTheme === "dark";
 
-  React.useEffect(() => setMounted(true), []);
-
-  const isDark = mounted && resolvedTheme === "dark";
-
-  const toggle = () => {
-    const next = isDark ? "light" : "dark";
-    const prefersReducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    ).matches;
-
-    if (!document.startViewTransition || prefersReducedMotion) {
+  function toggle(event: MouseEvent<HTMLButtonElement>) {
+    const root = document.documentElement;
+    const next = root.classList.contains("dark") ? "light" : "dark";
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       setTheme(next);
       return;
     }
 
-    // Freeze CSS transitions so only the page-level cross-fade animates.
-    const freeze = document.createElement("style");
-    freeze.textContent =
-      "*,*::before,*::after{transition:none!important}";
-    document.head.appendChild(freeze);
+    if (!document.startViewTransition) {
+      root.classList.add("themeFade");
+      setTheme(next);
+      window.clearTimeout(fadeTimer);
+      fadeTimer = window.setTimeout(
+        () => root.classList.remove("themeFade"),
+        340,
+      );
+      return;
+    }
 
+    const rect = event.currentTarget.getBoundingClientRect();
+    const x = rect.x + rect.width / 2;
+    const y = rect.y + rect.height / 2;
+    const radius = Math.hypot(
+      Math.max(x, innerWidth - x),
+      Math.max(y, innerHeight - y),
+    );
+    root.style.setProperty("--theme-origin", x + "px " + y + "px");
+    root.style.setProperty("--theme-radius", Math.ceil(radius) + "px");
+    root.classList.add("themeReveal");
+    // Commit next-themes before the browser snapshots the new palette.
     const transition = document.startViewTransition(() => {
-      const root = document.documentElement;
-      root.classList.remove("light", "dark");
-      root.classList.add(next);
-      root.style.colorScheme = next;
       flushSync(() => setTheme(next));
     });
-
-    transition.finished.finally(() => freeze.remove());
-  };
+    activeReveal = transition;
+    transition.finished.finally(() => {
+      if (activeReveal !== transition) return;
+      activeReveal = undefined;
+      root.classList.remove("themeReveal");
+      root.style.removeProperty("--theme-origin");
+      root.style.removeProperty("--theme-radius");
+    });
+  }
 
   return (
     <button
       type="button"
+      className={"theme icon " + className}
       onClick={toggle}
-      aria-label={isDark ? "Switch to light theme" : "Switch to dark theme"}
-      title={isDark ? "Light mode" : "Dark mode"}
-      className={cn(
-        "relative inline-flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-full border border-border bg-card/70 text-foreground/75 backdrop-blur transition-colors duration-300 hover:border-primary/30 hover:text-foreground",
-        className
-      )}
+      aria-label="Toggle theme"
+      aria-pressed={dark}
+      title={dark ? "Switch to light mode" : "Switch to dark mode"}
     >
-      <AnimatePresence mode="wait" initial={false}>
-        {mounted && (
-          <motion.span
-            key={isDark ? "moon" : "sun"}
-            initial={{ y: 14, rotate: -45, opacity: 0 }}
-            animate={{ y: 0, rotate: 0, opacity: 1 }}
-            exit={{ y: -14, rotate: 45, opacity: 0 }}
-            transition={{ duration: 0.35, ease: EASE_OUT }}
-            className="inline-flex"
-          >
-            {isDark ? (
-              <Moon className="size-[18px]" strokeWidth={1.75} />
-            ) : (
-              <Sun className="size-[18px]" strokeWidth={1.75} />
-            )}
-          </motion.span>
-        )}
-      </AnimatePresence>
+      <Sun aria-hidden />
+      <Moon aria-hidden />
     </button>
   );
 }

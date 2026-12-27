@@ -1,0 +1,197 @@
+/* Pending links and streamed fallbacks share a single, non-blocking indicator. */
+.routeProgress {
+  position: fixed;
+  z-index: 12;
+  inset: 0 0 auto;
+  height: 3px;
+  pointer-events: none;
+  opacity: 0;
+  overflow: hidden;
+  background: var(--selected);
+}
+.routeProgress::after {
+  content: "";
+  display: block;
+  height: 100%;
+  width: 42%;
+  background: linear-gradient(90deg, transparent, var(--blue) 55%, transparent);
+}
+body:has(.routePending, .routeLoading) .routeProgress {
+  opacity: 1;
+}
+.routeLoading {
+  min-height: 70vh;
+}
+.loadingCover,
+.loadingGrid i,
+.loadingCover i {
+  display: block;
+  background: var(--wash);
+  border-radius: 12px;
+}
+.loadingCover {
+  min-height: clamp(350px, 33vw, 480px);
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  flex-direction: column;
+}
+.loadingCover i {
+  width: min(68%, 560px);
+  height: clamp(32px, 4vw, 66px);
+  background: var(--rule);
+}
+.loadingCover i:nth-child(2) {
+  width: min(80%, 440px);
+  height: 16px;
+}
+.loadingCover i:last-child {
+  width: 152px;
+  height: 46px;
+  margin-top: 10px;
+  border-radius: 32px;
+}
+.loadingGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: clamp(36px, 5vw, 76px);
+}
+.loadingGrid i {
+  height: 18px;
+  margin-bottom: 14px;
+}
+.loadingGrid i:first-child {
+  aspect-ratio: 1.75;
+  height: auto;
+  border-radius: 18px;
+}
+.loadingGrid i:last-child {
+  width: 60%;
+}
+@media (max-width: 900px) {
+  .loadingGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .loadingGrid > div:last-child {
+    display: none;
+  }
+}
+@media (max-width: 650px) {
+  .loadingGrid {
+    grid-template-columns: 1fr;
+  }
+  .loadingGrid > div:nth-child(2) {
+    display: none;
+  }
+}
+@keyframes routeSweep {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(240%);
+  }
+}
+@keyframes loadingLight {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+@keyframes pageArrival {
+  from {
+    opacity: 0.25;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes coverArrival {
+  from {
+    clip-path: inset(0 0 7% round 22px);
+  }
+  to {
+    clip-path: inset(0 round 22px);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .routeProgress {
+    transition: opacity 0.18s ease;
+  }
+  body:has(.routePending, .routeLoading) .routeProgress {
+    transition-delay: 0.09s;
+  }
+  body:has(.routePending, .routeLoading) .routeProgress::after {
+    animation: routeSweep 1.12s ease-in-out infinite;
+  }
+  body:has(.routePending) main {
+    opacity: 0.86;
+    transition: opacity 0.24s ease 0.1s;
+  }
+  body:has(.routePending, .routeLoading) .readProgress {
+    visibility: hidden;
+  }
+  .routeLoading {
+    animation: pageArrival 0.3s ease-out;
+  }
+  .loadingCover,
+  .loadingGrid i:first-child,
+  .photo:has(img[data-loading]),
+  .coverArt:has(img[data-loading]) {
+    position: relative;
+    overflow: hidden;
+  }
+  .loadingCover::after,
+  .loadingGrid i:first-child::after,
+  .photo:has(img[data-loading])::after,
+  .coverArt:has(img[data-loading])::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(
+      105deg,
+      transparent 20%,
+      color-mix(in srgb, var(--blue) 9%, transparent),
+      transparent 80%
+    );
+    animation: loadingLight 1.55s ease-in-out infinite;
+  }
+  .photo:has(img[data-loading]),
+  .coverArt:has(img[data-loading]) {
+    background: var(--wash);
+  }
+  .inside,
+  .edition {
+    animation: pageArrival 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .reader .cover,
+  .panorama,
+  .coverArt {
+    animation: coverArrival 0.58s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  /* Keep the entrance scale separate from scroll so switching motion
+     preferences never freezes an intermediate zoom. */
+  .panorama img,
+  .reader .cover img {
+    --cover-progress: 0;
+    --cover-travel: var(--cover-progress);
+    transform: translateY(calc(3% * var(--cover-travel)))
+      scale(calc(1 + 0.08 * var(--cover-travel)));
+    transition: opacity 0.35s ease-out;
+  }
+  @media (max-width: 900px) {
+    .panorama img,
+    .reader .cover img {
+      --cover-travel: calc(0.5 * var(--cover-progress));
+    }
+  }
+  .reader .cover img {
+    animation: develop 0.75s ease-out;
+  }
+}

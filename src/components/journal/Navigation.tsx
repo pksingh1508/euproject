@@ -1,19 +1,30 @@
 "use client";
+import { BookmarkButton } from "./BookmarkButton";
+import { PageLink } from "@/components/journal/PageLink";
+
 import { usePathname } from "next/navigation";
 import {
   Search,
   Bookmark,
-  Menu,
+  AlignRight,
+  ArrowLeft,
+  BriefcaseBusiness,
+  Building2,
+  Users,
+  Handshake,
+  LayoutGrid,
+  BookOpen,
+  Plus,
   X,
   ChevronDown,
-  Moon,
-  Sun,
   ArrowUpRight,
 } from "lucide-react";
-import { useTheme } from "next-themes";
+import gsap from "gsap";
+import { useGSAP } from "@gsap/react";
+import { ThemeToggle } from "@/components/theme/ThemeToggle";
 import { useState, useContext, useEffect, useRef, createContext } from "react";
-import type { Story } from "@/lib/publishing";
-import { articleMatches } from "@/lib/content";
+import { ArticlePicker, type SearchItem } from "./ArticlePicker";
+gsap.registerPlugin(useGSAP);
 const Saved = createContext<{ items: string[]; toggle: (url: string) => void }>(
   { items: [], toggle: () => {} },
 );
@@ -39,20 +50,11 @@ export function ReadingList({ children }: { children: React.ReactNode }) {
 export function Save({ url }: { url: string }) {
   const { items, toggle } = useContext(Saved);
   const on = items.includes(url);
-  return (
-    <button
-      className="save icon"
-      aria-label={on ? "Remove from saved" : "Save article"}
-      aria-pressed={on}
-      onClick={() => toggle(url)}
-    >
-      <Bookmark size={18} fill={on ? "currentColor" : "none"} />
-    </button>
-  );
+  return <BookmarkButton saved={on} onToggle={() => toggle(url)} />;
 }
 export function Brand() {
   return (
-    <a href="/" className="brand">
+    <PageLink href="/" className="brand">
       <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden>
         <circle cx="20" cy="20" r="20" fill="#144ee8" />
         {Array.from({ length: 12 }, (_, i) => (
@@ -69,9 +71,46 @@ export function Brand() {
       <span>
         EU Prime <b>Serwis</b>
       </span>
-    </a>
+    </PageLink>
   );
 }
+export function FooterGroup({
+  title,
+  children,
+}: {
+  title: string;
+  children: React.ReactNode;
+}) {
+  const [expanded, setExpanded] = useState(false);
+  const id = "footer-" + title;
+  return (
+    <section className="footGroup">
+      <h2>
+        <span>{title}</span>
+        <button
+          aria-expanded={expanded}
+          aria-controls={id}
+          onClick={() => setExpanded(!expanded)}
+        >
+          {title}
+          <Plus size={20} />
+        </button>
+      </h2>
+      <div className="fold" id={id} data-expanded={expanded}>
+        <div>{children}</div>
+      </div>
+    </section>
+  );
+}
+const serviceIcons = [
+  BriefcaseBusiness,
+  Building2,
+  Users,
+  Handshake,
+  LayoutGrid,
+  BookOpen,
+];
+type Panel = "Menu" | "Search" | "Saved articles";
 type Links = string[][];
 export function Header({
   library,
@@ -79,28 +118,152 @@ export function Header({
   sections,
   company,
 }: {
-  library: Pick<Story, "href" | "title" | "category" | "tags" | "excerpt">[];
+  library: SearchItem[];
   services: Links;
   sections: Links;
   company: Links;
 }) {
-  const pathname = usePathname(),
-    { theme, setTheme } = useTheme();
-  const { items } = useContext(Saved);
-  const [panel, setPanel] = useState(""),
-    [query, setQuery] = useState("");
-  const dialog = useRef<HTMLDialogElement>(null),
-    dropdown = useRef<HTMLDetailsElement>(null);
-  function open(name: string) {
+  const pathname = usePathname();
+  const { items, toggle } = useContext(Saved);
+  const [panel, setPanel] = useState<Panel | null>(null);
+  const [expanded, setExpanded] = useState(false);
+  const [fromMenu, setFromMenu] = useState(false);
+  const dialog = useRef<HTMLDialogElement>(null);
+  const dropdown = useRef<HTMLDetailsElement>(null);
+  const closing = useRef(false);
+  const serviceActive = services.some(([url]) => url === pathname);
+
+  function open(name: Panel) {
+    if (closing.current) return;
     if (dropdown.current) dropdown.current.open = false;
+    setFromMenu(panel === "Menu");
+    if (!panel) setExpanded(serviceActive);
     setPanel(name);
-    setQuery("");
-    dialog.current?.showModal();
+  }
+  useGSAP(
+    () => {
+      const el = dialog.current;
+      if (!el || !panel) return;
+      const opening = !el.open;
+      // Keep the sheet within the visible area above an on-screen keyboard.
+      const viewport = panel === "Menu" ? null : window.visualViewport;
+      const fit = () => {
+        if (!viewport) return;
+        el.style.setProperty("--visible-height", viewport.height + "px");
+        el.style.setProperty(
+          "--keyboard-inset",
+          Math.max(
+            0,
+            window.innerHeight - viewport.height - viewport.offsetTop,
+          ) + "px",
+        );
+      };
+      fit();
+      let frame = 0;
+      const scheduleFit = () => {
+        if (frame) return;
+        frame = requestAnimationFrame(() => {
+          frame = 0;
+          fit();
+        });
+      };
+      viewport?.addEventListener("resize", scheduleFit);
+      viewport?.addEventListener("scroll", scheduleFit);
+      if (opening) el.showModal();
+      el.scrollTop = 0;
+      el.querySelector<HTMLElement>(
+        panel === "Search" ? "input" : ".dismiss",
+      )?.focus({ preventScroll: true });
+      const media = gsap.matchMedia();
+      media.add("(prefers-reduced-motion: no-preference)", () => {
+        const sheet = window.matchMedia("(max-width: 640px)").matches;
+        const timeline = gsap.timeline({ defaults: { ease: "power3.out" } });
+        timeline.from(
+          el,
+          panel === "Menu" && opening
+            ? { xPercent: 100, duration: 0.45 }
+            : panel !== "Menu" && sheet && opening
+              ? { yPercent: 100, duration: 0.43 }
+              : { opacity: 0, y: 20, scale: 0.975, duration: 0.32 },
+        );
+        if (panel === "Menu")
+          timeline.from(
+            ".menu > *, .menuContact",
+            {
+              y: 14,
+              opacity: 0,
+              stagger: 0.025,
+              duration: 0.32,
+              clearProps: "transform,opacity",
+            },
+            0.12,
+          );
+        else {
+          const rows = el.querySelectorAll(
+            ".result:nth-child(-n+5), .pickerEmpty",
+          );
+          if (rows.length)
+            timeline.from(
+              rows,
+              {
+                opacity: 0,
+                y: 12,
+                duration: 0.32,
+                stagger: 0.04,
+                clearProps: "transform,opacity",
+              },
+              0.1,
+            );
+        }
+      });
+      return () => {
+        cancelAnimationFrame(frame);
+        viewport?.removeEventListener("resize", scheduleFit);
+        viewport?.removeEventListener("scroll", scheduleFit);
+        media.revert();
+      };
+    },
+    { scope: dialog, dependencies: [panel], revertOnUpdate: true },
+  );
+
+  function dismiss() {
+    const el = dialog.current;
+    if (!el || closing.current) return;
+    closing.current = true;
+    const finish = () => {
+      el.close();
+      delete el.dataset.closing;
+      closing.current = false;
+      setPanel(null);
+    };
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      finish();
+      return;
+    }
+    const drawer = el.classList.contains("drawer");
+    const sheet = !drawer && window.matchMedia("(max-width: 640px)").matches;
+    el.dataset.closing = "";
+    gsap.to(el, {
+      ...(drawer
+        ? { xPercent: 100 }
+        : sheet
+          ? { yPercent: 100 }
+          : { opacity: 0, y: 12, scale: 0.975 }),
+      ease: "power2.in",
+      duration: drawer || sheet ? 0.23 : 0.16,
+      overwrite: true,
+      clearProps: "transform,opacity",
+      onComplete: finish,
+    });
   }
   useEffect(() => {
     const close = (e: Event) => {
       const d = dropdown.current;
-      if (d && !d.contains(e.target as Node)) d.open = false;
+      if (
+        d &&
+        (!d.contains(e.target as Node) || (e.target as Element).closest("a"))
+      )
+        d.open = false;
     };
     const key = (e: KeyboardEvent) => {
       if (e.key === "Escape" && dropdown.current) dropdown.current.open = false;
@@ -112,42 +275,48 @@ export function Header({
       document.removeEventListener("keydown", key);
     };
   }, []);
-  const nav = ([url, label]: string[]) => (
-    <a
-      key={url}
-      href={url}
-      aria-current={
-        pathname === url || pathname.startsWith(url + "/") ? "page" : undefined
-      }
-    >
-      {label}
-    </a>
-  );
-  const results =
-    !panel || panel === "Menu"
-      ? []
-      : panel === "Saved articles"
-        ? library.filter((x) => items.includes(x.href))
-        : query.trim()
-          ? library.filter((x) => articleMatches(x, query))
-          : library.slice(0, 12);
+  const nav = ([url, label]: string[], index?: number) => {
+    const Icon = index === undefined ? null : serviceIcons[index];
+    return (
+      <PageLink
+        key={url}
+        href={url}
+        aria-current={
+          pathname === url || pathname.startsWith(url + "/")
+            ? "page"
+            : undefined
+        }
+      >
+        {Icon && <Icon size={18} />} {label}
+      </PageLink>
+    );
+  };
+  const drawer = panel === "Menu" || fromMenu;
   return (
-    <header>
-      <div className="wrap head">
+    <header className="masthead wrap">
+      <div className="head">
         <Brand />
-        <nav>
-          {sections.map(nav)}
-          <details ref={dropdown}>
-            <summary>
+        <nav aria-label="Main">
+          {sections.map((link) => nav(link))}
+          <details
+            ref={dropdown}
+            onBlur={(e) => {
+              if (!e.currentTarget.contains(e.relatedTarget))
+                e.currentTarget.open = false;
+            }}
+          >
+            <summary
+              className={
+                serviceActive || pathname === company[1][0]
+                  ? "currentService"
+                  : undefined
+              }
+            >
               Services <ChevronDown size={15} />
             </summary>
-            <div>
-              {services.map(nav)}
-              {nav(company[1])}
-            </div>
+            <div>{[...services, company[1]].map(nav)}</div>
           </details>
           {nav(company[0])}
-          {nav(company[2])}
         </nav>
         <div className="actions">
           <button
@@ -158,88 +327,129 @@ export function Header({
             <Search />
           </button>
           <button
-            className="icon"
+            className="icon savedButton"
             aria-label="Saved articles"
             onClick={() => open("Saved articles")}
           >
             <Bookmark />
             {items.length > 0 && <i />}
           </button>
-          <button
-            className="theme icon"
-            aria-label="Toggle theme"
-            onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
+          <ThemeToggle />
+          <PageLink
+            className="contactButton"
+            href={company[2][0]}
+            aria-current={pathname === company[2][0] ? "page" : undefined}
           >
-            <Moon />
-            <Sun />
-          </button>
+            {company[2][1]} <ArrowUpRight />
+          </PageLink>
           <button
             className="mobile icon"
             aria-label="Open menu"
+            aria-haspopup="dialog"
+            aria-expanded={drawer && !!panel}
             onClick={() => open("Menu")}
           >
-            <Menu />
+            <AlignRight />
           </button>
         </div>
       </div>
       <dialog
         ref={dialog}
-        aria-label={panel}
-        onClick={(e) => {
-          if (e.target === dialog.current) dialog.current.close();
+        className={panel === "Menu" ? "drawer" : "lookup"}
+        aria-label={panel ?? undefined}
+        onCancel={(e) => {
+          e.preventDefault();
+          dismiss();
         }}
-        onClose={() => setPanel("")}
+        onClick={(e) => {
+          if (
+            e.target === dialog.current ||
+            ((e.target as Element).closest("a[href]") &&
+              !e.metaKey &&
+              !e.ctrlKey &&
+              !e.shiftKey &&
+              !e.altKey &&
+              e.button === 0)
+          )
+            dismiss();
+        }}
       >
         <div className="panel">
-          <div className="line">
-            <h2>{panel}</h2>
+          <div className="panelTop">
+            {fromMenu && (
+              <button
+                className="icon"
+                aria-label="Back to menu"
+                onClick={() => open("Menu")}
+              >
+                <ArrowLeft />
+              </button>
+            )}
+            {panel === "Menu" ? (
+              <>
+                <Brand />
+                <ThemeToggle />
+              </>
+            ) : (
+              <h2>{panel}</h2>
+            )}
             <button
               aria-label="Close"
-              className="icon"
-              onClick={() => dialog.current?.close()}
+              className="icon dismiss"
+              onClick={dismiss}
             >
               <X />
             </button>
           </div>
           {panel === "Menu" ? (
-            <div className="menu">
-              {[...sections, ...services, ...company].map(nav)}
-            </div>
-          ) : (
             <>
-              {panel === "Search" && (
-                <input
-                  ref={(el) => {
-                    el?.focus();
-                  }}
-                  type="search"
-                  aria-label="Search articles"
-                  placeholder="Search guides and news…"
-                  value={query}
-                  onChange={(e) => setQuery(e.target.value)}
-                />
-              )}
-              {results.map((x) => (
-                <div className="result" key={x.href}>
-                  <a href={x.href}>
-                    <small>{x.category}</small>
-                    {x.title}
-                  </a>
-                  {panel === "Search" ? (
-                    <ArrowUpRight size={18} />
-                  ) : (
-                    <Save url={x.href} />
-                  )}
+              <div className="shortcuts">
+                <button onClick={() => open("Search")}>
+                  <Search size={19} />
+                  Search
+                </button>
+                <button onClick={() => open("Saved articles")}>
+                  <Bookmark size={19} />
+                  Saved{items.length > 0 ? " (" + items.length + ")" : ""}
+                </button>
+              </div>
+              <div className="menu" role="navigation" aria-label="Mobile">
+                {sections.map((link) => nav(link))}
+                <div>
+                  <button
+                    aria-expanded={expanded}
+                    aria-controls="mobileServices"
+                    className={serviceActive ? "currentService" : undefined}
+                    onClick={() => setExpanded(!expanded)}
+                  >
+                    Services
+                    <Plus />
+                  </button>
+                  <div
+                    id="mobileServices"
+                    className="fold"
+                    data-expanded={expanded}
+                  >
+                    <div>{services.map(nav)}</div>
+                  </div>
                 </div>
-              ))}
-              {!results.length && (
-                <p>
-                  {panel === "Search"
-                    ? "No matches. Try a country or a permit type."
-                    : "Use the bookmark on a guide or news article to save it here on this device."}
-                </p>
-              )}
+                {nav(company[0])}
+                {nav(company[1])}
+              </div>
+              <PageLink href={company[2][0]} className="menuContact">
+                Contact us <ArrowUpRight />
+              </PageLink>
             </>
+          ) : (
+            panel && (
+              <ArticlePicker
+                key={panel}
+                library={library}
+                saved={items}
+                savedOnly={panel === "Saved articles"}
+                toggle={toggle}
+              />
+            )
           )}
         </div>
       </dialog>

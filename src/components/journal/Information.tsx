@@ -1,8 +1,11 @@
-import { featured, registration, publisher } from "@/lib/publishing";
+import { PageLink } from "@/components/journal/PageLink";
+import { featured, registration, publisher, services } from "@/lib/publishing";
 import { DESTINATION_DATA } from "@/constants/data";
 import { Cards } from "./Stories";
 import { Ad } from "./Advertising";
-import { ArrowRight } from "lucide-react";
+import { Panorama, NextStep } from "./PageElements";
+import { Chapter } from "./PageMotion";
+import { ServicePanels, Topics } from "./FrontPage";
 
 const pages = {
   work: {
@@ -150,34 +153,41 @@ export function pageMeta(page: Page) {
     alternates: { canonical: "/" + page },
   };
 }
+const chapterTitles: Record<Page, string> = {
+  work: "Planning your move to Europe",
+  "register-company": "From business structure to first hire",
+  employer: "Hiring across borders",
+  "become-partner": "Working together on your first placement",
+  "our-serwis": "How we can help",
+  about: "Our team and our editorial approach",
+};
+
 export function Information({ page }: { page: Page }) {
   const { title, intro, image, entries, read } = pages[page];
   return (
-    <>
-      <div className="info">
-        <div className="intro">
-          <small>EU Prime Serwis</small>
-          <h1>{title}</h1>
-          <p>{intro}</p>
-          <a className="primary" href="/contact">
-            Contact us <ArrowRight size={18} />
-          </a>
-        </div>
-        <div className="photo">
-          <img alt="" src={"/assets/hero/" + image + ".webp"} />
-        </div>
-      </div>
-      <div className="legal">
-        {entries.map(([heading, copy], i) => (
-          <section key={heading} className="entry">
-            <small>0{i + 1}</small>
-            <div>
-              <h2>{heading}</h2>
-              <p className="bodytext">{copy}</p>
-            </div>
+    <div className="inside">
+      <Panorama
+        title={title}
+        image={image}
+        description={intro}
+        primary={["/contact", "Contact us"]}
+        secondary={[
+          "#details",
+          page === "about" ? "Meet the team" : "Learn more",
+        ]}
+      />
+      <Chapter title={chapterTitles[page]}>
+        {entries.map(([heading, copy]) => (
+          <section
+            className="entry"
+            key={heading}
+            lang={heading === "O nas" ? "pl" : undefined}
+          >
+            <h3>{heading}</h3>
+            <p className="bodytext">{copy}</p>
           </section>
         ))}
-      </div>
+      </Chapter>
       {page === "work" && (
         <section className="block">
           <div className="line">
@@ -185,18 +195,27 @@ export function Information({ page }: { page: Page }) {
           </div>
           <ul className="places">
             {DESTINATION_DATA.map((x) => (
-              <li key={x.name}>{x.name}</li>
+              <li key={x.name}>
+                <img src={x.url} loading="lazy" alt="" />
+                {x.name}
+              </li>
             ))}
           </ul>
         </section>
+      )}
+      {page === "our-serwis" && <ServicePanels links={services.slice(0, 4)} />}
+      {page === "about" && (
+        <Topics topics={[...new Set(featured.map((x) => x.category))]} />
       )}
       <Ad />
       <section className="block">
         <div className="line">
           <h2>Related guides</h2>
+          <PageLink href="/blog">All guides</PageLink>
         </div>
         <Cards stories={read.map((i) => featured[i])} />
       </section>
-    </>
+      <NextStep />
+    </div>
   );
 }
