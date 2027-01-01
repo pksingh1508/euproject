@@ -44,9 +44,57 @@ export default function Home() {
   return (
     <div className="edition">
       <Cover slides={covers} />
+      <section className="my-12" aria-labelledby="compare-offers">
+        <div className="line">
+          <h2 id="compare-offers">Which job leaves you more after rent?</h2>
+        </div>
+        <div className="grid gap-6 rounded-2xl bg-[var(--selected)] p-5 md:grid-cols-2 md:p-8">
+          <div className="space-y-4 leading-relaxed">
+            <p>
+              Imagine two offers in Poland. The warehouse job pays 400 zł more
+              each month, but the packing job includes a shuttle and cheaper
+              housing. Compare the same month using take-home pay, excluding
+              optional overtime.
+            </p>
+            <p>
+              The packing job leaves you 300 zł more before food and other
+              expenses. If the shuttle skips your night shift, an extra 300 zł
+              in monthly fares would erase that advantage. Ask for the shift
+              timetable and housing charges in writing.
+            </p>
+            <PageLink className="inline-block font-semibold underline underline-offset-4" href="/blog/compare-salaries-europe-rent">
+              Compare your own offers step by step
+            </PageLink>
+          </div>
+          <table className="w-full self-center text-right text-sm tabular-nums sm:text-base">
+            <caption className="pb-3 text-left font-semibold">Example monthly budget in Polish złoty</caption>
+            <thead>
+              <tr>
+                <th scope="col" className="text-left">Item</th>
+                <th scope="col">Warehouse</th>
+                <th scope="col">Packing</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                ["Take-home pay", "5,200", "4,800"],
+                ["Housing", "−1,600", "−1,100"],
+                ["Commute", "−200", "0"],
+                ["Left over", "3,400", "3,700"],
+              ].map(([label, warehouse, packing]) => (
+                <tr key={label} className="border-b border-current/20 last:border-0 last:font-bold">
+                  <th scope="row" className="py-3 text-left font-medium">{label}</th>
+                  <td>{warehouse}</td>
+                  <td>{packing}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
       <section className="bulletin">
         <div className="line">
-          <h2>Latest news</h2>
+          <h2>Immigration news archive</h2>
           <PageLink href="/immigration-news">
             View all news <ArrowRight />
           </PageLink>

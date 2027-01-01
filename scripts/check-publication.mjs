@@ -35,6 +35,13 @@ const citations = new Set();
 let links = 0;
 for (const path of pages) {
   const html = built((path === "/" ? "index" : path.slice(1)) + ".html");
+  // Readers without JavaScript must get the actual page inside main.
+  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
+  assert(main && /<h1\b/.test(main) && !main.includes("routeLoading"), path);
+  for (const [, href] of main.matchAll(/href="(\/[^"]*)"/g)) {
+    const target = new URL(href, "https://euprimeserwis.pl");
+    assert(pages.has(target.pathname), path + " links to " + href);
+  }
   const head = html.split("</head>")[0];
   const scripts = head.match(/<script[^>]*adsbygoogle\.js[^>]*>/g) ?? [];
   assert.equal(scripts.length, 1, path);
@@ -58,7 +65,7 @@ for (const path of pages) {
     path,
   );
   assert(html.includes('href="/privacy#advertising"'), path);
-  if (!guides.has(path)) continue;
+  if (!/^\/blog\/[^/]+$/.test(path)) continue;
   const section = html.match(
     /<section id="references"[^>]*>([\s\S]*?)<\/section>/,
   )?.[1];
@@ -78,7 +85,7 @@ for (const path of pages) {
 console.log(
   pages.size,
   "pages,",
-  guides.size,
+  [...pages].filter((path) => /^\/blog\/[^/]+$/.test(path)).length,
   "expanded guides,",
   links,
   "citations,",

@@ -430,6 +430,16 @@ const references = {
 };
 
 const readingLists: Record<string, (keyof typeof references)[]> = {
+  "how-to-get-a-work-permit-in-poland": ["permit", "visa", "single"],
+  "temporary-residence-card-poland-guide": ["single", "launch", "card"],
+  "choosing-your-first-work-destination-in-europe": ["euwork", "contract", "eures"],
+  "eu-blue-card-vs-national-work-permit": ["single", "permit"],
+  "registering-a-company-in-poland": ["prep", "startup", "biz"],
+  "hiring-foreign-workers-in-poland": ["permit", "inspect", "agency"],
+  "apostille-legalization-sworn-translation-poland": ["apost", "doc", "translator"],
+  "bringing-your-family-to-poland": ["family", "birth", "doc"],
+  "how-to-spot-a-fake-job-offer-abroad": ["jobs", "agency", "check"],
+  "first-30-days-in-poland-checklist": ["pesel", "nfz", "tram"],
   "poland-work-visa-vs-permit": ["visa", "single", "travel"],
   "poland-change-employer-single-permit": ["change", "loss"],
   "visa-sponsorship-job-ad-poland": ["permit", "jobs", "agency"],

@@ -151,44 +151,34 @@ export function RouteMotion() {
       previousPath.current = path;
       const main = document.getElementById("main")!;
       const media = gsap.matchMedia();
-      // A streamed route can commit its loading boundary before the anchor
-      // exists. Wait for the actual page before positioning or revealing it.
-      function enter() {
-        if (main.querySelector(".routeLoading")) return;
-        observer.disconnect();
-        const hash = navigating && window.location.hash.slice(1);
-        if (hash)
-          document
-            .getElementById(hash)
-            ?.scrollIntoView({ behavior: "instant" });
-        media.add("(prefers-reduced-motion: no-preference)", () => {
-          // Avoid transforms on the ancestors of pinned and fixed elements.
-          const items = navigating
-            ? main.querySelectorAll<HTMLElement>(
-                ".coverLinks > *, .choices > *, .articleTools > *, .filters > *",
-              )
-            : null;
-          if (items?.length)
-            gsap.fromTo(
-              items,
-              { y: 9, opacity: 0.4 },
-              {
-                opacity: 1,
-                y: 0,
-                duration: 0.32,
-                stagger: { amount: Math.min(0.12, (items.length - 1) * 0.025) },
-                ease: "power3.out",
-                clearProps: "transform,opacity",
-              },
-            );
-          return scrollReveals(main);
-        });
-      }
-      const observer = new MutationObserver(enter);
-      observer.observe(main, { childList: true, subtree: true });
-      enter();
+      const hash = navigating && window.location.hash.slice(1);
+      if (hash)
+        document
+          .getElementById(hash)
+          ?.scrollIntoView({ behavior: "instant" });
+      media.add("(prefers-reduced-motion: no-preference)", () => {
+        // Avoid transforms on the ancestors of pinned and fixed elements.
+        const items = navigating
+          ? main.querySelectorAll<HTMLElement>(
+              ".coverLinks > *, .choices > *, .articleTools > *, .filters > *",
+            )
+          : null;
+        if (items?.length)
+          gsap.fromTo(
+            items,
+            { y: 9, opacity: 0.4 },
+            {
+              opacity: 1,
+              y: 0,
+              duration: 0.32,
+              stagger: { amount: Math.min(0.12, (items.length - 1) * 0.025) },
+              ease: "power3.out",
+              clearProps: "transform,opacity",
+            },
+          );
+        return scrollReveals(main);
+      });
       return () => {
-        observer.disconnect();
         media.revert();
       };
     },
